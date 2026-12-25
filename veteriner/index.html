@@ -7,14 +7,14 @@
 <meta name="theme-color" content="#e8f1ed">
 <meta name="author" content="tahacode.dev">
 <title>Veteriner Otomasyonu, canlı demo</title>
-<link rel="canonical" href="https://tahacode.dev/veteriner/">
+<link rel="canonical" href="https://veteriner-demo.onrender.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="tahacode.dev">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:url" content="https://tahacode.dev/veteriner/">
+<meta property="og:url" content="https://veteriner-demo.onrender.com/">
 <meta property="og:title" content="Veteriner Otomasyonu, canlı demo">
 <meta property="og:description" content="Hasta kartı, aşı takvimi, randevu, kafes haritası, stok, kasa ve QR karne. Şifre yok, rol seçip hemen deneyin.">
-<meta property="og:image" content="https://tahacode.dev/veteriner/og.jpg">
+<meta property="og:image" content="https://veteriner-demo.onrender.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -1711,7 +1711,7 @@ A.log = id => {
 A.geriAl = id => { const x = al('LogKayitlari', id); sebepSor(L('#{0} işlemini geri al', id), x.ozet, s => { const o = !!geriAl(+id, s); if (o) bildir(L('İşlem geri alındı')); return o; }, L('Geri al')); };
 
 /* ================= AYARLAR ================= */
-const karneKok = () => db.Ayarlar.karneAdres || (/^https?:/.test(location.href) && location.origin !== 'null' ? location.href.split('#')[0] : 'https://tahacode.dev/veteriner/');
+const karneKok = () => db.Ayarlar.karneAdres || (/^https?:/.test(location.href) && location.origin !== 'null' ? location.href.split('#')[0] : 'https://veteriner-demo.onrender.com/');
 EKRAN.ayarlar = () => {
   const a = db.Ayarlar, y = duzen('ayar'); return `<div class="baslik"><h1>${L('Ayarlar')}</h1></div><div class="izgara i2"><section class="kart"><h2 style="margin-bottom:12px">${L('Klinik bilgileri')}</h2><form class="form" data-f="ayar">${gir('Klinik adı', 'klinik', a.klinik, { required: true }, 't')}${gir('Telefon', 'tel', a.tel)}${gir('E-posta', 'eposta', a.eposta)}${gir('Adres', 'adres', a.adres, {}, 't')}${gir('QR karnenin açılacağı adres', 'karneAdres', a.karneAdres, { type: 'url', placeholder: karneKok() }, 't', L('Boşsa bu sayfanın adresi kullanılır'))}${gir('Yaklaşan aşı sınırı (gün)', 'yaklasanGun', a.yaklasanGun, { type: 'number', min: 1, max: 60 })}${gir('SKT uyarı sınırı (gün)', 'sktGun', a.sktGun, { type: 'number', min: 1, max: 365 })}${yaz('Aşı mesajı', 'sablonAsi', a.sablonAsi, { rows: 3 })}${yaz('Randevu mesajı', 'sablonRandevu', a.sablonRandevu, { rows: 3 })}${yaz('Borç mesajı', 'sablonBorc', a.sablonBorc, { rows: 3 })}<div class="formalt a t" style="flex-direction:row"><button class="dg ana" ${y ? '' : 'disabled'}>${L('Kaydet')}</button></div></form></section>
   <div class="izgara" style="align-content:start"><section class="kart"><header><h2>${L('Aşı aralıkları')}</h2></header><div class="kay" style="box-shadow:none"><table><thead><tr><th>${L('Uygulama')}</th><th class="sagda">${L('Yetişkin')}</th><th class="sagda">${L('Yavru')}</th><th></th></tr></thead><tbody>${db.AsiProtokolleri.map(p => `<tr><td><b>${esc(L(p.ad))}</b><div class="kucuk soluk">${p.turler.map(t => esc(L(t))).join(', ')}</div></td><td class="sagda rakam">${L('{0} gün', p.gun)}</td><td class="sagda rakam">${p.yavruGun ? L('{0} gün', p.yavruGun) : '–'}</td><td class="sagda"><button class="ikb s" data-a="protokol:${p.id}" aria-label="${L('Düzenle')}">${ik('kalem')}</button></td></tr>`).join('')}</tbody></table></div></section>
