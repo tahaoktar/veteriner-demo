@@ -134,6 +134,25 @@ details.tablo{margin-top:8px;font-size:14px}details.tablo summary{cursor:pointer
 .vks{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;margin:8px 0}.vks i{height:34px;border-radius:6px;background:var(--yesil-acik);display:grid;place-items:center;font:600 13.5px/1 Figtree,sans-serif;color:var(--soluk)}.vks i.ideal{background:var(--iyi-acik);color:var(--iyi)}.vks i.su{background:var(--yesil);color:#fff}:root[data-tema=koyu] .vks i.su{background:var(--top);color:var(--top-yazi)}
 .belgeler{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}.belge{border:1.5px solid var(--cizgi);border-radius:14px;overflow:hidden;background:var(--kart);text-align:left;padding:0}.belge .on{height:120px;background:var(--kart2);display:grid;place-items:center;color:var(--soluk);overflow:hidden}.belge .on img{width:100%;height:100%;object-fit:cover}.belge .on .ik{width:42px;height:42px}.belge .alt{padding:9px 12px}
 
+/* ---- sonuç ve görüntü ---- */
+.belge .on{position:relative}.belge .on ul{list-style:none;margin:0;padding:10px 12px;width:100%;align-self:start;font-size:13px;color:var(--yazi)}.belge .on li{display:flex;justify-content:space-between;gap:8px;padding:2px 0}.belge .on li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soluk)}.belge .on li.dis b{color:var(--kirmizi)}.belge .say{position:absolute;right:8px;bottom:8px;background:var(--yesil);color:#fff;border-radius:8px;font:600 12px/1 Figtree,sans-serif;padding:5px 8px}.belge .alt .et{margin-top:5px}
+.bsayfa{display:block;width:100%;border-radius:12px;margin-bottom:12px;border:1px solid var(--cizgi)}.bsayfa.pdf{height:64vh}
+.a .gizli{width:1px;height:1px;padding:0;border:0}label.dg{position:relative}.ekle3{display:flex;flex-wrap:wrap;gap:8px}.ekle3 .dg{flex:1 1 150px}.sayfalar{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;margin-top:10px}.sayfalar:empty{display:none}.sayfalar figure{margin:0;border:1.5px solid var(--cizgi);border-radius:12px;overflow:hidden;background:var(--kart2);display:grid;place-items:center}.sayfalar img{width:100%;height:120px;object-fit:cover;display:block}.sayfalar figure>.ik{width:40px;height:40px;margin:40px 0}.sayfalar figcaption{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--kart);padding:0 2px}
+.dbas,.dsat{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 38px;gap:8px;align-items:center;margin-bottom:8px}.dbas{font-size:13px;color:var(--soluk);margin-bottom:4px}.dsat input{height:44px;border:1.5px solid var(--cizgi);border-radius:11px;background:var(--kart);padding:0 10px;font-size:16px;width:100%}
+#kamera{width:min(1000px,calc(100vw - 24px));background:#061413;color:#fff;overflow:hidden}#kamera video{display:block;width:100%;max-height:calc(100dvh - 130px);background:#000;object-fit:contain}#kamera .kalt{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;padding:14px 18px}#kamera .kalt .dg{justify-self:end;background:#ffffff1f;border-color:#ffffff3d;color:#fff}.cek{width:64px;height:64px;border-radius:50%;border:5px solid #fff;background:var(--top);padding:0}.cek:disabled{opacity:.4}.cek:active{transform:scale(.93)}.flas{animation:flas .3s}@keyframes flas{from{opacity:.15}}
+
+/* ---- hastalık ve tedavi planı ---- */
+.hliste{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}.hliste .kart{display:flex;flex-direction:column}.hliste header .sag{margin:-6px -8px -6px auto}.tlist{margin:0 0 12px;padding-left:22px;flex:1}.tlist li{padding:3px 0}.tlist li::marker{font-weight:700;color:var(--vurgu)}
+.secim{display:flex;flex-wrap:wrap;gap:0 20px}.tsatirlar{counter-reset:t}.tsatir{counter-increment:t;position:relative;display:grid;grid-template-columns:minmax(0,1fr) 38px 38px;gap:8px;padding:12px 0 12px 34px;border-top:1px solid var(--cizgi)}.tsatir:first-child{border-top:0;padding-top:4px}.tsatir::before{content:counter(t);position:absolute;left:0;top:14px;width:24px;height:24px;border-radius:8px;background:var(--yesil-acik);display:grid;place-items:center;font:700 13px/1 Gabarito,sans-serif}.tsatir:first-child::before{top:12px}.tsatir [name=tMetin]{grid-column:1/-1}.tsatir [name=tSaat]{grid-column:1}.tsatir .tgun{grid-column:2/-1;display:flex;align-items:center;gap:6px}.tsatir small{grid-column:1/-1;font-size:13.5px}.tsatir small:empty{display:none}.tsatir select,.tsatir input{height:44px;border:1.5px solid var(--cizgi);border-radius:11px;background:var(--kart);padding:0 10px;font-size:16px;width:100%}.tsatir [hidden]{display:none}.tsatir .tgun input{width:56px;padding:0 6px;text-align:center}.tsatir .tgun span{font-size:13.5px;color:var(--soluk)}
+.yilac{margin-top:12px;border-top:1px solid var(--cizgi);padding-top:8px}.yilac summary{cursor:pointer;min-height:36px;font-weight:600;color:var(--vurgu)}.yilac .dg.a{justify-self:start}
+#tedaviPlan:empty{display:none}#tedaviPlan{font-weight:400;font-size:15px}.plan{display:grid;gap:10px;background:var(--kart2);border-color:var(--s1)}.tplan{display:grid;grid-template-columns:minmax(0,1fr) 112px 168px 74px;gap:6px 10px;align-items:end;padding:10px 0 0;border-top:1px solid var(--cizgi)}.tplan>.tik{align-self:center}.tplan small{display:block;color:var(--soluk);font-size:13.5px}.tplan label:not(.tik)>span{display:block;font-size:13px;color:var(--soluk);margin-bottom:3px}.tplan input:not([type=checkbox]),.tplan select{height:44px;border:1.5px solid var(--cizgi);border-radius:11px;background:var(--kart);padding:0 10px;font-size:16px;width:100%}.tplan .pn{grid-column:1/-1;font-size:13.5px;color:var(--soluk);display:flex;flex-wrap:wrap;gap:2px 14px;padding-left:32px}.tplan .pn span:empty{display:none}.kr{color:var(--kirmizi)}.plan>.tik{border-top:1px solid var(--cizgi);padding-top:8px;font-weight:650}
+.dg[hidden]{display:none}#yatisTeshis{display:grid!important;gap:14px!important}#yatisTeshis[hidden]{display:none!important}
+.ytes{display:flex;align-items:center;gap:12px;background:var(--kart2);border-radius:14px;padding:10px 14px;margin-top:10px}.ytes>div{flex:1}.ytes b{display:block}
+
+/* ---- aşı takvimi ---- */
+.aplan{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 28px}.aplan li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--cizgi)}.aplan time{background:var(--yesil-acik);border-radius:12px;text-align:center;padding:7px 4px;line-height:1.15}.aplan time b{display:block;font-family:Gabarito,sans-serif;font-size:16px}.aplan time span{font-size:12.5px;color:var(--soluk)}.aplan .gec time{background:var(--kirmizi-acik);color:var(--kirmizi)}.aplan .yak time{background:var(--top);color:var(--top-yazi)}.aplan .gec time span,.aplan .yak time span{color:inherit}.aplan li>span{display:flex;align-items:center}
+.psec>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:6px 0;border-top:1px solid var(--cizgi)}.psec .tik{flex:1 1 150px}.psec label:not(.tik){display:flex;align-items:center;gap:8px;font-weight:400}.psec .sade{width:160px}.aon{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 16px}
+
 /* ---- randevu günü ---- */
 .gunluk{display:grid;background:var(--kart);border-radius:18px;overflow:hidden;box-shadow:var(--golge)}.gunluk .hd{padding:12px;font-weight:650;border-bottom:1px solid var(--cizgi);display:flex;gap:8px;align-items:center}
 .gunluk .st{position:relative;border-left:1px solid var(--cizgi)}.gunluk .st button.bosluk{display:block;width:100%;height:34px;border:0;background:none;border-top:1px solid transparent}.gunluk .st button.bosluk:nth-of-type(odd){border-top-color:var(--cizgi)}.gunluk .st button.bosluk:hover{background:var(--yesil-acik)}
@@ -221,6 +240,8 @@ details.tablo{margin-top:8px;font-size:14px}details.tablo summary{cursor:pointer
   /* pencereler alttan açılır, kaydet düğmesi hep görünür */
   dialog,dialog.genis{width:100%;max-width:100%;max-height:92dvh;margin:auto 0 0;border-radius:26px 26px 0 0}dialog[open]{animation:kalk .24s cubic-bezier(.2,.8,.2,1)}@keyframes kalk{from{transform:translateY(40px);opacity:.4}}dialog>header{padding:16px 10px 10px 16px}dialog>.ic{padding:2px 16px calc(18px + env(safe-area-inset-bottom,0px))}
   .a,.a.u,.a.bir{grid-column:span 6}.form .cift{grid-column:span 3}dialog form .formalt{position:sticky;bottom:0;z-index:2;background:var(--kart);margin:4px -16px calc(-18px - env(safe-area-inset-bottom,0px));padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--cizgi)}.formalt .dg{flex:1 1 auto}
+  .tplan{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,.75fr);gap:6px 8px}.tplan>.tik{grid-column:1/-1}.tplan>i{display:none}.tplan>i+label{grid-column:span 2}.tplan .pn{padding-left:0}.hliste,.aplan{grid-template-columns:minmax(0,1fr)}
+  .dbas{display:none}.dsat{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;border-top:1px solid var(--cizgi);padding-top:10px}.dsat input::placeholder{font-size:13.5px}.dsat [name=vAd]{grid-column:1/4}.dsat .ikb{grid-column:4;grid-row:1;justify-self:end}.psec .sade{width:150px}#kamera{width:100%;max-width:100%}
   .kalem{grid-template-columns:minmax(0,1fr) 74px 40px}.kalem .tut{display:none}
   .karne .kpk{grid-template-columns:auto minmax(0,1fr)}.karne .kpk .yuz{width:76px;height:76px}.karne .kpk .qr{grid-column:1/-1;width:150px;margin:auto}.karne dl{grid-template-columns:repeat(2,minmax(0,1fr))}.karne .govde{padding:16px}.karne table{min-width:520px}.karne section:has(table){overflow-x:auto}
   .giris .sec{padding:24px 16px calc(28px + env(safe-area-inset-bottom,0px))}.giris .grup{margin-inline:-8px}
@@ -286,7 +307,8 @@ const Depo = {
   async oku() { try { const v = await this.ac(); return await new Promise((ok, hata) => { const q = v.transaction('kv').objectStore('kv').get('db'); q.onsuccess = () => ok(q.result); q.onerror = () => hata(q.error); }); } catch { return null; } },
   async yaz(d) { try { const v = await this.ac(); v.transaction('kv', 'readwrite').objectStore('kv').put(d, 'db'); S.kalici = true; } catch { S.kalici = false; } }
 };
-const TABLOLAR = ['HastaSahipleri', 'Hayvanlar', 'Personel', 'Randevular', 'Muayeneler', 'Asilar', 'AsiProtokolleri', 'Ameliyatlar', 'Kafesler', 'Yatislar', 'Belgeler', 'Bakimlar', 'Paketler', 'Stoklar', 'StokLotlari', 'StokHareketleri', 'CariHareketler', 'Hatirlatmalar', 'DozListesi', 'LogKayitlari'];
+const TABLOLAR = ['HastaSahipleri', 'Hayvanlar', 'Personel', 'Randevular', 'Muayeneler', 'Asilar', 'AsiProtokolleri', 'Ameliyatlar', 'Kafesler', 'Yatislar', 'Belgeler', 'Bakimlar', 'Paketler', 'Stoklar', 'StokLotlari', 'StokHareketleri', 'CariHareketler', 'Hatirlatmalar', 'DozListesi', 'Hastaliklar', 'AsiPlani', 'LogKayitlari'];
+const YENI_TABLO = ['Hastaliklar', 'AsiPlani'];   // sonradan eklenenler: eski yedekte bulunmayabilir
 let db = null;
 const bosDb = () => ({ surum: 1, sira: {}, Yetkiler: klon(YETKI_VARSAYILAN), Ayarlar: klon(AYAR_VARSAYILAN), ...Object.fromEntries(TABLOLAR.map(t => [t, []])) });
 const al = (t, id) => db[t].find(r => r.id === +id);
@@ -314,7 +336,11 @@ const AYAR_VARSAYILAN = {
   sablonBorc: 'Merhaba {sahip}, hesabınızda {tutar} açık bakiye görünüyor. Bilgi için bizi arayabilirsiniz. {klinik} {tel}'
 };
 /* eski sürümde kaydedilmiş veriyi yeni sürüme taşır: değiştirilmemiş mesajlara takvim satırı eklenir */
-const guncelleSurum = d => { ['sablonAsi', 'sablonRandevu'].forEach(k => { const y = AYAR_VARSAYILAN[k]; if (d.Ayarlar[k] === y.split('\n')[0]) d.Ayarlar[k] = y; }); return d; };
+const guncelleSurum = d => {
+  const ilk = !d.Hastaliklar; YENI_TABLO.forEach(t => d[t] ||= []);
+  if (ilk) { tedaviBaslangic(d, (t, r) => { r.id = d.sira[t] = (d.sira[t] || 0) + 1; d[t].push(r); }); d.AsiProtokolleri.forEach(p => { const e = PROTOKOL_EK[p.ad] || { ilkHafta: 0, yavruDoz: 0, temel: false }; for (const k in e) p[k] ??= e[k]; }); }
+  ['sablonAsi', 'sablonRandevu'].forEach(k => { const y = AYAR_VARSAYILAN[k]; if (d.Ayarlar[k] === y.split('\n')[0]) d.Ayarlar[k] = y; }); return d;
+};
 const kisi = () => db && al('Personel', S.kisi);
 const izin = m => { const k = kisi(); return k ? (db.Yetkiler[k.rol]?.[m] ?? 0) : 0; };
 const duzen = m => izin(m) >= 2;
@@ -386,7 +412,7 @@ function ucretlendir(h, tutar, odenen, yontem, kategori, kaynak, kaynakId, acikl
 /* ---------- geri alma: silmez, tersini yazar ---------- */
 const BAGLI = {
   HastaSahipleri: [['Hayvanlar', 'sahipId'], ['CariHareketler', 'sahipId'], ['Paketler', 'sahipId']],
-  Hayvanlar: ['Randevular', 'Muayeneler', 'Asilar', 'Ameliyatlar', 'Yatislar', 'Belgeler', 'Bakimlar', 'Paketler'].map(t => [t, 'hayvanId']),
+  Hayvanlar: ['Randevular', 'Muayeneler', 'Asilar', 'Ameliyatlar', 'Yatislar', 'Belgeler', 'Bakimlar', 'Paketler', 'AsiPlani'].map(t => [t, 'hayvanId']),
   Stoklar: [['StokLotlari', 'stokId'], ['StokHareketleri', 'stokId']], Personel: [['Muayeneler', 'hekimId'], ['Randevular', 'hekimId'], ['LogKayitlari', 'personelId']], Kafesler: [['Yatislar', 'kafesId']]
 };
 const geriAlan = id => db.LogKayitlari.find(l => l.ref === id && l.islem === 'Geri alma');
@@ -444,7 +470,7 @@ const SOZLUK = {
   "Alınan tutar": ["Amount received", "Erhaltener Betrag"],
   "Toplam": ["Total", "Summe"],
   "Ürün": ["Product", "Artikel"],
-  "Miktar": ["Quantity", "Menge"],
+  "Miktar": ["Amount", "Menge"],
   "Satırı kaldır": ["Remove row", "Zeile entfernen"],
   "Satır ekle": ["Add row", "Zeile hinzufügen"],
   "Seçilen ürünler kayıtla birlikte stoktan düşer. Son kullanma tarihi en yakın lot önce kullanılır.": ["Selected products leave stock when you save. The lot that expires first is used first.", "Gewählte Artikel werden beim Speichern abgebucht. Die Charge mit dem frühesten Verfall wird zuerst verwendet."],
@@ -504,7 +530,7 @@ const SOZLUK = {
   "Tarih": ["Date", "Datum"],
   "Sonraki gün": ["Next day", "Nächster Tag"],
   "Bugün": ["Today", "Heute"],
-  "Gün": ["Day", "Tag"],
+  "Gün": ["Days", "Tage"],
   "Liste": ["List", "Liste"],
   "Bu gün için randevu yok": ["No appointments on this day", "Keine Termine an diesem Tag"],
   "Randevuyu düzenle": ["Edit appointment", "Termin bearbeiten"],
@@ -647,7 +673,7 @@ const SOZLUK = {
   "Tedaviye eklendi": ["Added to treatment", "Zur Behandlung hinzugefügt"],
   "Kopyalandı": ["Copied", "Kopiert"],
   "Kopyalanamadı, metni elle seçin": ["Could not copy, select the text by hand", "Kopieren nicht möglich, Text bitte markieren"],
-  "Yap": ["Do it", "Durchführen"],
+  "Yap": ["Give", "Geben"],
   "Aşı ve parazit takvimi": ["Vaccine and parasite calendar", "Impf- und Parasitenkalender"],
   "Aşı kaydı": ["New vaccine", "Neue Impfung"],
   "Geciken": ["Overdue", "Überfällig"],
@@ -716,7 +742,7 @@ const SOZLUK = {
   "Günlük ücret (₺)": ["Daily fee (₺)", "Tagessatz (₺)"],
   "Günlük görevler": ["Daily tasks", "Tägliche Aufgaben"],
   "Mama": ["Food", "Futter"],
-  "İlaç": ["Medicine", "Arznei"],
+  "İlaç": ["Medication", "Medikament"],
   "Her satıra bir görev: saat ve ad": ["One task per line: time and name", "Eine Aufgabe pro Zeile: Uhrzeit und Name"],
   "Kafese al": ["Check in", "Aufnehmen"],
   "{0} zaten kafeste": ["{0} is already in a kennel", "{0} ist bereits in einer Box"],
@@ -1043,7 +1069,7 @@ const SOZLUK = {
   "Randevu hatırlatma": ["Appointment reminder", "Terminerinnerung"],
   "Borç hatırlatma": ["Balance reminder", "Zahlungserinnerung"],
   "24 saatte bir": ["Every 24 hours", "Alle 24 Stunden"],
-  "Tek doz": ["Single dose", "Einzeldosis"],
+  "Tek doz": ["Single dose", "Einmalig"],
   "Kedide dozu aşmayın, retina hasarı riski": ["Do not exceed in cats, risk of retinal damage", "Bei Katzen nicht überschreiten, Gefahr von Netzhautschäden"],
   "Premedikasyonsuz indüksiyon, etkiye göre yavaş verilir": ["Induction without premedication, give slowly to effect", "Einleitung ohne Prämedikation, langsam nach Wirkung geben"],
   "Onam formu imzalandı": ["Consent form signed", "Einwilligung unterschrieben"],
@@ -1082,7 +1108,158 @@ const SOZLUK = {
   "Ön görüşme al": ["Book a consultation", "Beratung anfragen"],
   "Demoyu sıfırla": ["Reset demo", "Demo zurücksetzen"],
   "Eklediğiniz ve değiştirdiğiniz kayıtlar silinir, örnek veriler bugüne göre yeniden yüklenir.": ["Your new and changed records are deleted, and the sample data is loaded again for today.", "Ihre neuen und geänderten Einträge werden gelöscht, die Beispieldaten werden für heute neu geladen."],
-  "Demoda alıcı boş gelir. Mesajı kendinize gönderip sahibin göreceği sayfayı telefonunuzda açabilirsiniz.": ["In the demo the recipient is left empty. Send the message to yourself to open the owner's page on your phone.", "In der Demo bleibt der Empfänger leer. Senden Sie die Nachricht an sich selbst, um die Seite des Halters auf dem Handy zu öffnen."]
+  "Demoda alıcı boş gelir. Mesajı kendinize gönderip sahibin göreceği sayfayı telefonunuzda açabilirsiniz.": ["In the demo the recipient is left empty. Send the message to yourself to open the owner's page on your phone.", "In der Demo bleibt der Empfänger leer. Senden Sie die Nachricht an sich selbst, um die Seite des Halters auf dem Handy zu öffnen."],
+  "Hastalıklar": ["Diseases", "Krankheiten"],
+  "Hastalıklar ve tedavi": ["Diseases and treatment", "Krankheiten und Therapie"],
+  "Hastalık ekle": ["Add disease", "Krankheit hinzufügen"],
+  "İlaç ve dozlar": ["Drugs and doses", "Medikamente und Dosen"],
+  "Hastalığı ve rutin tedavisini bir kez yazın. Muayenede bu teşhisi seçince reçete hayvanın kilosuna göre kendiliğinden hazırlanır.": ["Write the disease and its routine treatment once. When you pick this diagnosis in an exam, the prescription is prepared from the patient's weight.", "Krankheit und Standardtherapie einmal anlegen. Wird die Diagnose in der Untersuchung gewählt, entsteht das Rezept automatisch nach Gewicht."],
+  "Hastalık ara": ["Search diseases", "Krankheit suchen"],
+  "kontrol {0} gün sonra": ["check-up after {0} days", "Kontrolle nach {0} Tagen"],
+  "Bu aramaya uyan hastalık yok": ["No disease matches this search", "Keine passende Krankheit"],
+  "İlaç seçin": ["Choose a drug", "Medikament wählen"],
+  "Serbest satır: damla, pansuman...": ["Free line: drops, dressing...", "Freie Zeile: Tropfen, Verband ..."],
+  "Yukarı taşı": ["Move up", "Nach oben"],
+  "Ör. göz damlası, 1 damla": ["E.g. eye drops, 1 drop", "z. B. Augentropfen, 1 Tropfen"],
+  "Sıklık": ["Frequency", "Häufigkeit"],
+  "Kaç gün": ["How many days", "Wie viele Tage"],
+  "8 saatte bir": ["Every 8 hours", "Alle 8 Stunden"],
+  "12 saatte bir": ["Every 12 hours", "Alle 12 Stunden"],
+  "48 saatte bir": ["Every 48 hours", "Alle 48 Stunden"],
+  "ağızdan": ["by mouth", "oral"],
+  "deri altına": ["under the skin", "subkutan"],
+  "kas içine": ["into the muscle", "intramuskulär"],
+  "damar içine": ["into the vein", "intravenös"],
+  "tablet": ["tablet", "Tablette"],
+  "kapsül": ["capsule", "Kapsel"],
+  "saşe": ["sachet", "Beutel"],
+  "Hastalık adı": ["Disease name", "Name der Krankheit"],
+  "Kısa adı": ["Short name", "Kurzname"],
+  "Ör. ÜSYE": ["E.g. URI", "z. B. IOA"],
+  "Hangi hayvanlarda": ["For which animals", "Für welche Tiere"],
+  "Rutin tedavi": ["Routine treatment", "Standardtherapie"],
+  "İlaç listede yok mu? Yeni ilaç ekle": ["Drug not in the list? Add a new one", "Medikament fehlt? Neues anlegen"],
+  "Alerji grubu": ["Allergy group", "Allergiegruppe"],
+  "Ör. penisilin": ["E.g. penicillin", "z. B. Penicillin"],
+  "Bir birimde kaç mg": ["Strength per unit (mg)", "Wirkstoff pro Einheit (mg)"],
+  "İlacı listeye ekle": ["Add drug to the list", "Medikament in die Liste"],
+  "Sahibine öneriler": ["Advice for the owner", "Hinweise für den Halter"],
+  "Reçetenin altına eklenir": ["Added below the prescription", "Steht unter dem Rezept"],
+  "Klinikte yapılacak": ["To do at the clinic", "In der Praxis zu tun"],
+  "Hekime not": ["Note for the vet", "Hinweis für den Tierarzt"],
+  "Muayenede görünür, reçeteye yazılmaz": ["Shown in the exam, not printed on the prescription", "Nur in der Untersuchung sichtbar, nicht auf dem Rezept"],
+  "Kontrol, kaç gün sonra": ["Check-up after how many days", "Kontrolle nach wie vielen Tagen"],
+  "Eski muayenelerdeki teşhis ve reçeteler değişmez.": ["Diagnoses and prescriptions in past exams stay the same.", "Diagnosen und Rezepte früherer Untersuchungen bleiben unverändert."],
+  "İlacın adını, birimdeki mg değerini ve en az bir dozu yazın": ["Enter the drug name, the strength and at least one dose", "Name, Wirkstoffmenge und mindestens eine Dosis eingeben"],
+  "{0} zaten listede": ["{0} is already in the list", "{0} ist schon in der Liste"],
+  "{0} listeye eklendi": ["{0} added to the list", "{0} zur Liste hinzugefügt"],
+  "En az bir hayvan türü seçin": ["Choose at least one species", "Mindestens eine Tierart wählen"],
+  "Tedaviye en az bir satır yazın": ["Add at least one treatment line", "Mindestens eine Therapiezeile eintragen"],
+  "Listeden seçin": ["Choose from the list", "Aus der Liste wählen"],
+  "Hastalık listesinden": ["From the disease list", "Aus der Krankheitsliste"],
+  "Seçince tedavi ve dozlar hazırlanır": ["Prepares treatment and doses", "Erstellt Therapie und Dosen"],
+  "Silinmiş ilaç": ["Deleted drug", "Gelöschtes Medikament"],
+  "Tedavi planı: {0}": ["Treatment plan: {0}", "Therapieplan: {0}"],
+  "Hayvanı seçince dozlar hesaplanır.": ["Doses are calculated once you choose the patient.", "Dosen werden berechnet, sobald das Tier gewählt ist."],
+  "Kiloyu girin, dozlar kiloya göre hesaplanacak.": ["Enter the weight to calculate the doses.", "Gewicht eingeben, dann werden die Dosen berechnet."],
+  "Dozları buna göre değerlendirin.": ["Review the doses with this in mind.", "Dosen entsprechend prüfen."],
+  "Alerji kaydı var: {0}. Reçeteye alınmadı.": ["Allergy on file: {0}. Left out of the prescription.", "Allergie vermerkt: {0}. Nicht ins Rezept übernommen."],
+  "Üst sınır {0} mg uygulandı.": ["Upper limit of {0} mg applied.", "Obergrenze von {0} mg angewendet."],
+  "Doz bu forma tam bölünmüyor, başka form düşünün.": ["The dose does not fit this form well, consider another one.", "Die Dosis passt schlecht zu dieser Form, andere Form erwägen."],
+  "Dozları kontrol ettim, hekim olarak onaylıyorum": ["I checked the doses and approve them as the vet", "Ich habe die Dosen geprüft und gebe sie als Tierarzt frei"],
+  "Metni plana göre yeniden yaz": ["Rewrite the text from the plan", "Text nach Plan neu schreiben"],
+  "Hesaplanan miktar {0} idi.": ["The calculated amount was {0}.", "Berechnet waren {0}."],
+  "üst sınır": ["upper limit", "Obergrenze"],
+  "Dozlar {0} kg için, onay: {1}": ["Doses for {0} kg, approved by {1}", "Dosen für {0} kg, freigegeben: {1}"],
+  "Süspansiyon": ["Suspension", "Suspension"],
+  "Ksilitol içermeyen ürün seçin": ["Choose a xylitol-free product", "Produkt ohne Xylit wählen"],
+  "Bir seferde en çok 500 mg": ["At most 500 mg per dose", "Höchstens 500 mg pro Gabe"],
+  "Bir seferde en çok (mg)": ["Maximum per dose (mg)", "Höchstmenge pro Gabe (mg)"],
+  "Stoktaki ürün": ["Product in stock", "Produkt im Lager"],
+  "En az bir hayvan için doz yazın": ["Enter a dose for at least one species", "Dosis für mindestens eine Tierart eingeben"],
+  "Aşı takvimini türüne ve yaşına göre otomatik oluştur": ["Create the vaccine calendar automatically by species and age", "Impfkalender automatisch nach Tierart und Alter anlegen"],
+  "{0} kaydedildi, aşı takvimine {1} tarih yazıldı": ["{0} saved, {1} dates added to the vaccine calendar", "{0} gespeichert, {1} Termine im Impfkalender"],
+  "{0}. doz": ["dose {0}", "{0}. Dosis"],
+  "tekrar": ["booster", "Auffrischung"],
+  "Takvimi yeniden kur": ["Rebuild calendar", "Kalender neu anlegen"],
+  "Takvimi oluştur": ["Create calendar", "Kalender anlegen"],
+  "Tarihi değiştir": ["Change date", "Datum ändern"],
+  "Bu hasta için takvim oluşturulmamış. Tür ve yaşa göre bütün tarihleri tek dokunuşla yazabilirsiniz.": ["No calendar for this patient yet. One tap fills in all dates by species and age.", "Noch kein Kalender. Ein Tipp trägt alle Termine nach Tierart und Alter ein."],
+  "Aşı takvimi: {0}": ["Vaccine calendar: {0}", "Impfkalender: {0}"],
+  "{0}, {1}. Daha önce yapılan aşı varsa tarihini yazın.": ["{0}, {1}. Enter the date of any earlier vaccine.", "{0}, {1}. Datum früherer Impfungen eintragen."],
+  "Doğum tarihi yok, yetişkin kabul edildi. Daha önce yapılan aşı varsa tarihini yazın.": ["No birth date, treated as an adult. Enter the date of any earlier vaccine.", "Kein Geburtsdatum, gilt als erwachsen. Datum früherer Impfungen eintragen."],
+  "Son yapıldığı": ["Last given", "Zuletzt am"],
+  "Oluşacak takvim": ["Resulting calendar", "Neuer Kalender"],
+  "Takvimi kaydet": ["Save calendar", "Kalender speichern"],
+  "Seçilen aşı yok": ["No vaccine selected", "Keine Impfung gewählt"],
+  "{0}: aşı takvimi, {1} tarih": ["{0}: vaccine calendar, {1} dates", "{0}: Impfkalender, {1} Termine"],
+  "Aşı takvimi kaydedildi, {0} tarih": ["Vaccine calendar saved, {0} dates", "Impfkalender gespeichert, {0} Termine"],
+  "Bu aşının sonraki dozları da aynı kadar kaysın": ["Shift later doses of this vaccine by the same amount", "Spätere Dosen um gleich viele Tage verschieben"],
+  "Takvimden çıkar": ["Remove from calendar", "Aus dem Kalender nehmen"],
+  "İlk uygulama yaşı (hafta)": ["Age at first dose (weeks)", "Alter bei erster Gabe (Wochen)"],
+  "Yavruda kaç doz (boşsa yaşa göre)": ["Doses when young (blank: by age)", "Dosen beim Jungtier (leer: nach Alter)"],
+  "Yeni hastanın takvimine kendiliğinden girsin": ["Add to new patients automatically", "Bei neuen Patienten automatisch eintragen"],
+  "Sonuçlar": ["Results", "Befunde"],
+  "Radyoloji": ["Radiology", "Röntgen & Co."],
+  "Radyolojik görüntüler": ["Radiology images", "Radiologische Bilder"],
+  "Belgeler": ["Documents", "Dokumente"],
+  "Sonuç ekle": ["Add result", "Befund hinzufügen"],
+  "Görüntü ekle": ["Add image", "Bild hinzufügen"],
+  "Henüz tahlil sonucu yok": ["No lab results yet", "Noch keine Laborbefunde"],
+  "Henüz görüntü yok": ["No images yet", "Noch keine Bilder"],
+  "Onam formu veya belge eklenmemiş": ["No consent form or document yet", "Noch keine Einwilligung oder Dokumente"],
+  "Biyokimya": ["Biochemistry", "Biochemie"],
+  "İdrar tahlili": ["Urinalysis", "Urinanalyse"],
+  "Dışkı tahlili": ["Faecal exam", "Kotuntersuchung"],
+  "Hızlı test": ["Rapid test", "Schnelltest"],
+  "Sitoloji": ["Cytology", "Zytologie"],
+  "Diğer sonuç": ["Other result", "Anderer Befund"],
+  "Ekokardiyografi": ["Echocardiography", "Echokardiografie"],
+  "Tomografi": ["CT scan", "CT"],
+  "MR": ["MRI", "MRT"],
+  "düşük": ["low", "niedrig"],
+  "yüksek": ["high", "hoch"],
+  "normal": ["normal", "normal"],
+  "{0} sayfa": ["{0} pages", "{0} Seiten"],
+  "{0} değer aralık dışı": ["{0} out of range", "{0} außerhalb"],
+  "Türü": ["Type", "Art"],
+  "Fotoğraf çek": ["Take photo", "Foto aufnehmen"],
+  "Dosya seç": ["Choose file", "Datei wählen"],
+  "Elle yaz": ["Type in", "Eintippen"],
+  "Değerler": ["Values", "Werte"],
+  "Test": ["Test", "Test"],
+  "Değer": ["Value", "Wert"],
+  "Alt": ["Low", "Min."],
+  "Üst": ["High", "Max."],
+  "Alt sınır": ["Lower limit", "Untergrenze"],
+  "Üst sınır": ["Upper limit", "Obergrenze"],
+  "Sınırlar": ["Range", "Bereich"],
+  "Sınırları laboratuvarın kâğıdından yazın, aralık dışı değer kırmızı görünür.": ["Copy the limits from the lab sheet, values outside them turn red.", "Grenzen vom Laborblatt übernehmen, Abweichungen werden rot."],
+  "Başlık": ["Title", "Titel"],
+  "Boşsa türü yazılır": ["Uses the type if empty", "Leer: Art wird übernommen"],
+  "Hekim yorumu": ["Vet's comment", "Tierärztlicher Kommentar"],
+  "Yalnızca resim veya PDF eklenebilir": ["Only images or PDF files", "Nur Bilder oder PDF"],
+  "Sayfa {0}": ["Page {0}", "Seite {0}"],
+  "Döndür": ["Rotate", "Drehen"],
+  "Sayfayı kaldır": ["Remove page", "Seite entfernen"],
+  "Kamera burada açılamıyor. \"Dosya seç\" ile ekleyebilirsiniz.": ["The camera cannot open here. Use \"Choose file\".", "Kamera hier nicht verfügbar. Nutzen Sie „Datei wählen“."],
+  "Kağıdı kadraja sığdırın": ["Fit the sheet in the frame", "Blatt ganz ins Bild nehmen"],
+  "Bitti": ["Done", "Fertig"],
+  "Kamera izni verilmedi. Tarayıcıdan izin verin veya \"Dosya seç\" ile ekleyin.": ["Camera access was denied. Allow it in the browser or use \"Choose file\".", "Kamerazugriff abgelehnt. Im Browser erlauben oder „Datei wählen“ nutzen."],
+  "Kamera bulunamadı. \"Dosya seç\" ile ekleyebilirsiniz.": ["No camera found. Use \"Choose file\".", "Keine Kamera gefunden. Nutzen Sie „Datei wählen“."],
+  "{0} sayfa çekildi": ["{0} pages taken", "{0} Seiten aufgenommen"],
+  "Fotoğraf çekin, dosya seçin veya değerleri elle yazın": ["Take a photo, choose a file or type in the values", "Foto aufnehmen, Datei wählen oder Werte eintippen"],
+  "Fotoğraf çekin veya dosya seçin": ["Take a photo or choose a file", "Foto aufnehmen oder Datei wählen"],
+  "Sonuç eklendi": ["Result added", "Befund hinzugefügt"],
+  "Görüntü eklendi": ["Image added", "Bild hinzugefügt"],
+  "Yazdır": ["Print", "Drucken"],
+  "PDF olarak indir": ["Download as PDF", "Als PDF laden"],
+  "{0}: teşhis ve tedavi": ["{0}: diagnosis and treatment", "{0}: Diagnose und Therapie"],
+  "Henüz konmadı": ["Not set yet", "Noch offen"],
+  "Teşhis koy": ["Set diagnosis", "Diagnose stellen"],
+  "Değiştir": ["Change", "Ändern"],
+  "teşhis yok": ["no diagnosis", "keine Diagnose"],
+  "Teşhis ve görevler kaydedildi": ["Diagnosis and tasks saved", "Diagnose und Aufgaben gespeichert"]
 };
 
 /* ==========================================================================
@@ -1094,6 +1271,7 @@ const IK = {
   muayene: 'M6 3v6a4 4 0 008 0V3M10 13v3a5 5 0 0010 0v-2M20 14a2 2 0 100-4 2 2 0 000 4', asi: 'M14 4l6 6M17 7l-9 9-4 1 1-4 9-9M9 9l2 2M12 6l2 2M4 20l2-2', ameliyat: 'M4 20L15 9l3-5 2 2-5 3M4 20l7-2 4-9', yatis: 'M3 4h18v16H3zM7.500 4v16M12 4v16M16.500 4v16M3 12h18',
   bakim: 'M6 6a2.500 2.500 0 105 0 2.500 2.500 0 00-5 0zM6 18a2.500 2.500 0 105 0 2.500 2.500 0 00-5 0zM10.500 7.500L20 17M10.500 16.500L20 7', stok: 'M4 8l8-4 8 4v9l-8 4-8-4zM4 8l8 4 8-4M12 12v9', kasa: 'M3 6h18v12H3zM12 15a3 3 0 100-6 3 3 0 000 6zM6 9v.01M18 15v.01',
   hatirlatma: 'M4 5h16v11H9l-5 4zM8 9h8M8 12h5', personel: 'M12 11a4 4 0 100-8 4 4 0 000 8zM4 21c.6-5 3.500-7 8-7s7.400 2 8 7M12 16v3M10.500 17.500h3', log: 'M5 3h11l3 3v15H5zM8 9h8M8 13h8M8 17h5', ayar: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 9.500a2.500 2.500 0 100-5 2.500 2.500 0 000 5zM8 19.500a2.500 2.500 0 100-5 2.500 2.500 0 000 5z',
+  kamera: 'M4 7h3l2-3h6l2 3h3v13H4zM12 17a4 4 0 100-8 4 4 0 000 8z', hastalik: 'M8 4H5v17h14V4h-3M8 3h8v4H8zM12 10v7M8.500 13.500h7', don: 'M19 12a7 7 0 11-2-5M19 3v5h-5', yukari: 'M12 19V6M6 11l6-6 6 6',
   ara_tel: 'M6 3h3l2 5-2.500 1.500a11 11 0 006 6L16 13l5 2v3a3 3 0 01-3 3C10 21 3 14 3 6a3 3 0 013-3z',
   ara: 'M10.500 17a6.500 6.500 0 100-13 6.500 6.500 0 000 13zM15.500 15.500L21 21', doz: 'M8 3h8M9 3v5l-5 10a2 2 0 002 3h12a2 2 0 002-3L15 8V3M7 14h10', gunes: 'M12 16a4 4 0 100-8 4 4 0 000 8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M5 19l1.500-1.500M17.500 6.500L19 5', ay: 'M20 14A8 8 0 1110 4a6.500 6.500 0 0010 10z',
   kapat: 'M5 5l14 14M19 5L5 19', arti: 'M12 5v14M5 12h14', menu: 'M4 7h16M4 12h16M4 17h16', yazdir: 'M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z', geri: 'M9 7L4 12l5 5M4 12h11a5 5 0 010 10', sol: 'M15 5l-7 7 7 7', sag: 'M9 5l7 7-7 7', onay: 'M4 12.500l5 5L20 6.500', uyari: 'M12 4L2.500 20h19zM12 10v5M12 17.500v.01',
@@ -1247,7 +1425,7 @@ const ipucu = e => { const t = e.target.closest?.('[data-ip]'), k = $('#ipucu');
 
 /* ---------- menü ---------- */
 const MENU = [
-  ['Klinik', [['ana', 'Ana ekran', 'ana'], ['randevular', 'Randevular', 'randevu', 'randevu'], ['hastalar', 'Hastalar', 'hasta', 'hasta'], ['sahipler', 'Hasta sahipleri', 'sahip', 'sahip'], ['muayeneler', 'Muayeneler', 'muayene', 'muayene'], ['asilar', 'Aşı takvimi', 'asi', 'asi'], ['ameliyatlar', 'Ameliyat', 'ameliyat', 'ameliyat'], ['kafesler', 'Kafes haritası', 'yatis', 'yatis']]],
+  ['Klinik', [['ana', 'Ana ekran', 'ana'], ['randevular', 'Randevular', 'randevu', 'randevu'], ['hastalar', 'Hastalar', 'hasta', 'hasta'], ['sahipler', 'Hasta sahipleri', 'sahip', 'sahip'], ['muayeneler', 'Muayeneler', 'muayene', 'muayene'], ['hastaliklar', 'Hastalıklar', 'hastalik', 'muayene'], ['asilar', 'Aşı takvimi', 'asi', 'asi'], ['ameliyatlar', 'Ameliyat', 'ameliyat', 'ameliyat'], ['kafesler', 'Kafes haritası', 'yatis', 'yatis']]],
   ['Ticari', [['stok', 'Stok', 'stok', 'stok'], ['kasa', 'Kasa ve cari', 'kasa', 'kasa'], ['bakim', 'Bakım ve paket', 'bakim', 'bakim'], ['hatirlatmalar', 'Hatırlatmalar', 'hatirlatma', 'hatirlatma']]],
   ['Yönetim', [['personel', 'Personel ve roller', 'personel', 'personel'], ['loglar', 'Log kayıtları', 'log', 'log'], ['ayarlar', 'Ayarlar', 'ayar', 'ayar']]]
 ];
@@ -1330,7 +1508,13 @@ addEventListener('popstate', adrestenOku); addEventListener('hashchange', adrest
    ========================================================================== */
 const sahibi = h => al('HastaSahipleri', h.sahipId);
 const bugunkuler = (g = bugun()) => db.Randevular.filter(r => r.tarih === g && r.durum !== 'İptal').sort((a, b) => a.saat < b.saat ? -1 : 1);
-const asiListesi = () => { const m = new Map(); db.Asilar.forEach(a => { const k = a.hayvanId + a.asi, o = m.get(k); if (!o || a.tarih > o.tarih) m.set(k, a); }); return [...m.values()].filter(a => a.sonraki && al('Hayvanlar', a.hayvanId)?.durum !== 'Vefat').map(a => ({ ...a, h: al('Hayvanlar', a.hayvanId), kalan: fark(a.sonraki) })).sort((a, b) => a.kalan - b.kalan); };
+/* her aşı için sıradaki tarih: takvimde satır varsa oradan, yoksa son uygulamadan gelir */
+const asiListesi = () => {
+  const m = new Map(), k = x => x.hayvanId + x.asi; db.Asilar.forEach(a => { const o = m.get(k(a)); if (!o || a.tarih > o.tarih) m.set(k(a), a); });
+  const p = new Map(); db.AsiPlani.forEach(x => { const o = p.get(k(x)); if (!o || x.tarih < o.tarih) p.set(k(x), x); });
+  p.forEach((x, i) => m.set(i, { hayvanId: x.hayvanId, asi: x.asi, tarih: '', ...m.get(i), id: x.id, plan: x, sonraki: x.tarih }));
+  return [...m.values()].filter(a => a.sonraki && al('Hayvanlar', a.hayvanId)?.durum !== 'Vefat').map(a => ({ ...a, h: al('Hayvanlar', a.hayvanId), kalan: fark(a.sonraki) })).sort((a, b) => a.kalan - b.kalan);
+};
 const parazit = ad => db.AsiProtokolleri.find(p => p.ad === ad)?.parazit;
 const kritikStok = () => db.Stoklar.filter(s => kalan(s.id) <= s.kritik);
 const sktListesi = () => db.StokLotlari.filter(l => l.adet > 0 && fark(l.skt) <= db.Ayarlar.sktGun).sort((a, b) => a.skt < b.skt ? -1 : 1);
@@ -1410,16 +1594,16 @@ const hayvanFormu = (h = {}) => pencere(h.id ? L('{0} kartını düzenle', esc(h
   ${sec('Tür', 'tur', h.tur || 'Kedi', TURLER, { 'data-i': 'yuzOn' }, 'u')}${gir('Irk', 'irk', h.irk || '', {}, 'u')}${sec('Cinsiyet', 'cins', h.cins || 'Dişi', ['Dişi', 'Erkek'], {}, 'u')}
   ${gir('Doğum tarihi', 'dogum', h.dogum || '', { type: 'date', max: bugun() }, 'u')}${gir('Mikroçip numarası', 'chip', h.chip || '', { inputmode: 'numeric', pattern: '[0-9]{15}', title: L('15 haneli olmalı') }, 'u')}${gir('Pasaport no', 'pasaport', h.pasaport || '', {}, 'u')}
   ${sec('Kısırlaştırma', 'kisir', h.kisir ? '1' : '0', [['0', L('Yapılmadı')], ['1', L('Yapıldı')]], {}, 'u')}${gir('Alerjiler', 'alerji', h.alerji || '', {}, 'u')}${gir('Kronik hastalık', 'kronik', h.kronik || '', {}, 'u')}
-  <fieldset><legend>${L('Fotoğraf veya çizim')}</legend><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><span id="yuzOn">${kafa({ tur: 'Kedi', ...h }, 'm')}</span><div style="display:flex;gap:6px;flex-wrap:wrap" role="radiogroup" aria-label="${L('Tüy rengi')}">${TUYLER.map((t, i) => `<label style="cursor:pointer"><input class="gizli" type="radio" name="renk" value="${i}" ${i === (h.renk ?? 0) ? 'checked' : ''} data-i="yuzOn"><span class="renkk" style="display:block;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,${t[0]} 55%,${t[1]} 55%);border:2px solid var(--cizgi)"></span></label>`).join('')}</div>${tik(L('Çizgili veya dik kulaklı'), 'desen', h.desen % 2, { 'data-i': 'yuzOn' })}<label class="dg k">${ik('yukle')}${L('Fotoğraf seç')}<input class="gizli" type="file" accept="image/*" name="dosya" data-i="foto"></label><input type="hidden" name="foto" value="${esc(h.foto || '')}"></div></fieldset>${alt()}</form>`, true);
+  <fieldset><legend>${L('Fotoğraf veya çizim')}</legend><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><span id="yuzOn">${kafa({ tur: 'Kedi', ...h }, 'm')}</span><div style="display:flex;gap:6px;flex-wrap:wrap" role="radiogroup" aria-label="${L('Tüy rengi')}">${TUYLER.map((t, i) => `<label style="cursor:pointer"><input class="gizli" type="radio" name="renk" value="${i}" ${i === (h.renk ?? 0) ? 'checked' : ''} data-i="yuzOn"><span class="renkk" style="display:block;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,${t[0]} 55%,${t[1]} 55%);border:2px solid var(--cizgi)"></span></label>`).join('')}</div>${tik(L('Çizgili veya dik kulaklı'), 'desen', h.desen % 2, { 'data-i': 'yuzOn' })}<label class="dg k">${ik('yukle')}${L('Fotoğraf seç')}<input class="gizli" type="file" accept="image/*" name="dosya" data-i="foto"></label><input type="hidden" name="foto" value="${esc(h.foto || '')}"></div></fieldset>${h.id ? '' : `<div class="a t">${tik(L('Aşı takvimini türüne ve yaşına göre otomatik oluştur'), 'asiPlan', true)}</div>`}${alt()}</form>`, true);
 GIRDI.yuzOn = el => { const f = el.form, v = Object.fromEntries(new FormData(f)); $('#yuzOn').innerHTML = kafa({ ad: v.ad, tur: v.tur, renk: +v.renk, desen: v.desen ? 1 : 0, foto: v.foto }, 'm'); };
 const resimKucult = (dosya, en = 480, kalite = .82) => new Promise((ok, hata) => { const r = new Image(); r.onload = () => { const o = Math.min(1, en / Math.max(r.width, r.height)), c = document.createElement('canvas'); c.width = r.width * o; c.height = r.height * o; c.getContext('2d').drawImage(r, 0, 0, c.width, c.height); URL.revokeObjectURL(r.src); ok(c.toDataURL('image/jpeg', kalite)); }; r.onerror = () => hata(kural(L('Resim okunamadı'))); r.src = URL.createObjectURL(dosya); });
 GIRDI.foto = async el => { if (!el.files[0]) return; try { el.form.elements.foto.value = await resimKucult(el.files[0]); GIRDI.yuzOn(el); } catch (e) { bildir(e.message, 'kotu'); } };
 A.hayvanYeni = s => hayvanFormu(typeof s === 'string' ? { sahipId: +s } : {}); A.hayvanDuzenle = id => hayvanFormu(al('Hayvanlar', id));
 F.hayvan = (v, f, id) => {
   if (v.chip && db.Hayvanlar.some(h => h.chip === v.chip && h.id !== +id)) return bildir(L('Bu çip numarası başka bir hastada kayıtlı'), 'kotu');
-  delete v.dosya; const k = { ...v, sahipId: +v.sahipId, renk: +v.renk, desen: v.desen ? 1 : 0, kisir: v.kisir === '1' };
-  const s = id ? islem('Güncelleme', 'Hayvanlar', v.ad, () => guncelle('Hayvanlar', +id, k)) : islem('Ekleme', 'Hayvanlar', v.ad, () => koy('Hayvanlar', { durum: 'Normal', durumNot: '', kayit: bugun(), ...k }));
-  if (s) { bildir(L('{0} kaydedildi', v.ad)); $('#pencere').close(); id ? ciz() : A.git('hasta-' + s.id); }
+  const oto = v.asiPlan; let pl = []; delete v.dosya; delete v.asiPlan; const k = { ...v, sahipId: +v.sahipId, renk: +v.renk, desen: v.desen ? 1 : 0, kisir: v.kisir === '1' };
+  const s = id ? islem('Güncelleme', 'Hayvanlar', v.ad, () => guncelle('Hayvanlar', +id, k)) : islem('Ekleme', 'Hayvanlar', v.ad, () => { const h = koy('Hayvanlar', { durum: 'Normal', durumNot: '', kayit: bugun(), ...k }); if (oto) planKoy(h, pl = asiPlanla(h)); return h; });
+  if (s) { bildir(pl.length ? L('{0} kaydedildi, aşı takvimine {1} tarih yazıldı', v.ad, pl.length) : L('{0} kaydedildi', v.ad)); if (pl.length) S.f.hsk = 'asi'; $('#pencere').close(); id ? ciz() : A.git('hasta-' + s.id); }
 };
 A.hayvanSil = id => { const h = al('Hayvanlar', id); sebepSor(L('{0} kaydını sil', h.ad), L('Muayene, aşı, belge ve randevu kayıtları da silinir. Yönetici log ekranından geri alabilir.'), s => { const o = islem('Silme', 'Hayvanlar', h.ad, () => { if (db.Yatislar.some(y => y.hayvanId === h.id && !y.cikis)) throw kural(L('{0} şu an kafeste, önce çıkış yapın', h.ad)); BAGLI.Hayvanlar.forEach(([t]) => db[t].filter(r => r.hayvanId === h.id).forEach(r => sil(t, r.id))); sil('Hayvanlar', h.id); return { id: h.id }; }, { sebep: s }); if (o) A.git('hastalar'); return !!o; }, L('Sil')); };
 A.durum = id => { const h = al('Hayvanlar', id); pencere(L('Kayıp ve buluntu durumu'), `<form class="form" data-f="durum:${id}">${sec('Durum', 'durum', h.durum, HDURUM)}${gir('Tarih', 'durumTarih', h.durumTarih || bugun(), { type: 'date' })}${yaz('Son görüldüğü veya bulunduğu yer, not', 'durumNot', h.durumNot || '')}${alt()}</form>`); };
@@ -1429,11 +1613,11 @@ F.durum = (v, f, id) => { const h = al('Hayvanlar', id); if (islem('Güncelleme'
 const sonOlcum = (id, k) => db.Muayeneler.filter(m => m.hayvanId === id && m[k]).sort((a, b) => a.tarih < b.tarih ? 1 : -1)[0];
 EKRAN.hasta = id => {
   const h = al('Hayvanlar', id); if (!h) return `<div class="kart">${bos(L('Bu kayıt bulunamadı'))}</div>`;
-  const s = sahibi(h), sk = S.f.hsk || 'akis', ki = sonOlcum(id, 'kilo'), at = sonOlcum(id, 'ates'), yt = db.Yatislar.find(y => y.hayvanId === id && !y.cikis), as = asiListesi().filter(a => a.hayvanId === id), blg = db.Belgeler.filter(b => b.hayvanId === id);
-  return `<section class="kimlik">${kafa(h, 'b')}<div><h1>${esc(h.ad)}</h1><div class="bilgi"><span>${esc(L(h.tur))}, <b>${esc(h.irk)}</b></span><span>${esc(L(h.cins))}, ${h.kisir ? L('kısır') : L('kısır değil')}</span><span>${yas(h.dogum)}</span><span>${L('Sahibi')} ${izin('sahip') ? `<a href="#sahip-${s.id}"><b>${esc(s.ad)}</b></a>` : `<b>${esc(s.ad)}</b>`}</span></div><div class="bilgi"><span class="rakam">${ik('chip', 'k')} <b>${h.chip ? esc(h.chip.replace(/(\d{3})(?=\d)/g, '$1 ')) : L('Çip yok')}</b></span>${h.pasaport ? `<span>${L('Pasaport')} <b>${esc(h.pasaport)}</b></span>` : ''}</div><div class="etl">${h.durum !== 'Normal' ? et(`${L(h.durum)}${h.durumNot ? ': ' + h.durumNot : ''}`, 'kotu', 'uyari') : ''}${h.alerji ? et(`${L('Alerji')}: ${h.alerji}`, 'kotu', 'uyari') : ''}${h.kronik ? et(h.kronik, 'uyar') : ''}${yt ? et(L('Kafes {0}', al('Kafesler', yt.kafesId).ad), '', 'yatis') : ''}</div></div><div class="olcu"><div><div class="sayi">${ki ? fS(ki.kilo) + ' kg' : '–'}</div><span class="kucuk soluk">${L('Son kilo')}</span></div><div><div class="sayi">${at ? fS(at.ates, 1) + '°' : '–'}</div><span class="kucuk soluk">${L('Son ateş')}</span></div></div></section>
-  <div class="eylem">${duzen('muayene') ? dg(L('Muayene'), `muayeneYeni:${id}`, 'muayene', 'ana') : ''}${duzen('asi') ? dg(L('Aşı'), `asiYeni:${id}`, 'asi') : ''}${duzen('randevu') ? dg(L('Randevu'), `randevuHayvan:${id}`, 'randevu') : ''}${duzen('bakim') ? dg(L('Bakım'), `bakimYeni:${id}`, 'bakim') : ''}${duzen('ameliyat') ? dg(L('Ameliyat'), `ameliyatYeni:${id}`, 'ameliyat') : ''}${duzen('hasta') ? dg(L('Belge ekle'), `belgeYeni:${id}`, 'belge') : ''}${dg(L('Sağlık karnesi'), `karne:${id}`, 'yazdir', 'top')}${duzen('hasta') ? dg(L('Durum'), `durum:${id}`, 'uyari') + dg(L('Düzenle'), `hayvanDuzenle:${id}`, 'kalem') + dg(L('Sil'), `hayvanSil:${id}`, 'cop', 'kotu') : ''}</div>
-  ${sekmeler('hsk', [['akis', L('Zaman çizelgesi')], ['asi', L('Aşılar'), as.length], ['olcum', L('Kilo ve ateş')], ['belge', L('Belge kasası'), blg.length]], sk)}
-  ${sk === 'akis' ? akisCiz(h) : sk === 'asi' ? hastaAsi(h) : sk === 'olcum' ? olcumCiz(h) : belgeCiz(h, blg)}`;
+  const s = sahibi(h), sk = S.f.hsk || 'akis', ki = sonOlcum(id, 'kilo'), at = sonOlcum(id, 'ates'), yt = db.Yatislar.find(y => y.hayvanId === id && !y.cikis), as = asiListesi().filter(a => a.hayvanId === id), blg = g => db.Belgeler.filter(b => b.hayvanId === id && belgeGrup(b.tur) === g).length;
+  return `<section class="kimlik">${kafa(h, 'b')}<div><h1>${esc(h.ad)}</h1><div class="bilgi"><span>${esc(L(h.tur))}${h.irk ? `, <b>${esc(h.irk)}</b>` : ''}</span><span>${esc(L(h.cins))}, ${h.kisir ? L('kısır') : L('kısır değil')}</span><span>${yas(h.dogum)}</span><span>${L('Sahibi')} ${izin('sahip') ? `<a href="#sahip-${s.id}"><b>${esc(s.ad)}</b></a>` : `<b>${esc(s.ad)}</b>`}</span></div><div class="bilgi"><span class="rakam">${ik('chip', 'k')} <b>${h.chip ? esc(h.chip.replace(/(\d{3})(?=\d)/g, '$1 ')) : L('Çip yok')}</b></span>${h.pasaport ? `<span>${L('Pasaport')} <b>${esc(h.pasaport)}</b></span>` : ''}</div><div class="etl">${h.durum !== 'Normal' ? et(`${L(h.durum)}${h.durumNot ? ': ' + h.durumNot : ''}`, 'kotu', 'uyari') : ''}${h.alerji ? et(`${L('Alerji')}: ${h.alerji}`, 'kotu', 'uyari') : ''}${h.kronik ? et(h.kronik, 'uyar') : ''}${yt ? et(L('Kafes {0}', al('Kafesler', yt.kafesId).ad), '', 'yatis') : ''}</div></div><div class="olcu"><div><div class="sayi">${ki ? fS(ki.kilo) + ' kg' : '–'}</div><span class="kucuk soluk">${L('Son kilo')}</span></div><div><div class="sayi">${at ? fS(at.ates, 1) + '°' : '–'}</div><span class="kucuk soluk">${L('Son ateş')}</span></div></div></section>
+  <div class="eylem">${duzen('muayene') ? dg(L('Muayene'), `muayeneYeni:${id}`, 'muayene', 'ana') : ''}${duzen('asi') ? dg(L('Aşı'), `asiYeni:${id}`, 'asi') : ''}${duzen('randevu') ? dg(L('Randevu'), `randevuHayvan:${id}`, 'randevu') : ''}${duzen('bakim') ? dg(L('Bakım'), `bakimYeni:${id}`, 'bakim') : ''}${duzen('ameliyat') ? dg(L('Ameliyat'), `ameliyatYeni:${id}`, 'ameliyat') : ''}${duzen('hasta') ? dg(L('Sonuç ekle'), `belgeYeni:${id}:sonuc`, 'kamera') : ''}${dg(L('Sağlık karnesi'), `karne:${id}`, 'yazdir', 'top')}${duzen('hasta') ? dg(L('Durum'), `durum:${id}`, 'uyari') + dg(L('Düzenle'), `hayvanDuzenle:${id}`, 'kalem') + dg(L('Sil'), `hayvanSil:${id}`, 'cop', 'kotu') : ''}</div>
+  ${sekmeler('hsk', [['akis', L('Zaman çizelgesi')], ['sonuc', L('Sonuçlar'), blg('sonuc')], ['radyo', L('Radyoloji'), blg('radyo')], ['asi', L('Aşılar'), as.length], ['olcum', L('Kilo ve ateş')], ['belge', L('Belgeler'), blg('belge')]], sk)}
+  ${sk === 'akis' ? akisCiz(h) : sk === 'asi' ? hastaAsi(h) : sk === 'olcum' ? olcumCiz(h) : belgeCiz(h, sk)}`;
 };
 const NOKTA = { Doğum: ['dogum', ''], Muayene: ['muayene', ''], Aşı: ['asi', 'asi'], Belge: ['belge', ''], Stok: ['stok', 'stk'], Ameliyat: ['ameliyat', 'amel'], Yatış: ['yatis', ''], Bakım: ['bakim', ''] };
 function akisOlaylari(h) {
@@ -1444,7 +1628,7 @@ function akisOlaylari(h) {
   db.Belgeler.filter(b => b.hayvanId === id).forEach(b => ek(b.tarih, 'Belge', b.ad, L(b.tur), `belge:${b.id}`));
   db.Bakimlar.filter(b => b.hayvanId === id).forEach(b => ek(b.tarih, 'Bakım', L(b.tur), b.not || ''));
   db.Ameliyatlar.filter(a => a.hayvanId === id).forEach(a => ek(a.tarih, 'Ameliyat', a.ad, `${L(a.durum)} · ${personelAd(a.hekimId)}`, izin('ameliyat') ? `ameliyat:${a.id}` : '', 'Ameliyat' + a.id));
-  db.Yatislar.filter(y => y.hayvanId === id).forEach(y => { ek(y.giris, 'Yatış', L('{0} girişi, kafes {1}', L(y.tip), al('Kafesler', y.kafesId).ad), y.not || ''); if (y.cikis) ek(y.cikis, 'Yatış', L('Kafesten çıkış'), ''); });
+  db.Yatislar.filter(y => y.hayvanId === id).forEach(y => { ek(y.giris, 'Yatış', L('{0} girişi, kafes {1}', L(y.tip), al('Kafesler', y.kafesId).ad), [y.teshis, y.not].filter(Boolean).join(' · ')); if (y.cikis) ek(y.cikis, 'Yatış', L('Kafesten çıkış'), ''); });
   const kay = { Muayene: 'Muayeneler', Aşı: 'Asilar', Ameliyat: 'Ameliyatlar', Yatış: 'Yatislar' }, g = new Map();
   db.StokHareketleri.filter(x => kay[x.kaynak] && al(kay[x.kaynak], x.kaynakId)?.hayvanId === id).forEach(x => { const k = x.kaynak + x.kaynakId + x.tarih; g.set(k, [...(g.get(k) || []), x]); });
   g.forEach(l => ek(l[0].tarih, 'Stok', l[0].miktar < 0 ? L('Stoktan düştü') : L('Stoka iade'), l.map(x => `${al('Stoklar', x.stokId).ad} ${fS(Math.abs(x.miktar))} ${L(al('Stoklar', x.stokId).birim)}`).join(', '), '', l[0].kaynak + l[0].kaynakId));
@@ -1455,7 +1639,7 @@ function akisCiz(h) {
   const hep = akisOlaylari(h), sz = S.f.aks || '', l = hep.filter(o => !sz || o.tur === sz), turler = [...new Set(hep.map(o => o.tur))];
   return `<section class="kart"><header><h2>${L('Doğumdan bugüne')}</h2><select class="sade sag" style="width:auto" id="aks" name="aks" data-i="suz" aria-label="${L('Olay türü')}">${secenekler([['', L('Tüm olaylar')], ...turler], sz)}</select></header><ol class="akis">${l.map(o => `<li><time>${fT(o.t)}</time><span class="nk ${NOKTA[o.tur][1]}">${ik(NOKTA[o.tur][0])}</span><div class="icer">${o.act ? `<a href="#" class="ad" data-a="${o.act}">${esc(o.b)}</a>` : `<span class="ad">${esc(o.b)}</span>`}${o.a ? `<p class="kucuk">${esc(o.a)}</p>` : ''}</div></li>`).join('')}</ol></section>`;
 }
-const hastaAsi = h => { const g = db.Asilar.filter(a => a.hayvanId === h.id).sort((a, b) => a.tarih < b.tarih ? 1 : -1), l = asiListesi().filter(a => a.hayvanId === h.id); return `${l.length ? `<div class="izgara i3" style="margin-bottom:16px">${l.map(a => `<div class="kart"><h3>${esc(L(a.asi))}</h3><p class="soluk" style="margin:4px 0 8px">${L('Sonraki doz')} ${fT(a.sonraki)}</p>${kalanEt(a.kalan)}</div>`).join('')}</div>` : ''}${tablo([L('Tarih'), L('Aşı'), L('Lot'), L('Sonraki doz'), L('Hekim'), ''], g.map(a => ({ h: [fT(a.tarih), `<b>${esc(L(a.asi))}</b>`, esc(a.lot || L('Başka klinik')), fT(a.sonraki), esc(personelAd(a.hekimId)), duzen('asi') ? `<button class="ikb s" data-a="asiSil:${a.id}" aria-label="${L('Sil')}">${ik('cop')}</button>` : ''] })), { bos: L('Aşı kaydı yok'), m: ['n', 'bas', '', '', 'gizle', 'sag'] })}`; };
+const hastaAsi = h => { const g = db.Asilar.filter(a => a.hayvanId === h.id).sort((a, b) => a.tarih < b.tarih ? 1 : -1), l = asiListesi().filter(a => a.hayvanId === h.id); return `${planCizelge(h)}${l.some(a => !a.plan) ? `<div class="izgara i3" style="margin-bottom:16px">${l.filter(a => !a.plan).map(a => `<div class="kart"><h3>${esc(L(a.asi))}</h3><p class="soluk" style="margin:4px 0 8px">${L('Sonraki doz')} ${fT(a.sonraki)}</p>${kalanEt(a.kalan)}</div>`).join('')}</div>` : ''}${tablo([L('Tarih'), L('Aşı'), L('Lot'), L('Sonraki doz'), L('Hekim'), ''], g.map(a => ({ h: [fT(a.tarih), `<b>${esc(L(a.asi))}</b>`, esc(a.lot || L('Başka klinik')), fT(a.sonraki), esc(personelAd(a.hekimId)), duzen('asi') ? `<button class="ikb s" data-a="asiSil:${a.id}" aria-label="${L('Sil')}">${ik('cop')}</button>` : ''] })), { bos: L('Aşı kaydı yok'), m: ['n', 'bas', '', '', 'gizle', 'sag'] })}`; };
 const REFERANS = { Kedi: [38, 39.2], Köpek: [38, 39.2] };
 function olcumCiz(h) {
   const m = db.Muayeneler.filter(x => x.hayvanId === h.id).sort((a, b) => a.tarih < b.tarih ? -1 : 1), v = k => m.filter(x => x[k]).map(x => ({ t: x.tarih.slice(0, 10), d: x[k] })), vk = m.filter(x => x.vks).at(-1), rf = REFERANS[h.tur];
@@ -1464,16 +1648,6 @@ function olcumCiz(h) {
 }
 const vksCiz = v => `<div class="vks" role="img" aria-label="${L('Vücut kondisyon skoru')} ${v || '–'}/9">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `<i class="${i === v ? 'su' : i === 4 || i === 5 ? 'ideal' : ''}">${i}</i>`).join('')}</div><div class="kucuk soluk" style="display:flex;justify-content:space-between"><span>${L('Çok zayıf')}</span><span>${L('İdeal 4–5')}</span><span>${L('Obez')}</span></div>`;
 
-/* ---- belge kasası ---- */
-const BELGE_TUR = ['Röntgen', 'Kan tahlili', 'Ultrason', 'Onam formu', 'Diğer'];
-const belgeCiz = (h, l) => `<section class="kart"><header><h2>${L('Belge kasası')}</h2>${duzen('hasta') ? `<span class="sag">${dg(L('Belge ekle'), `belgeYeni:${h.id}`, 'arti', 'k')}</span>` : ''}</header>${l.length ? `<div class="belgeler">${[...l].sort((a, b) => a.tarih < b.tarih ? 1 : -1).map(b => `<button class="belge" data-a="belge:${b.id}"><div class="on">${b.veri.startsWith('data:image') ? `<img src="${esc(b.veri)}" alt="">` : ik('belge')}</div><div class="alt"><b>${esc(b.ad)}</b><div class="kucuk soluk">${esc(L(b.tur))} · ${fT(b.tarih)}</div></div></button>`).join('')}</div>` : bos(L('Röntgen, tahlil veya onam formu eklenmemiş'), 'Köpek', 1)}</section>`;
-A.belgeYeni = id => pencere(L('Belge ekle'), `<form class="form" data-f="belge:${id}">${gir('Belge adı', 'ad', '', { required: true })}${sec('Belge türü', 'tur', 'Röntgen', BELGE_TUR)}${gir('Tarih', 'tarih', bugun(), { type: 'date', required: true })}${gir('Dosya', 'dosya', '', { type: 'file', accept: 'image/*,application/pdf', required: true }, '', L('Resim veya PDF, en fazla 8 MB'))}${yaz('Not', 'not')}${alt()}</form>`);
-F.belge = async (v, f, id) => {
-  const d = v.dosya; if (d.size > 8e6) return bildir(L('Dosya 8 MB’tan büyük'), 'kotu');
-  try { const veri = d.type.startsWith('image/') ? await resimKucult(d, 1600, .85) : await new Promise((ok, hata) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = hata; r.readAsDataURL(d); }); if (islem('Ekleme', 'Belgeler', `${al('Hayvanlar', id).ad}: ${v.ad}`, () => koy('Belgeler', { hayvanId: +id, ad: v.ad, tur: v.tur, tarih: v.tarih, not: v.not, veri }))) { S.f.hsk = 'belge'; bildir(L('Belge eklendi')); kapatVeCiz(); } } catch (e) { bildir(L('Dosya okunamadı'), 'kotu'); }
-};
-A.belge = id => { const b = al('Belgeler', id); pencere(esc(b.ad), `<p class="soluk" style="margin-bottom:10px">${esc(L(b.tur))} · ${fT(b.tarih)}${b.not ? ' · ' + esc(b.not) : ''}</p>${b.veri.startsWith('data:image') ? `<img src="${esc(b.veri)}" alt="${esc(b.ad)}" style="width:100%;border-radius:12px">` : `<iframe src="${esc(b.veri)}" title="${esc(b.ad)}" style="width:100%;height:60vh;border:0;border-radius:12px"></iframe>`}<div class="formalt"><a class="dg" download="${esc(b.ad)}" href="${esc(b.veri)}">${ik('belge')}${L('İndir')}</a>${duzen('hasta') ? dg(L('Sil'), `belgeSil:${id}`, 'cop', 'kotu') : ''}</div>`, true); };
-A.belgeSil = id => { const b = al('Belgeler', id); sebepSor(L('Belgeyi sil'), b.ad, s => !!islem('Silme', 'Belgeler', b.ad, () => { sil('Belgeler', b.id); return { id: b.id }; }, { sebep: s }), L('Sil')); };
 
 /* ================= MUAYENE ================= */
 EKRAN.muayeneler = () => {
@@ -1484,19 +1658,20 @@ A.dahaMuayene = () => { S.f.mn = (S.f.mn || 25) + 25; ciz(); };
 const ILAC_KAT = ['İlaç', 'Sarf', 'Antiparaziter', 'Mama'];
 A.muayeneYeni = (hid, rid) => {
   const id = typeof hid === 'string' ? hid : '', h = id && al('Hayvanlar', id), k = h && sonOlcum(h.id, 'kilo');
-  pencere(L('Muayene kaydı'), `<form class="form" data-f="muayene:"><input type="hidden" name="randevuId" value="${typeof rid === 'string' ? rid : ''}">${sec('Hayvan', 'hayvanId', id, hayvanSec(), { required: true, 'data-i': 'muayeneHayvan' })}${sec('Hekim', 'hekimId', varsayilanHekim(), hekimSec())}<div class="a t" id="alerjiKutu" style="font-weight:400">${alerjiKutu(h)}</div>
+  PLAN = null; pencere(L('Muayene kaydı'), `<form class="form" data-f="muayene:"><input type="hidden" name="randevuId" value="${typeof rid === 'string' ? rid : ''}">${sec('Hayvan', 'hayvanId', id, hayvanSec(), { required: true, 'data-i': 'muayeneHayvan' })}${sec('Hekim', 'hekimId', varsayilanHekim(), hekimSec())}<div class="a t" id="alerjiKutu" style="font-weight:400">${alerjiKutu(h)}</div>
   ${yaz('Şikayet', 'sikayet', '', { required: true })}${gir('Kilo (kg)', 'kilo', '', { type: 'number', step: '0.01', min: '0.01', max: 120, inputmode: 'decimal', 'data-i': 'dozTaze' }, 'u cift', k ? L('Son: {0} kg, {1}', fS(k.kilo), fT(k.tarih)) : '')}${gir('Ateş (°C)', 'ates', '', { type: 'number', step: '0.1', min: 30, max: 44, inputmode: 'decimal' }, 'u cift')}${sec('Vücut kondisyon skoru', 'vks', '5', [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => [i, `${i}/9`]), {}, 'u')}
-  ${gir('Teşhis', 'teshis', '', { required: true }, 't')}${yaz('Uygulanan tedavi', 'tedavi')}<details class="a t"><summary style="cursor:pointer;min-height:36px">${ik('doz')} ${L('Doz hesaplayıcı')}</summary><div id="dozSonuc" data-hedef="tedavi" style="font-weight:400"></div></details>
+  ${teshisAlani(h?.tur, '', '', { required: true })}${yaz('Uygulanan tedavi', 'tedavi')}<details class="a t"><summary style="cursor:pointer;min-height:36px">${ik('doz')} ${L('Doz hesaplayıcı')}</summary><div id="dozSonuc" data-hedef="tedavi" style="font-weight:400"></div></details>
   ${kalemAlani(ILAC_KAT, L('Kullanılan ilaç ve ürünler'))}${yaz('Reçete', 'recete')}${gir('Sonraki kontrol', 'kontrol', '', { type: 'date', min: bugun() }, 'u')}${gir('Muayene ücreti (₺)', 'ucret', 900, { type: 'number', min: 0, step: '0.01', 'data-i': 'odeme' }, 'u')}<div class="a u" style="justify-content:flex-end">${tik(L('Kontrol randevusu aç'), 'kontrolR', true)}</div>${odemeAlani(900)}${alt()}</form>`, true);
   dozCiz();
 };
 const alerjiKutu = h => h?.alerji ? `<div class="uyarikutu kotu">${ik('uyari')}<span>${L('Alerji')}: ${esc(h.alerji)}</span></div>` : '';
-GIRDI.muayeneHayvan = el => { $('#alerjiKutu').innerHTML = alerjiKutu(al('Hayvanlar', el.value)); dozCiz(); };
+const hastalikTaze = (f, h) => { const s = f.elements.hastalikId, v = s.value; s.innerHTML = secenekler(hastalikSec(h?.tur), v); planKur(f); };
+GIRDI.muayeneHayvan = el => { const h = al('Hayvanlar', el.value); $('#alerjiKutu').innerHTML = alerjiKutu(h); hastalikTaze(el.form, h); dozCiz(); };
 F.muayene = (v, f) => {
   const h = al('Hayvanlar', v.hayvanId), kl = kalemOku(f), ucret = +v.ucret || 0, top = r2(ucret + kalemTutar(kl)), od = odenenOku(v, top);
-  if (od > top) return bildir(L('Alınan tutar toplamdan büyük olamaz'), 'kotu');
+  if (od > top) return bildir(L('Alınan tutar toplamdan büyük olamaz'), 'kotu'); if (planEksik(v)) return bildir(L('Önce hekim onayını işaretleyin'), 'kotu');
   const m = islem('Ekleme', 'Muayeneler', `${h.ad}: ${v.teshis}`, () => {
-    const m = koy('Muayeneler', { hayvanId: h.id, hekimId: +v.hekimId, tarih: simdi(), sikayet: v.sikayet, kilo: +v.kilo || null, ates: +v.ates || null, vks: +v.vks || null, teshis: v.teshis, tedavi: v.tedavi, recete: v.recete, kontrol: v.kontrol, ucret, kalemler: kl });
+    const m = koy('Muayeneler', { hayvanId: h.id, hekimId: +v.hekimId, tarih: simdi(), sikayet: v.sikayet, kilo: +v.kilo || null, ates: +v.ates || null, vks: +v.vks || null, teshis: v.teshis, tedavi: v.tedavi, recete: v.recete, kontrol: v.kontrol, ucret, kalemler: kl, ...planKayit(v) });
     kl.forEach(k => stokDus(k.stokId, k.adet, 'Muayene', m.id)); ucretlendir(h, top, od, v.yontem, 'Muayene', 'Muayene', m.id, `${h.ad}: ${v.teshis}`);
     if (v.kontrol && v.kontrolR) koy('Randevular', { durum: 'Bekliyor', hayvanId: h.id, hekimId: +v.hekimId, tarih: v.kontrol, saat: bosSaat(v.kontrol, +v.hekimId), sure: 30, tur: 'Kontrol', not: v.teshis });
     if (v.randevuId) guncelle('Randevular', +v.randevuId, { durum: 'Tamamlandı' }); return m;
@@ -1506,7 +1681,7 @@ F.muayene = (v, f) => {
 const bosSaat = (g, hk) => { for (let d = 600; d < 1110; d += 30) { const s = `${pad(Math.floor(d / 60))}:${pad(d % 60)}`; if (!cakisma({ tarih: g, saat: s, sure: 30, hekimId: hk })) return s; } return '10:00'; };
 A.muayene = id => {
   const m = al('Muayeneler', id), h = al('Hayvanlar', m.hayvanId), b = (e, v) => v ? `<div style="margin-bottom:12px"><div class="kucuk soluk">${L(e)}</div><div style="white-space:pre-line">${esc(v)}</div></div>` : '';
-  pencere(`${esc(h.ad)}: ${esc(m.teshis)}`, `<div class="satir" style="margin-bottom:12px">${kafa(h, 'm')}<div class="g"><p>${fTS(m.tarih)} · ${esc(personelAd(m.hekimId))}</p><p class="soluk">${m.kilo ? fS(m.kilo) + ' kg' : ''} ${m.ates ? '· ' + fS(m.ates, 1) + ' °C' : ''} ${m.vks ? '· ' + L('skor {0}/9', m.vks) : ''}</p></div></div><div class="izgara i2" style="gap:0 24px"><div>${b('Şikayet', m.sikayet)}${b('Uygulanan tedavi', m.tedavi)}</div><div>${b('Reçete', m.recete)}${b('Sonraki kontrol', m.kontrol && fT(m.kontrol))}</div></div>${m.kalemler.length ? `<h3 style="margin:6px 0">${L('Kullanılan ilaç ve ürünler')}</h3>${m.kalemler.map(k => `<div class="satir"><span class="g">${esc(al('Stoklar', k.stokId).ad)}</span><span class="rakam">${fS(k.adet)} ${esc(L(al('Stoklar', k.stokId).birim))}</span><b class="rakam">${fP(k.adet * k.fiyat)}</b></div>`).join('')}` : ''}<div class="satir"><span class="g kalin">${L('Toplam')}</span><b class="sayi" style="font-size:20px">${fP(m.ucret + kalemTutar(m.kalemler))}</b></div><div class="formalt">${m.recete ? dg(L('Reçete yazdır'), `receteYazdir:${id}`, 'yazdir') : ''}${dg(L('Fiş yazdır'), `fis:Muayene:${id}`, 'yazdir')}${duzen('muayene') ? dg(L('Metni düzenle'), `muayeneDuzenle:${id}`, 'kalem') + dg(L('Sil'), `muayeneSil:${id}`, 'cop', 'kotu') : ''}</div>`, true);
+  pencere(`${esc(h.ad)}: ${esc(m.teshis)}`, `<div class="satir" style="margin-bottom:12px">${kafa(h, 'm')}<div class="g"><p>${fTS(m.tarih)} · ${esc(personelAd(m.hekimId))}</p><p class="soluk">${m.kilo ? fS(m.kilo) + ' kg' : ''} ${m.ates ? '· ' + fS(m.ates, 1) + ' °C' : ''} ${m.vks ? '· ' + L('skor {0}/9', m.vks) : ''}</p></div></div><div class="izgara i2" style="gap:0 24px"><div>${b('Şikayet', m.sikayet)}${b('Uygulanan tedavi', m.tedavi)}</div><div>${b('Reçete', m.recete)}${m.dozOnay ? `<p style="margin-bottom:12px">${et(L('Dozlar {0} kg için, onay: {1}', fS(m.dozOnay.kilo), personelAd(m.dozOnay.kisi)), 'iyi', 'onay')}</p>` : ''}${b('Sonraki kontrol', m.kontrol && fT(m.kontrol))}</div></div>${m.kalemler.length ? `<h3 style="margin:6px 0">${L('Kullanılan ilaç ve ürünler')}</h3>${m.kalemler.map(k => `<div class="satir"><span class="g">${esc(al('Stoklar', k.stokId).ad)}</span><span class="rakam">${fS(k.adet)} ${esc(L(al('Stoklar', k.stokId).birim))}</span><b class="rakam">${fP(k.adet * k.fiyat)}</b></div>`).join('')}` : ''}<div class="satir"><span class="g kalin">${L('Toplam')}</span><b class="sayi" style="font-size:20px">${fP(m.ucret + kalemTutar(m.kalemler))}</b></div><div class="formalt">${m.recete ? dg(L('Reçete yazdır'), `receteYazdir:${id}`, 'yazdir') : ''}${dg(L('Fiş yazdır'), `fis:Muayene:${id}`, 'yazdir')}${duzen('muayene') ? dg(L('Metni düzenle'), `muayeneDuzenle:${id}`, 'kalem') + dg(L('Sil'), `muayeneSil:${id}`, 'cop', 'kotu') : ''}</div>`, true);
 };
 A.muayeneDuzenle = id => { const m = al('Muayeneler', id); pencere(L('Muayeneyi düzenle'), `<form class="form" data-f="muayeneDuzenle:${id}">${yaz('Şikayet', 'sikayet', m.sikayet, { required: true })}${gir('Kilo (kg)', 'kilo', m.kilo || '', { type: 'number', step: '0.01', min: '0.01', max: 120 }, 'u')}${gir('Ateş (°C)', 'ates', m.ates || '', { type: 'number', step: '0.1', min: 30, max: 44 }, 'u')}${sec('Vücut kondisyon skoru', 'vks', m.vks, [1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => [i, `${i}/9`]), {}, 'u')}${gir('Teşhis', 'teshis', m.teshis, { required: true }, 't')}${yaz('Uygulanan tedavi', 'tedavi', m.tedavi)}${yaz('Reçete', 'recete', m.recete)}${gir('Sonraki kontrol', 'kontrol', m.kontrol, { type: 'date' })}<p class="a t soluk" style="font-weight:400">${L('İlaç ve ücret değişecekse kaydı silip yeniden girin; stok ve cari böyle doğru kalır.')}</p>${alt()}</form>`, true); };
 F.muayeneDuzenle = (v, f, id) => { const m = al('Muayeneler', id); if (islem('Güncelleme', 'Muayeneler', `${al('Hayvanlar', m.hayvanId).ad}: ${v.teshis}`, () => guncelle('Muayeneler', +id, { ...v, kilo: +v.kilo || null, ates: +v.ates || null, vks: +v.vks }))) kapatVeCiz(); };
@@ -1514,20 +1689,20 @@ A.muayeneSil = id => { const m = al('Muayeneler', id), ad = `${al('Hayvanlar', m
 
 /* ================= DOZ HESAPLAYICI ================= */
 A.dozAc = () => { const h = S.yol === 'hasta' && al('Hayvanlar', S.arg), k = h && sonOlcum(h.id, 'kilo'); pencere(L('Doz hesaplayıcı'), `<form class="form" onsubmit="return false">${sec('Tür', 'tur', h ? h.tur : 'Köpek', TURLER, { 'data-i': 'dozTaze' })}${gir('Kilo (kg)', 'kilo', k?.kilo || '', { type: 'number', step: '0.01', min: '0.01', max: 120, 'data-i': 'dozTaze', autofocus: true })}</form><div id="dozSonuc" data-hedef="" style="margin-top:14px"></div>`, true); dozCiz(); };
-GIRDI.dozTaze = () => dozCiz();
+GIRDI.dozTaze = el => { dozCiz(); if (el.form.elements.hastalikId) planKur(el.form); };
 function dozCiz() {
   const k = $('#dozSonuc'), f = $('#pencere form'); if (!k) return; const h = f.elements.hayvanId && al('Hayvanlar', f.elements.hayvanId.value), tur = f.elements.tur?.value || h?.tur, kg = +f.elements.kilo.value, alanAd = { Kedi: 'kedi', Köpek: 'kopek' }[tur];
   const uyari = `<div class="uyarikutu" style="margin-bottom:10px">${ik('uyari')}<span>${L('Uyarı amaçlıdır, hekim onayı gerekir. Kullanmadan önce ürünün prospektüsüyle karşılaştırın.')}</span></div>`;
   if (!tur || !kg) k.innerHTML = uyari + `<p class="soluk">${L('Tür ve kilo girilince hesaplanır.')}</p>`;
   else if (!alanAd) k.innerHTML = uyari + `<p>${L('{0} için kayıtlı doz yok. Hekim belirlemeli.', L(tur))}</p>`;
-  else k.innerHTML = uyari + db.DozListesi.filter(d => d[alanAd] > 0).map(d => { const mg = kg * d[alanAd], ml = mg / d.kons, m = `${d.ad}: ${fS(mg, 2)} mg = ${fS(ml, 2)} ml ${d.yol}`; return `<div class="satir" style="flex-wrap:wrap"><div class="g" style="min-width:200px"><b>${esc(d.ad)}</b><div class="kucuk soluk">${fS(d[alanAd])} mg/kg · ${fS(d.kons)} mg/ml · ${esc(d.yol)}${d.not ? ' · ' + esc(L(d.not)) : ''}</div></div><div class="rakam sagda"><b class="sayi" style="font-size:20px">${fS(ml, 2)} ml</b><div class="kucuk soluk">${fS(mg, 2)} mg</div></div><label class="tik kucuk"><input type="checkbox" data-onay><span>${L('Hekim onaylıyor')}</span></label><button type="button" class="dg k" data-a="dozEkle" data-m="${esc(m)}">${k.dataset.hedef ? L('Tedaviye ekle') : L('Kopyala')}</button></div>`; }).join('') + (h?.alerji ? alerjiKutu(h) : '');
+  else k.innerHTML = uyari + db.DozListesi.filter(d => d[alanAd] > 0).map(d => { const r = dozHesapla(d, tur, kg), b = birimi(d), mt = `${fAdet(r.adet, b)} ${L(b)}`, m = `${d.ad}: ${fS(r.adet * d.kons, 2)} mg = ${mt}, ${yolAd(d.yol)}`; return `<div class="satir" style="flex-wrap:wrap"><div class="g" style="min-width:200px"><b>${esc(d.ad)}</b>${h && alerjiUyar(h, d) ? ' ' + et(L('Alerji'), 'kotu', 'uyari') : ''}<div class="kucuk soluk">${fS(d[alanAd])} mg/kg · ${fS(d.kons)} mg/${L(b)} · ${yolAd(d.yol)}${d.not ? ' · ' + esc(L(d.not)) : ''}</div></div><div class="rakam sagda"><b class="sayi" style="font-size:20px">${mt}</b><div class="kucuk soluk">${fS(r.mg, 2)} mg${r.sinir ? ' · ' + L('üst sınır') : ''}</div></div><label class="tik kucuk"><input type="checkbox" data-onay><span>${L('Hekim onaylıyor')}</span></label><button type="button" class="dg k" data-a="dozEkle" data-m="${esc(m)}">${k.dataset.hedef ? L('Tedaviye ekle') : L('Kopyala')}</button></div>`; }).join('') + (h?.alerji ? alerjiKutu(h) : '');
 }
 A.dozEkle = (_, el) => { if (!$('[data-onay]', el.closest('.satir')).checked) return bildir(L('Önce hekim onayını işaretleyin'), 'kotu'); if (!duzen('muayene') && !duzen('ameliyat')) return; const h = $('#dozSonuc').dataset.hedef; if (h) { const t = $('#pencere form').elements[h]; t.value += (t.value ? '\n' : '') + el.dataset.m; bildir(L('Tedaviye eklendi')); } else kopyala(el.dataset.m); };
 const kopyala = async m => { try { await navigator.clipboard.writeText(m); bildir(L('Kopyalandı')); } catch { bildir(L('Kopyalanamadı, metni elle seçin'), 'kotu'); } };
 
 /* ================= AŞI TAKVİMİ ================= */
 EKRAN.asilar = () => {
-  const l = asiListesi(), sk = S.f.ask || 'gec', y = db.Ayarlar.yaklasanGun, g = { gec: l.filter(a => a.kalan < 0), yak: l.filter(a => a.kalan >= 0 && a.kalan <= y), ay: l.filter(a => a.kalan > y && a.kalan <= 30), hep: [...db.Asilar].sort((a, b) => a.tarih < b.tarih ? 1 : -1) }, satir = a => ({ h: [hSatir(a.h, `${esc(sahibi(a.h).ad)} · <span class="rakam">${esc(sahibi(a.h).tel)}</span>`), `<b>${esc(L(a.asi))}</b>`, `<span class="rakam">${fT(a.sonraki)}</span>`, kalanEt(a.kalan), [`<div style="display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap">${izin('hatirlatma') ? dg(L('Hatırlat'), `mesaj:asi:${a.id}`, 'hatirlatma', 'k') : ''}${duzen('asi') ? dg(L('Yap'), `asiYeni:${a.hayvanId}:${db.AsiProtokolleri.find(p => p.ad === a.asi)?.id || ''}`, 'asi', 'k ana') : ''}</div>`, 'tam']] });
+  const l = asiListesi(), sk = S.f.ask || 'gec', y = db.Ayarlar.yaklasanGun, g = { gec: l.filter(a => a.kalan < 0), yak: l.filter(a => a.kalan >= 0 && a.kalan <= y), ay: l.filter(a => a.kalan > y && a.kalan <= 30), hep: [...db.Asilar].sort((a, b) => a.tarih < b.tarih ? 1 : -1) }, satir = a => ({ h: [hSatir(a.h, `${esc(sahibi(a.h).ad)} · <span class="rakam">${esc(sahibi(a.h).tel)}</span>`), `<b>${esc(L(a.asi))}</b>${dozEt(a.plan)}`, `<span class="rakam">${fT(a.sonraki)}</span>`, kalanEt(a.kalan), [`<div style="display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap">${izin('hatirlatma') ? dg(L('Hatırlat'), `mesaj:${a.plan ? 'plan' : 'asi'}:${a.id}`, 'hatirlatma', 'k') : ''}${duzen('asi') ? dg(L('Yap'), `asiYeni:${a.hayvanId}:${db.AsiProtokolleri.find(p => p.ad === a.asi)?.id || ''}`, 'asi', 'k ana') : ''}</div>`, 'tam']] });
   return `<div class="baslik"><h1>${L('Aşı ve parazit takvimi')}</h1><div class="sag">${duzen('asi') ? dg(L('Aşı kaydı'), 'asiYeni', 'arti', 'ana') : ''}</div></div>${sekmeler('ask', [['gec', L('Geciken'), g.gec.length], ['yak', L('Önümüzdeki {0} gün', y), g.yak.length], ['ay', L('30 güne kadar'), g.ay.length], ['hep', L('Yapılanlar'), g.hep.length]], sk)}
   ${sk === 'hep' ? tablo([L('Tarih'), L('Hayvan'), L('Aşı'), L('Lot'), L('Sonraki doz'), L('Hekim')], g.hep.slice(0, 60).map(a => ({ h: [`<span class="rakam">${fT(a.tarih)}</span>`, hSatir(al('Hayvanlar', a.hayvanId)), `<b>${esc(L(a.asi))}</b>`, esc(a.lot || L('Başka klinik')), fT(a.sonraki), esc(personelAd(a.hekimId))] })), { m: ['sag', 'bas', 'n', '', '', 'gizle'] }) : tablo([L('Hayvan'), L('Aşı'), L('Son tarih'), L('Durum'), ''], g[sk].map(satir), { bos: L('Bu listede hasta yok'), hayvan: ['Tavşan', 3], m: ['bas', 'n', 'n', 'sag', 'son'] })}`;
 };
@@ -1536,20 +1711,21 @@ const aktifPaket = (sid, tur) => db.Paketler.filter(p => p.sahipId === sid && p.
 const paketSec = (h, tur) => { const l = h ? aktifPaket(h.sahipId, tur) : []; return l.length ? sec('Paketten düş', 'paketId', l[0].id, [['', L('Paket kullanma')], ...l.map(p => [p.id, L('{0}: {1} hak kaldı', p.ad, p.hak - p.kullanim.length)])], { 'data-i': 'odeme' }, 't') : ''; };
 /* sonraki doz: yavruysa tekrar aralığı, yetişkinse yıllık / dönemsel aralık */
 const sonrakiDoz = (p, h, t) => { const hf = h?.dogum ? fark(t, h.dogum) / 7 : 999, yavru = p.yavruGun && hf < p.yavruHafta; return { t: gunEkle(t, yavru ? p.yavruGun : p.gun), gun: yavru ? p.yavruGun : p.gun, yavru }; };
-GIRDI.asiHesap = el => { const f = el.form, p = al('AsiProtokolleri', f.elements.pid.value), h = al('Hayvanlar', f.elements.hayvanId.value), t = f.elements.tarih.value; if (!t) return; const s = sonrakiDoz(p, h, t); f.elements.sonraki.value = s.t; $('#asiNot').textContent = (s.yavru ? L('Yavru programı: {0} gün sonra tekrar.', s.gun) : L('Sonraki doz {0} gün sonraya hesaplandı.', s.gun)) + (h && !p.turler.includes(h.tur) ? ' ' + L('Dikkat: bu uygulama {0} için tanımlı değil.', L(h.tur)) : ''); if (el.name !== 'tarih') { f.elements.stokId.value = p.stokId || ''; f.elements.ucret.value = p.ucret; $('#paketYeri').innerHTML = paketSec(h, 'Aşı'); } toplamlaAsi(f); };
+GIRDI.asiHesap = el => { const f = el.form, p = al('AsiProtokolleri', f.elements.pid.value), h = al('Hayvanlar', f.elements.hayvanId.value), t = f.elements.tarih.value; if (!t) return; const s = sonrakiDoz(p, h, t), ar = planAralik(h, p.ad); if (ar) { s.gun = ar; s.t = gunEkle(t, ar); s.yavru = false; } f.elements.sonraki.value = s.t; $('#asiNot').textContent = (s.yavru ? L('Yavru programı: {0} gün sonra tekrar.', s.gun) : L('Sonraki doz {0} gün sonraya hesaplandı.', s.gun)) + (h && !p.turler.includes(h.tur) ? ' ' + L('Dikkat: bu uygulama {0} için tanımlı değil.', L(h.tur)) : ''); if (el.name !== 'tarih') { f.elements.stokId.value = p.stokId || ''; f.elements.ucret.value = p.ucret; $('#paketYeri').innerHTML = paketSec(h, 'Aşı'); } toplamlaAsi(f); };
 const toplamlaAsi = f => toplamla(f);
 F.asi = (v, f) => {
   const h = al('Hayvanlar', v.hayvanId), p = al('AsiProtokolleri', v.pid), pk = v.paketId && al('Paketler', v.paketId), ucret = pk ? 0 : +v.ucret || 0, od = odenenOku(v, ucret);
   if (!p.turler.includes(h.tur)) return bildir(L('{0}, {1} için uygun değil', L(p.ad), L(h.tur)), 'kotu'); if (od > ucret) return bildir(L('Alınan tutar toplamdan büyük olamaz'), 'kotu');
   const o = islem('Ekleme', 'Asilar', `${h.ad}: ${p.ad}`, () => {
     const a = koy('Asilar', { hayvanId: h.id, asi: p.ad, tarih: v.tarih, sonraki: v.sonraki, hekimId: +v.hekimId, stokId: +v.stokId || null, lot: '' });
+    const sira = planIlerlet(h, p.ad, v.sonraki); if (sira) { a.planSatir = sira; guncelle('Asilar', a.id, { planSatir: sira }); }
     if (v.stokId) { stokDus(+v.stokId, 1, 'Aşı', a.id); a.lot = al('StokLotlari', db.StokHareketleri.at(-1).lotId).lotNo; guncelle('Asilar', a.id, { lot: a.lot }); }
     if (pk) guncelle('Paketler', pk.id, { kullanim: [...pk.kullanim, { tarih: v.tarih, kaynak: 'Aşı', kaynakId: a.id, ad: p.ad }] });
     ucretlendir(h, ucret, od, v.yontem, 'Aşı', 'Aşı', a.id, `${h.ad}: ${p.ad}`); if (v.randevuId) guncelle('Randevular', +v.randevuId, { durum: 'Tamamlandı' }); return a;
   });
   if (o) { bildir(L('Aşı kaydedildi, sonraki doz {0}', fT(v.sonraki))); kapatVeCiz(); }
 };
-A.asiSil = id => { const a = al('Asilar', id), ad = `${al('Hayvanlar', a.hayvanId).ad}: ${a.asi}`; sebepSor(L('Aşı kaydını sil'), L('Kullanılan doz stoka iade edilir, borç ve paket kullanımı geri alınır.'), s => !!islem('Silme', 'Asilar', ad, () => { etkiyiGeriAl('Aşı', a.id); db.Paketler.filter(p => p.kullanim.some(k => k.kaynak === 'Aşı' && k.kaynakId === a.id)).forEach(p => guncelle('Paketler', p.id, { kullanim: p.kullanim.filter(k => !(k.kaynak === 'Aşı' && k.kaynakId === a.id)) })); sil('Asilar', a.id); return { id: a.id }; }, { sebep: s }), L('Sil')); };
+A.asiSil = id => { const a = al('Asilar', id), ad = `${al('Hayvanlar', a.hayvanId).ad}: ${a.asi}`; sebepSor(L('Aşı kaydını sil'), L('Kullanılan doz stoka iade edilir, borç ve paket kullanımı geri alınır.'), s => !!islem('Silme', 'Asilar', ad, () => { etkiyiGeriAl('Aşı', a.id); if (a.planSatir && !al('AsiPlani', a.planSatir.id)) koy('AsiPlani', klon(a.planSatir)); db.Paketler.filter(p => p.kullanim.some(k => k.kaynak === 'Aşı' && k.kaynakId === a.id)).forEach(p => guncelle('Paketler', p.id, { kullanim: p.kullanim.filter(k => !(k.kaynak === 'Aşı' && k.kaynakId === a.id)) })); sil('Asilar', a.id); return { id: a.id }; }, { sebep: s }), L('Sil')); };
 
 /* ================= AMELİYAT ================= */
 const ONCE = ['Onam formu imzalandı', 'Kimlik ve çip doğrulandı', 'Açlık süresi doğrulandı', 'Tartı yapıldı', 'Kan tahlili değerlendirildi', 'Damar yolu açıldı', 'Oksijen ve ekipman hazır'], UYANMA = ['Yutkunma refleksi geldi', 'Vücut ısısı normal', 'Ayağa kalktı'];
@@ -1566,11 +1742,32 @@ A.ameliyatAdim = (id, d) => { const a = al('Ameliyatlar', id), h = al('Hayvanlar
 
 /* ================= KAFES HARİTASI ================= */
 const icerde = () => db.Yatislar.filter(y => !y.cikis);
+/* tek doz ertesi gün listeden düşer, gün aşırı ilaç doğru günde çıkar, süresi biten görünmez */
+const bugunkuGorev = y => y.gorevler.filter(g => { if (!g.bas) return true; const n = fark(bugun(), g.bas); return n >= 0 && (!g.gun || n < g.gun) && (!g.ara || n % g.ara === 0); });
 const tikli = (y, g, t = bugun()) => y.tikler[`${t}|${g.id}`];
-EKRAN.kafesler = () => { const l = icerde(), bolumler = [...new Set(db.Kafesler.map(k => k.bolum))]; return `<div class="baslik"><h1>${L('Kafes haritası')}</h1><span class="soluk">${L('{0} dolu, {1} boş', l.length, db.Kafesler.length - l.length)}</span></div>${bolumler.map(b => `<h2 style="margin:20px 0 10px">${L(b)}</h2><div class="kafesler">${db.Kafesler.filter(k => k.bolum === b).map(k => { const y = l.find(x => x.kafesId === k.id); if (!y) return `<button class="kafes bos" data-a="yatisYeni:${k.id}" ${duzen('yatis') ? '' : 'disabled'}><span class="no">${esc(k.ad)}</span><div class="cev">${ik('arti')}</div><div class="alt soluk">${L('Boş')}</div></button>`; const h = al('Hayvanlar', y.hayvanId), n = fark(y.plan), t = y.gorevler.filter(g => tikli(y, g)).length; return `<button class="kafes" data-a="yatis:${y.id}"><span class="no">${esc(k.ad)}</span><div class="cev">${kafa(h)}</div><div class="alt"><b>${esc(h.ad)}</b><div class="kucuk soluk">${esc(L(y.tip))}</div><div class="kucuk" style="margin-top:4px;${n < 0 ? 'color:var(--kirmizi)' : ''}">${n === 0 ? L('Bugün çıkıyor') : n === 1 ? L('Yarın çıkıyor') : gunSoz(n)}</div><div class="ilerleme"><i style="width:${y.gorevler.length ? t / y.gorevler.length * 100 : 100}%"></i></div><div class="kucuk soluk" style="margin-top:4px">${L('{0} / {1} görev', t, y.gorevler.length)}</div></div></button>`; }).join('')}</div>`).join('')}`; };
-A.yatisYeni = kid => { const k = al('Kafesler', kid), p = k.bolum === 'Pansiyon'; pencere(L('Kafes {0}: giriş', esc(k.ad)), `<form class="form" data-f="yatis:${kid}">${sec('Hayvan', 'hayvanId', '', hayvanSec(), { required: true })}${sec('Kalış türü', 'tip', p ? 'Pansiyon' : 'Yatan hasta', ['Yatan hasta', 'Pansiyon'])}${gir('Giriş tarihi', 'giris', bugun(), { type: 'date', required: true, max: bugun() }, 'u cift')}${gir('Planlanan çıkış', 'plan', gunEkle(bugun(), p ? 5 : 2), { type: 'date', required: true, min: bugun() }, 'u cift')}${gir('Günlük ücret (₺)', 'gunluk', p ? 450 : 700, { type: 'number', min: 0 }, 'u')}${yaz('Günlük görevler', 'gorevler', p ? `08:00 ${L('Mama')}\n19:00 ${L('Mama')}` : `08:00 ${L('Mama')}\n09:00 ${L('İlaç')}\n14:00 ${L('Kontrol')}\n21:00 ${L('İlaç')}`, { rows: 4 }, 't', L('Her satıra bir görev: saat ve ad'))}${yaz('Not', 'not')}${alt(L('Kafese al'))}</form>`); };
-F.yatis = (v, f, kid) => { const h = al('Hayvanlar', v.hayvanId); if (icerde().some(y => y.hayvanId === h.id)) return bildir(L('{0} zaten kafeste', h.ad), 'kotu'); const g = v.gorevler.split('\n').map(s => s.trim()).filter(Boolean).map((s, i) => { const m = s.match(/^(\d{1,2}[:.]\d{2})\s+(.+)$/); return { id: i + 1, saat: m ? m[1].replace('.', ':').padStart(5, '0') : '', ad: m ? m[2] : s }; }); if (islem('Ekleme', 'Yatislar', `${h.ad}, ${al('Kafesler', kid).ad}`, () => koy('Yatislar', { hayvanId: h.id, kafesId: +kid, tip: v.tip, giris: v.giris, plan: v.plan, cikis: null, gunluk: +v.gunluk, gorevler: g, tikler: {}, not: v.not }))) { bildir(L('{0} kafese alındı', h.ad)); kapatVeCiz(); } };
-A.yatis = id => { const y = al('Yatislar', id), h = al('Hayvanlar', y.hayvanId), gn = Math.max(1, -fark(y.giris)), d = duzen('yatis'); pencere(`${esc(al('Kafesler', y.kafesId).ad)} · ${esc(h.ad)}`, `<div class="satir">${kafa(h, 'm')}<div class="g"><p>${esc(L(y.tip))} · ${fT(y.giris)} – ${fT(y.plan)} ${kalanEt(fark(y.plan))}</p><p class="soluk">${esc(sahibi(h).ad)} · <span class="rakam">${esc(sahibi(h).tel)}</span></p>${y.not ? `<p class="soluk">${esc(y.not)}</p>` : ''}</div></div>${alerjiKutu(h)}<h3 style="margin:14px 0 2px">${L('Bugünkü mama ve ilaç takibi')}</h3>${y.gorevler.map(g => { const t = tikli(y, g); return `<div class="satir" style="padding:4px 0"><label class="tik g"><input type="checkbox" data-a="yatisTik:${id}:${g.id}" ${t ? 'checked' : ''} ${d ? '' : 'disabled'}><span><b class="rakam">${esc(g.saat)}</b> ${esc(g.ad)}${g.stokId ? ` <span class="soluk kucuk">(${esc(al('Stoklar', g.stokId).ad)} ${fS(g.adet)} ${esc(L(al('Stoklar', g.stokId).birim))})</span>` : ''}</span></label>${t ? `<span class="kucuk soluk">${esc(personelAd(t.kisi))}, ${t.saat}</span>` : ''}</div>`; }).join('') || `<p class="soluk">${L('Görev tanımlanmamış')}</p>`}${d ? `<form data-f="gorev:${id}" class="form" style="margin-top:10px;align-items:end">${gir('Yeni görev', 'ad', '', { required: true }, 'u')}${gir('Saat', 'saat', '12:00', { type: 'time' }, 'bir cift')}${sec('Stoktan', 'stokId', '', [['', L('Yok')], ...stokSec(['İlaç', 'Mama', 'Sarf']).slice(1)], {}, 'u cift')}<button class="dg a bir" style="flex-direction:row">${L('Ekle')}</button></form>` : ''}<div class="formalt"><span class="soluk" style="margin-right:auto">${L('{0} gün × {1} = {2}', gn, fP(y.gunluk), `<b style="color:var(--yazi)">${fP(gn * y.gunluk)}</b>`)}</span>${d ? dg(L('Çıkış yap'), `yatisCik:${id}`, 'cikis', 'ana') : ''}</div>`); };
+EKRAN.kafesler = () => { const l = icerde(), bolumler = [...new Set(db.Kafesler.map(k => k.bolum))]; return `<div class="baslik"><h1>${L('Kafes haritası')}</h1><span class="soluk">${L('{0} dolu, {1} boş', l.length, db.Kafesler.length - l.length)}</span></div>${bolumler.map(b => `<h2 style="margin:20px 0 10px">${L(b)}</h2><div class="kafesler">${db.Kafesler.filter(k => k.bolum === b).map(k => { const y = l.find(x => x.kafesId === k.id); if (!y) return `<button class="kafes bos" data-a="yatisYeni:${k.id}" ${duzen('yatis') ? '' : 'disabled'}><span class="no">${esc(k.ad)}</span><div class="cev">${ik('arti')}</div><div class="alt soluk">${L('Boş')}</div></button>`; const h = al('Hayvanlar', y.hayvanId), n = fark(y.plan), bg = bugunkuGorev(y), t = bg.filter(g => tikli(y, g)).length; return `<button class="kafes" data-a="yatis:${y.id}"><span class="no">${esc(k.ad)}</span><div class="cev">${kafa(h)}</div><div class="alt"><b>${esc(h.ad)}</b><div class="kucuk soluk">${esc(y.teshis || L(y.tip))}</div><div class="kucuk" style="margin-top:4px;${n < 0 ? 'color:var(--kirmizi)' : ''}">${n === 0 ? L('Bugün çıkıyor') : n === 1 ? L('Yarın çıkıyor') : gunSoz(n)}</div><div class="ilerleme"><i style="width:${bg.length ? t / bg.length * 100 : 100}%"></i></div><div class="kucuk soluk" style="margin-top:4px">${L('{0} / {1} görev', t, bg.length)}</div></div></button>`; }).join('')}</div>`).join('')}`; };
+const gorevMetni = l => l.map(g => `${g.saat ? g.saat + ' ' : ''}${g.ad}`).join('\n');
+/* satırları göreve çevirir; aynı kalan görevin kimliği ve işaretleri korunur */
+function gorevCoz(metin, eski = []) {
+  let n = Math.max(0, ...eski.map(g => g.id)); const oto = PLAN?.gorev || new Map();
+  return metin.split('\n').map(s => s.trim()).filter(Boolean).map(s => { const m = s.match(/^(\d{1,2}[:.]\d{2})\s+(.+)$/), saat = m ? m[1].replace('.', ':').padStart(5, '0') : '', ad = m ? m[2] : s; return eski.find(g => g.saat === saat && g.ad === ad) || { id: ++n, saat, ad, ...(oto.get(ad) || {}) }; }).sort((a, b) => a.saat < b.saat ? -1 : a.saat > b.saat ? 1 : 0);
+}
+A.yatisYeni = kid => { const k = al('Kafesler', kid), p = k.bolum === 'Pansiyon'; PLAN = null; pencere(L('Kafes {0}: giriş', esc(k.ad)), `<form class="form" data-f="yatis:${kid}">${sec('Hayvan', 'hayvanId', '', hayvanSec(), { required: true, 'data-i': 'yatisHayvan' })}${sec('Kalış türü', 'tip', p ? 'Pansiyon' : 'Yatan hasta', ['Yatan hasta', 'Pansiyon'], { 'data-i': 'yatisTip' })}<div class="a t" id="alerjiKutu" style="font-weight:400"></div>${gir('Giriş tarihi', 'giris', bugun(), { type: 'date', required: true, max: bugun() }, 'u cift')}${gir('Planlanan çıkış', 'plan', gunEkle(bugun(), p ? 5 : 2), { type: 'date', required: true, min: bugun() }, 'u cift')}${gir('Günlük ücret (₺)', 'gunluk', p ? 450 : 700, { type: 'number', min: 0 }, 'u')}<div class="form a t" id="yatisTeshis" style="font-weight:600" ${p ? 'hidden' : ''}>${gir('Kilo (kg)', 'kilo', '', { type: 'number', step: '0.01', min: '0.01', max: 120, inputmode: 'decimal', 'data-i': 'dozTaze' }, 't')}${teshisAlani()}</div>${yaz('Günlük görevler', 'gorevler', p ? `08:00 ${L('Mama')}\n19:00 ${L('Mama')}` : `08:00 ${L('Mama')}\n09:00 ${L('İlaç')}\n14:00 ${L('Kontrol')}\n21:00 ${L('İlaç')}`, { rows: 4 }, 't', L('Her satıra bir görev: saat ve ad'))}${yaz('Not', 'not')}${alt(L('Kafese al'))}</form>`, !p); };
+GIRDI.yatisTip = el => { const p = el.value === 'Pansiyon', f = el.form; $('#yatisTeshis').hidden = p; if (p && f.elements.hastalikId.value) { f.elements.hastalikId.value = ''; planKur(f); } };
+/* hayvan seçilince kilosu ve son 30 gündeki teşhisi hazır gelir */
+GIRDI.yatisHayvan = el => {
+  const f = el.form, e = f.elements, h = al('Hayvanlar', el.value), m = h && db.Muayeneler.filter(x => x.hayvanId === h.id && fark(x.tarih) >= -30).sort((a, b) => a.tarih < b.tarih ? 1 : -1)[0];
+  $('#alerjiKutu').innerHTML = alerjiKutu(h); e.kilo.value = h ? sonOlcum(h.id, 'kilo')?.kilo || '' : ''; if (!e.teshis.value || e.teshis.value === e.teshis.dataset.oto) e.teshis.value = e.teshis.dataset.oto = m?.teshis || '';
+  const x = m && db.Hastaliklar.find(y => y.id === m.hastalikId || y.ad === m.teshis); e.hastalikId.innerHTML = secenekler(hastalikSec(h?.tur), e.tip.value === 'Yatan hasta' && x?.turler.includes(h.tur) ? x.id : ''); planKur(f);
+};
+F.yatis = (v, f, kid) => { const h = al('Hayvanlar', v.hayvanId), y = v.tip === 'Yatan hasta'; if (icerde().some(x => x.hayvanId === h.id)) return bildir(L('{0} zaten kafeste', h.ad), 'kotu'); if (y && planEksik(v)) return bildir(L('Önce hekim onayını işaretleyin'), 'kotu'); if (islem('Ekleme', 'Yatislar', `${h.ad}, ${al('Kafesler', kid).ad}${y && v.teshis ? ': ' + v.teshis : ''}`, () => koy('Yatislar', { hayvanId: h.id, kafesId: +kid, tip: v.tip, giris: v.giris, plan: v.plan, cikis: null, gunluk: +v.gunluk, gorevler: gorevCoz(v.gorevler), tikler: {}, not: v.not, ...(y ? { teshis: v.teshis.trim(), kilo: +v.kilo || null, hastalikId: +v.hastalikId || null, tedavi: planKayit(v) } : {}) }))) { bildir(L('{0} kafese alındı', h.ad)); kapatVeCiz(); } };
+A.yatisTeshis = id => {
+  const y = al('Yatislar', id), h = al('Hayvanlar', y.hayvanId), oto = gorevMetni(y.gorevler.filter(g => g.oto)), el = gorevMetni(y.gorevler.filter(g => !g.oto)); PLAN = null;
+  pencere(L('{0}: teşhis ve tedavi', esc(h.ad)), `<form class="form" data-f="yatisTeshis:${id}"><input type="hidden" name="hayvanId" value="${h.id}"><div class="a t" id="alerjiKutu" style="font-weight:400">${alerjiKutu(h)}</div>${gir('Kilo (kg)', 'kilo', y.kilo || sonOlcum(h.id, 'kilo')?.kilo || '', { type: 'number', step: '0.01', min: '0.01', max: 120, inputmode: 'decimal', 'data-i': 'dozTaze' }, 't')}${teshisAlani(h.tur, '', y.teshis || '')}${yaz('Günlük görevler', 'gorevler', [el, oto].filter(Boolean).join('\n'), { rows: 6 }, 't', L('Her satıra bir görev: saat ve ad'))}${alt()}</form>`, true);
+  const f = $('#pencere form'); f.elements.gorevler.dataset.oto = oto; if (y.teshis) f.elements.teshis.dataset.oto = y.teshis;
+};
+F.yatisTeshis = (v, f, id) => { if (!duzen('yatis')) return; const y = al('Yatislar', id), h = al('Hayvanlar', y.hayvanId); if (planEksik(v)) return bildir(L('Önce hekim onayını işaretleyin'), 'kotu'); if (islem('Güncelleme', 'Yatislar', `${h.ad}: ${v.teshis || L('teşhis yok')}`, () => guncelle('Yatislar', y.id, { teshis: v.teshis.trim(), kilo: +v.kilo || null, gorevler: gorevCoz(v.gorevler, y.gorevler), ...(PLAN?.x ? { hastalikId: PLAN.x.id, tedavi: planKayit(v) } : {}) }))) { bildir(L('Teşhis ve görevler kaydedildi')); ciz(); A.yatis(id); } };
+A.yatis = id => { const y = al('Yatislar', id), h = al('Hayvanlar', y.hayvanId), gn = Math.max(1, -fark(y.giris)), d = duzen('yatis'); pencere(`${esc(al('Kafesler', y.kafesId).ad)} · ${esc(h.ad)}`, `<div class="satir">${kafa(h, 'm')}<div class="g"><p>${esc(L(y.tip))} · ${fT(y.giris)} – ${fT(y.plan)} ${kalanEt(fark(y.plan))}</p><p class="soluk">${esc(sahibi(h).ad)} · <span class="rakam">${esc(sahibi(h).tel)}</span></p>${y.not ? `<p class="soluk">${esc(y.not)}</p>` : ''}</div></div>${y.tip === 'Yatan hasta' ? `<div class="ytes"><div><span class="kucuk soluk">${L('Teşhis')}</span><b>${esc(y.teshis || L('Henüz konmadı'))}</b></div>${d ? dg(y.teshis ? L('Değiştir') : L('Teşhis koy'), `yatisTeshis:${id}`, 'hastalik', y.teshis ? 'k' : 'k ana') : ''}</div>` : ''}${alerjiKutu(h)}<h3 style="margin:14px 0 2px">${L('Bugünkü mama ve ilaç takibi')}</h3>${bugunkuGorev(y).map(g => { const t = tikli(y, g); return `<div class="satir" style="padding:4px 0"><label class="tik g"><input type="checkbox" data-a="yatisTik:${id}:${g.id}" ${t ? 'checked' : ''} ${d ? '' : 'disabled'}><span><b class="rakam">${esc(g.saat)}</b> ${esc(g.ad)}${g.stokId ? ` <span class="soluk kucuk">(${esc(al('Stoklar', g.stokId).ad)} ${fS(g.adet)} ${esc(L(al('Stoklar', g.stokId).birim))})</span>` : ''}</span></label>${t ? `<span class="kucuk soluk">${esc(personelAd(t.kisi))}, ${t.saat}</span>` : ''}</div>`; }).join('') || `<p class="soluk">${L('Görev tanımlanmamış')}</p>`}${d ? `<form data-f="gorev:${id}" class="form" style="margin-top:10px;align-items:end">${gir('Yeni görev', 'ad', '', { required: true }, 'u')}${gir('Saat', 'saat', '12:00', { type: 'time' }, 'bir cift')}${sec('Stoktan', 'stokId', '', [['', L('Yok')], ...stokSec(['İlaç', 'Mama', 'Sarf']).slice(1)], {}, 'u cift')}<button class="dg a bir" style="flex-direction:row">${L('Ekle')}</button></form>` : ''}<div class="formalt"><span class="soluk" style="margin-right:auto">${L('{0} gün × {1} = {2}', gn, fP(y.gunluk), `<b style="color:var(--yazi)">${fP(gn * y.gunluk)}</b>`)}</span>${d ? dg(L('Çıkış yap'), `yatisCik:${id}`, 'cikis', 'ana') : ''}</div>`); };
 F.gorev = (v, f, id) => { const y = al('Yatislar', id); if (islem('Güncelleme', 'Yatislar', `${al('Hayvanlar', y.hayvanId).ad}: ${v.ad}`, () => guncelle('Yatislar', y.id, { gorevler: [...y.gorevler, { id: Math.max(0, ...y.gorevler.map(g => g.id)) + 1, saat: v.saat, ad: v.ad, ...(v.stokId ? { stokId: +v.stokId, adet: 1 } : {}) }].sort((a, b) => a.saat < b.saat ? -1 : 1) }))) { ciz(); A.yatis(id); } };
 A.yatisTik = (id, gid) => {
   const y = al('Yatislar', id), g = y.gorevler.find(x => x.id === +gid), k = `${bugun()}|${gid}`, var_ = y.tikler[k], h = al('Hayvanlar', y.hayvanId);
@@ -1578,6 +1775,256 @@ A.yatisTik = (id, gid) => {
   ciz(); A.yatis(id);
 };
 A.yatisCik = id => { const y = al('Yatislar', id), h = al('Hayvanlar', y.hayvanId), gn = Math.max(1, -fark(y.giris)); if (islem('Güncelleme', 'Yatislar', L('{0} çıkış yaptı', h.ad), () => { ucretlendir(h, gn * y.gunluk, 0, '', y.tip === 'Pansiyon' ? 'Pansiyon' : 'Yatış', 'Yatış', y.id, `${h.ad}: ${y.tip}, ${gn} ${L('gün')}`); return guncelle('Yatislar', y.id, { cikis: bugun() }); })) { bildir(L('Çıkış yapıldı, ücret cariye işlendi')); kapatVeCiz(); } };
+
+/* ==========================================================================
+   4b) HASTALIK LİSTESİ, KİLOYA GÖRE DOZ VE OTOMATİK REÇETE
+   Hekim hastalığı ve rutin tedavisini bir kez yazar. Muayenede teşhis seçilince
+   dozlar hayvanın kilosuna göre hesaplanır; hekim onaylamadan kayda geçmez.
+   ========================================================================== */
+const SAATLER = [['', 'Tek doz'], ['8', '8 saatte bir'], ['12', '12 saatte bir'], ['24', '24 saatte bir'], ['48', '48 saatte bir']];
+const saatSec = () => SAATLER.map(([d, y]) => [d, L(y)]), saatAd = s => L(SAATLER.find(x => x[0] === String(s ?? ''))?.[1] || 'Tek doz');
+const YOL = { PO: 'ağızdan', SC: 'deri altına', IM: 'kas içine', IV: 'damar içine' }, yolAd = y => YOL[y] ? L(YOL[y]) : y || '', klinikte = d => ['SC', 'IM', 'IV'].includes(d.yol);
+const BIRIMLER = ['ml', 'tablet', 'kapsül', 'saşe'], BOLUM = { tablet: .25, kapsül: 1, saşe: .5 }, birimi = d => d.birim || 'ml';
+const DOZ_ALAN = { Kedi: 'kedi', Köpek: 'kopek' };
+const fAdet = (n, b) => { if (b !== 'tablet') return fS(n, 2); const t = Math.floor(n), k = { .25: '¼', .5: '½', .75: '¾' }[r2(n - t)] || ''; return k ? (t || '') + k : fS(n, 2); };
+/* mg/kg × kg = mg; mg / birimdeki mg = verilecek miktar. Tablet çeyreğe yuvarlanır. */
+function dozHesapla(d, tur, kg) {
+  const mgkg = +d[DOZ_ALAN[tur]] || 0; if (!mgkg) return { yok: true }; if (!(kg > 0)) return { mgkg };
+  let mg = mgkg * kg, sinir = false; if (d.azami > 0 && mg > d.azami) { mg = +d.azami; sinir = true; }
+  const b = birimi(d), adim = BOLUM[b], ham = mg / d.kons; let adet = adim ? Math.round(ham / adim) * adim : +ham.toFixed(ham < 1 ? 2 : 1), az = false;
+  if (adim && !adet) { adet = adim; az = true; } if (adim && sinir && adet * d.kons > d.azami) adet -= adim;
+  return { mgkg, mg, adet: r2(adet), sinir, az: az || (adim && Math.abs(adet - ham) / ham > .2) };
+}
+const kucukHarf = s => String(s || '').toLocaleLowerCase('tr');
+const alerjiUyar = (h, d) => !!h?.alerji && [d.grup, ...String(d.ad).split(/[^\p{L}]+/u)].some(x => x && x.length > 4 && kucukHarf(h.alerji).includes(kucukHarf(x)));
+
+/* ---- başlangıç listesi: örnek değerlerdir, klinik hekimi onaylamalı ---- */
+const ILAC_BASLANGIC = [
+  { ad: 'Amoksisilin', kons: 50, kopek: 22, kedi: 22, yol: 'PO', birim: 'ml', grup: 'Penisilin', not: 'Süspansiyon' },
+  { ad: 'Asetilsistein', kons: 40, kopek: 10, kedi: 10, yol: 'PO', birim: 'ml', not: 'Ksilitol içermeyen ürün seçin' },
+  { ad: 'C vitamini', kons: 100, kopek: 50, kedi: 50, yol: 'PO', birim: 'tablet', azami: 500, not: 'Bir seferde en çok 500 mg' }];
+const ILAC_EK = { 'Maropitant': { stok: 'Maropitant 10 mg/ml' }, 'Meloksikam': { stok: 'Meloksikam 5 mg/ml' }, 'Amoksisilin + klavulanik asit': { stok: 'Amoksisilin + klavulanat', grup: 'Penisilin' }, 'Propofol': { stok: 'Propofol 10 mg/ml' } };
+const HASTALIK_BASLANGIC = [
+  { ad: 'Üst solunum yolu enfeksiyonu', kisa: 'ÜSYE', turler: ['Kedi', 'Köpek'], ilaclar: [['Amoksisilin', '12', 7], ['Asetilsistein', '12', 5], ['C vitamini', '24', 7]], oneri: 'Burun ve göz çevresini günde 2 kez ılık suyla temizleyin\nOdayı nemli tutun, kokulu yumuşak mama verin', kontrolGun: 7, not: 'Ateşi olmayan, iştahı ve keyfi yerinde hastada antibiyotiksiz 10 gün izlem de seçenektir (ISCAID kılavuzu).' },
+  { ad: 'Gastroenterit', kisa: '', turler: ['Kedi', 'Köpek'], ilaclar: [['Maropitant', '24', 2], ['=Probiyotik, ürün etiketine göre', '24', 5]], oneri: 'Az ve sık öğün, sindirimi kolay mama\nTaze su hep önünde dursun', kontrolGun: 3, not: '' },
+  { ad: 'Dış kulak iltihabı', kisa: 'Otitis', turler: ['Kedi', 'Köpek', 'Tavşan'], ilaclar: [['=Kulak solüsyonu, temizlikten sonra', '24', 10]], oneri: 'Kulağa pamuklu çubuk sokmayın', kontrolGun: 10, not: 'Kulak zarı kontrol edilmeden solüsyon verilmez.' },
+  { ad: 'Konjonktivit', kisa: '', turler: ['Kedi', 'Köpek', 'Tavşan'], ilaclar: [['=Göz damlası, akıntılı göze 1 damla', '8', 7]], oneri: 'Damladan önce gözü temiz gazlı bezle silin', kontrolGun: 7, not: '' },
+  { ad: 'Yumuşak doku yaralanması', kisa: '', turler: ['Kedi', 'Köpek'], ilaclar: [['Amoksisilin + klavulanik asit', '24', 3], ['Meloksikam', '', 1], ['=Pansuman', '48', 10]], oneri: 'Yakalık takılı kalsın, yara ıslanmasın', kontrolGun: 2, not: '' }];
+/* hem demo kurulumunda hem eski kayıtların taşınmasında kullanılır */
+function tedaviBaslangic(d, ekle) {
+  d.DozListesi.forEach(x => { const e = ILAC_EK[x.ad] || {}; x.birim ||= 'ml'; x.grup ||= e.grup || ''; x.stokId ||= d.Stoklar.find(s => s.ad === e.stok)?.id || null; });
+  ILAC_BASLANGIC.forEach(x => { if (!d.DozListesi.some(y => y.ad === x.ad)) ekle('DozListesi', { azami: 0, stokId: null, grup: '', ...x }); });
+  HASTALIK_BASLANGIC.forEach(x => ekle('Hastaliklar', { ...x, uygulama: '', ilaclar: x.ilaclar.map(([a, saat, gun]) => a[0] === '=' ? { dozId: null, metin: a.slice(1), saat, gun } : { dozId: d.DozListesi.find(y => y.ad === a).id, metin: '', saat, gun }) }));
+}
+
+/* ================= HASTALIKLAR EKRANI ================= */
+const ilacAlt = d => `${L('Kedi')} ${d.kedi ? fS(d.kedi) : '–'} · ${L('Köpek')} ${d.kopek ? fS(d.kopek) : '–'} mg/kg · ${fS(d.kons)} mg/${L(birimi(d))} · ${yolAd(d.yol)}`;
+const satirMetni = r => { const d = r.dozId && al('DozListesi', r.dozId); return `<b>${esc(d ? d.ad : r.metin)}</b> <span class="soluk">${saatAd(r.saat)}${r.gun && r.saat ? `, ${L('{0} gün', r.gun)}` : ''}</span>`; };
+EKRAN.hastaliklar = () => {
+  const sk = S.f.hls || 'liste', y = duzen('muayene'), q = kucukHarf(S.f.hlq), l = db.Hastaliklar.filter(x => !q || kucukHarf(`${x.ad} ${x.kisa}`).includes(q)).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
+  return `<div class="baslik"><h1>${L('Hastalıklar ve tedavi')}</h1><div class="sag">${y ? (sk === 'liste' ? dg(L('Hastalık ekle'), 'hastalikYeni', 'arti', 'ana') : dg(L('İlaç ekle'), 'dozYeni', 'arti', 'ana')) : ''}</div></div>${sekmeler('hls', [['liste', L('Hastalıklar'), db.Hastaliklar.length], ['ilac', L('İlaç ve dozlar'), db.DozListesi.length]], sk)}
+  ${sk === 'liste' ? `<p class="soluk" style="margin-bottom:14px;max-width:75ch">${L('Hastalığı ve rutin tedavisini bir kez yazın. Muayenede bu teşhisi seçince reçete hayvanın kilosuna göre kendiliğinden hazırlanır.')}</p><div class="suz"><input type="search" id="hlq" name="hlq" value="${esc(S.f.hlq || '')}" data-i="suz" placeholder="${L('Hastalık ara')}" aria-label="${L('Ara')}"></div>${l.length ? `<div class="hliste">${l.map(x => `<section class="kart"><header><h2>${esc(x.ad)}</h2>${x.kisa ? et(x.kisa) : ''}${y ? `<span class="sag" style="display:flex"><button class="ikb s" data-a="hastalikDuzenle:${x.id}" aria-label="${L('Düzenle')}">${ik('kalem')}</button><button class="ikb s" data-a="hastalikSil:${x.id}" aria-label="${L('Sil')}">${ik('cop')}</button></span>` : ''}</header><ol class="tlist">${x.ilaclar.map(r => `<li>${satirMetni(r)}</li>`).join('')}</ol><p class="kucuk soluk">${x.turler.map(t => esc(L(t))).join(', ')}${x.kontrolGun ? ` · ${L('kontrol {0} gün sonra', x.kontrolGun)}` : ''}</p></section>`).join('')}</div>` : `<div class="kart">${bos(L('Bu aramaya uyan hastalık yok'))}</div>`}`
+    : `<p class="soluk" style="margin-bottom:14px;max-width:75ch">${L('Başlangıç değerleridir. Klinik hekimi kendi ürünlerinin prospektüsüne göre onaylamalı.')}</p><section class="kart">${db.DozListesi.map(d => `<div class="satir"><div class="g"><b>${esc(d.ad)}</b>${d.grup ? ` <span class="kucuk soluk">${esc(d.grup)}</span>` : ''}<div class="kucuk soluk">${ilacAlt(d)}${d.not ? ' · ' + esc(L(d.not)) : ''}</div></div>${y ? `<button class="ikb s" data-a="dozDuzenle:${d.id}" aria-label="${L('Düzenle')}">${ik('kalem')}</button>` : ''}</div>`).join('')}</section>`}`;
+};
+const ilacSec = () => [['', L('İlaç seçin')], ...[...db.DozListesi].sort((a, b) => a.ad.localeCompare(b.ad, 'tr')).map(d => [d.id, d.ad]), ['m', L('Serbest satır: damla, pansuman...')]];
+const tSatir = (r = {}) => `<div class="tsatir"><select name="tIlac" data-i="tIlac" aria-label="${L('İlaç')}">${secenekler(ilacSec(), r.dozId || (r.metin ? 'm' : ''))}</select><button type="button" class="ikb s" data-a="tYukari" aria-label="${L('Yukarı taşı')}">${ik('yukari')}</button><button type="button" class="ikb s" data-a="tSil" aria-label="${L('Satırı kaldır')}">${ik('kapat')}</button><input name="tMetin" value="${esc(r.metin || '')}" placeholder="${L('Ör. göz damlası, 1 damla')}" aria-label="${L('Açıklama')}" ${r.metin ? '' : 'hidden'}><select name="tSaat" aria-label="${L('Sıklık')}">${secenekler(saatSec(), r.saat ?? '12')}</select><label class="tgun"><input name="tGun" type="number" min="0" max="365" value="${r.gun ?? 7}" aria-label="${L('Kaç gün')}"><span>${L('gün')}</span></label><small class="soluk">${r.dozId ? ilacAlt(al('DozListesi', r.dozId)) : ''}</small></div>`;
+const hastalikFormu = (x = { turler: ['Kedi', 'Köpek'], ilaclar: [] }) => pencere(x.id ? esc(x.ad) : L('Hastalık ekle'), `<form class="form" data-f="hastalik:${x.id || ''}">${gir('Hastalık adı', 'ad', x.ad || '', { required: true, maxlength: 80 })}${gir('Kısa adı', 'kisa', x.kisa || '', { maxlength: 20, placeholder: L('Ör. ÜSYE') })}
+  <fieldset><legend>${L('Hangi hayvanlarda')}</legend><div class="secim">${TURLER.map(t => `<label class="tik"><input type="checkbox" name="turler" value="${esc(t)}" ${x.turler.includes(t) ? 'checked' : ''}><span>${L(t)}</span></label>`).join('')}</div></fieldset>
+  <fieldset><legend>${L('Rutin tedavi')}</legend><div class="tsatirlar">${(x.ilaclar.length ? x.ilaclar : [{}]).map(tSatir).join('')}</div><button type="button" class="dg k" data-a="tEkle">${ik('arti')}${L('Satır ekle')}</button>
+  <details class="yilac"><summary>${L('İlaç listede yok mu? Yeni ilaç ekle')}</summary><div class="form" style="margin-top:10px">${gir('Etken madde', 'y_ad')}${gir('Alerji grubu', 'y_grup', '', { placeholder: L('Ör. penisilin') })}${gir('Kedi (mg/kg)', 'y_kedi', '', { type: 'number', min: 0, step: '0.001' }, 'cift')}${gir('Köpek (mg/kg)', 'y_kopek', '', { type: 'number', min: 0, step: '0.001' }, 'cift')}${gir('Bir birimde kaç mg', 'y_kons', '', { type: 'number', min: 0, step: '0.01' }, 'u cift')}${sec('Birim', 'y_birim', 'ml', BIRIMLER, {}, 'u cift')}${sec('Uygulama yolu', 'y_yol', 'PO', Object.entries(YOL).map(([k, v]) => [k, L(v)]), {}, 'u')}<button type="button" class="dg k a t" style="flex-direction:row" data-a="yeniIlac">${L('İlacı listeye ekle')}</button></div></details></fieldset>
+  ${yaz('Sahibine öneriler', 'oneri', x.oneri || '', { rows: 3 }, 't', L('Reçetenin altına eklenir'))}${yaz('Klinikte yapılacak', 'uygulama', x.uygulama || '')}${yaz('Hekime not', 'not', x.not || '', {}, 't', L('Muayenede görünür, reçeteye yazılmaz'))}${gir('Kontrol, kaç gün sonra', 'kontrolGun', x.kontrolGun || '', { type: 'number', min: 0, max: 365 })}${alt()}</form>`, true);
+A.hastalikYeni = () => hastalikFormu(); A.hastalikDuzenle = id => hastalikFormu(al('Hastaliklar', id));
+A.hastalikSil = id => { const x = al('Hastaliklar', id); sebepSor(L('{0} kaydını sil', x.ad), L('Eski muayenelerdeki teşhis ve reçeteler değişmez.'), s => !!islem('Silme', 'Hastaliklar', x.ad, () => { sil('Hastaliklar', x.id); return { id: x.id }; }, { sebep: s }), L('Sil')); };
+A.tEkle = (_, el) => $('.tsatirlar', el.closest('fieldset')).insertAdjacentHTML('beforeend', tSatir());
+A.tSil = (_, el) => el.closest('.tsatir').remove();
+A.tYukari = (_, el) => { const s = el.closest('.tsatir'), o = s.previousElementSibling; if (o) o.before(s); };
+GIRDI.tIlac = el => { const s = el.closest('.tsatir'), m = $('[name=tMetin]', s), d = al('DozListesi', el.value); m.hidden = el.value !== 'm'; if (!m.hidden) m.focus(); $('small', s).textContent = d ? ilacAlt(d) : ''; };
+A.yeniIlac = (_, el) => {
+  if (!duzen('muayene')) return; const f = el.closest('form'), v = k => f.elements['y_' + k].value.trim(), ad = v('ad');
+  if (!ad || !(+v('kons') > 0) || !(+v('kedi') > 0 || +v('kopek') > 0)) return bildir(L('İlacın adını, birimdeki mg değerini ve en az bir dozu yazın'), 'kotu');
+  if (db.DozListesi.some(d => kucukHarf(d.ad) === kucukHarf(ad))) return bildir(L('{0} zaten listede', ad), 'kotu');
+  const d = islem('Ekleme', 'DozListesi', ad, () => koy('DozListesi', { ad, kons: +v('kons'), kopek: +v('kopek') || 0, kedi: +v('kedi') || 0, yol: v('yol'), birim: v('birim'), grup: v('grup'), azami: 0, stokId: null, not: '' })); if (!d) return;
+  $$('[name=tIlac]', f).forEach(s => { const e = s.value; s.innerHTML = secenekler(ilacSec(), e); });
+  const bosta = $$('.tsatir', f).find(s => !$('[name=tIlac]', s).value); if (bosta) bosta.remove(); $('.tsatirlar', f).insertAdjacentHTML('beforeend', tSatir({ dozId: d.id }));
+  ['ad', 'grup', 'kedi', 'kopek', 'kons'].forEach(k => f.elements['y_' + k].value = ''); el.closest('details').open = false; bildir(L('{0} listeye eklendi', ad));
+};
+F.hastalik = (v, f, id) => {
+  if (!duzen('muayene')) return;
+  const turler = $$('[name=turler]:checked', f).map(x => x.value), ilaclar = $$('.tsatir', f).map(s => { const g = n => $(`[name=${n}]`, s).value, i = g('tIlac'); return { dozId: +i || null, metin: i === 'm' ? g('tMetin').trim() : '', saat: g('tSaat'), gun: +g('tGun') || 0 }; }).filter(r => r.dozId || r.metin);
+  if (!turler.length) return bildir(L('En az bir hayvan türü seçin'), 'kotu'); if (!ilaclar.length) return bildir(L('Tedaviye en az bir satır yazın'), 'kotu');
+  if (db.Hastaliklar.some(x => x.id !== +id && kucukHarf(x.ad) === kucukHarf(v.ad.trim()))) return bildir(L('{0} zaten listede', v.ad), 'kotu');
+  const k = { ad: v.ad.trim(), kisa: v.kisa.trim(), turler, ilaclar, oneri: v.oneri.trim(), uygulama: v.uygulama.trim(), not: v.not.trim(), kontrolGun: +v.kontrolGun || 0 };
+  if (id ? islem('Güncelleme', 'Hastaliklar', k.ad, () => guncelle('Hastaliklar', +id, k)) : islem('Ekleme', 'Hastaliklar', k.ad, () => koy('Hastaliklar', k))) { bildir(L('{0} kaydedildi', k.ad)); kapatVeCiz(); }
+};
+
+/* ================= TEDAVİ PLANI: muayene ve yatış formlarının ortak parçası ================= */
+let PLAN = null;
+const hastalikSec = tur => [['', L('Listeden seçin')], ...db.Hastaliklar.filter(x => !tur || x.turler.includes(tur)).sort((a, b) => a.ad.localeCompare(b.ad, 'tr')).map(x => [x.id, x.kisa ? `${x.ad} (${x.kisa})` : x.ad])];
+const teshisAlani = (tur, hid = '', teshis = '', o = {}) => sec('Hastalık listesinden', 'hastalikId', hid, hastalikSec(tur), { 'data-i': 'hastalik' }, '', L('Seçince tedavi ve dozlar hazırlanır')) + gir('Teşhis', 'teshis', teshis, o) + `<div class="a t" id="tedaviPlan"></div>`;
+/* programın yazdığı bölüm yenilenir, hekimin elle eklediği satırlara dokunulmaz */
+function otoYaz(t, yeni, zorla) {
+  const eski = t.dataset.oto || '', v = t.value.trim();
+  if (zorla) t.value = yeni; else if (eski && t.value.includes(eski)) t.value = t.value.replace(eski, () => yeni).trim(); else if (!eski || !v) t.value = [v, yeni].filter(Boolean).join('\n'); else return false;
+  t.dataset.oto = yeni; t.rows = Math.min(9, Math.max(2, t.value.split('\n').length)); return true;
+}
+function planKur(f) {
+  const x = al('Hastaliklar', f.elements.hastalikId?.value), h = al('Hayvanlar', f.elements.hayvanId.value), kg = +f.elements.kilo.value, e = PLAN && PLAN.f === f && PLAN.x === x && PLAN.h === h ? PLAN : null;
+  if (!x) { if (PLAN) { PLAN = { f, h, kg, satir: [] }; planYaz(); } PLAN = null; $('#tedaviPlan').innerHTML = ''; return; }
+  PLAN = { f, x, h, kg, satir: x.ilaclar.map((r, i) => { const d = r.dozId && al('DozListesi', r.dozId), s = d ? dozHesapla(d, h?.tur, kg) : null, a = !!d && alerjiUyar(h, d), o = e?.satir[i]; return { d, metin: d ? '' : r.metin || L('Silinmiş ilaç'), saat: o ? o.saat : r.saat, gun: o ? o.gun : r.gun, s, adet: s?.adet || '', alerji: a, sec: o && (!d || o.s?.adet) ? o.sec : !a && (!d || !!s?.adet) }; }) };
+  planCiz(); planYaz();
+}
+function planCiz() {
+  const { x, h, kg, satir } = PLAN, k = $('#tedaviPlan'), kutu = (m, c = '') => `<div class="uyarikutu ${c}">${ik('uyari')}<span>${m}</span></div>`;
+  k.innerHTML = `<fieldset class="plan"><legend>${L('Tedavi planı: {0}', esc(x.ad))}</legend>${kutu(L('Uyarı amaçlıdır, hekim onayı gerekir. Kullanmadan önce ürünün prospektüsüyle karşılaştırın.'))}${!h ? `<p class="soluk">${L('Hayvanı seçince dozlar hesaplanır.')}</p>` : !kg ? kutu(L('Kiloyu girin, dozlar kiloya göre hesaplanacak.')) : ''}${h?.kronik ? kutu(`${L('Kronik hastalık')}: ${esc(h.kronik)}. ${L('Dozları buna göre değerlendirin.')}`) : ''}${x.not ? `<p class="kucuk"><b>${L('Hekime not')}:</b> ${esc(x.not)}</p>` : ''}
+  ${satir.map((r, i) => `<div class="tplan" data-n="${i}"><label class="tik"><input type="checkbox" class="ps" data-i="planOku" ${r.sec ? 'checked' : ''}><span><b>${esc(r.d ? r.d.ad : r.metin)}</b>${r.d ? `<small>${r.s.yok ? L('{0} için kayıtlı doz yok. Hekim belirlemeli.', h ? L(h.tur) : '–') : kg ? `${fS(r.s.mgkg)} mg/kg × ${fS(kg)} kg = ${fS(r.s.mg, 1)} mg · ${fS(r.d.kons)} mg/${L(birimi(r.d))} · ${yolAd(r.d.yol)}` : `${fS(r.s.mgkg)} mg/kg · ${yolAd(r.d.yol)}`}</small>` : ''}</span></label>${r.d ? `<label><span>${L('Miktar')} (${L(birimi(r.d))})</span><input type="number" class="pa" min="0" step="0.01" inputmode="decimal" value="${r.adet}" data-i="planOku"></label>` : '<i></i>'}<label><span>${L('Sıklık')}</span><select class="pt" data-i="planOku">${secenekler(saatSec(), r.saat)}</select></label><label><span>${L('Gün')}</span><input type="number" class="pg" min="0" max="365" value="${r.gun || ''}" data-i="planOku"></label><div class="pn">${r.alerji ? `<b class="kr">${L('Alerji kaydı var: {0}. Reçeteye alınmadı.', esc(h.alerji))}</b>` : ''}${r.s?.sinir ? `<span>${L('Üst sınır {0} mg uygulandı.', fS(r.d.azami))}</span>` : ''}${r.s?.az ? `<span>${L('Doz bu forma tam bölünmüyor, başka form düşünün.')}</span>` : ''}${r.d?.not ? `<span>${esc(L(r.d.not))}</span>` : ''}<span class="kr ps2"></span></div></div>`).join('')}
+  ${satir.some(r => r.d) ? tik(L('Dozları kontrol ettim, hekim olarak onaylıyorum'), 'dozOnay', false, { required: true }) : ''}<button type="button" class="dg k" data-a="planYaz" id="planFark" hidden>${L('Metni plana göre yeniden yaz')}</button></fieldset>`;
+}
+GIRDI.planOku = () => {
+  $$('.tplan').forEach(e => { const r = PLAN.satir[e.dataset.n], a = $('.pa', e); r.sec = $('.ps', e).checked; r.saat = $('.pt', e).value; r.gun = +$('.pg', e).value || 0; if (a) { r.adet = +a.value || ''; const b = r.s?.adet; $('.ps2', e).textContent = b && r.adet && Math.abs(r.adet - b) / b > .1 ? L('Hesaplanan miktar {0} idi.', fAdet(b, birimi(r.d))) : ''; } });
+  const o = PLAN.f.elements.dozOnay; if (o) o.checked = false; planYaz();
+};
+const planMg = r => r2(r.adet * r.d.kons), planSecili = () => PLAN ? PLAN.satir.filter(r => r.sec && (!r.d || r.adet)) : [];
+const planSatirMetni = r => r.d ? `${r.d.ad}: ${fAdet(r.adet, birimi(r.d))} ${L(birimi(r.d))} (${fS(planMg(r), 1)} mg), ${yolAd(r.d.yol)}, ${saatAd(r.saat).toLocaleLowerCase(LOC[S.dil])}${r.gun && r.saat ? `, ${L('{0} gün', r.gun)}` : ''}` : `${r.metin}, ${saatAd(r.saat).toLocaleLowerCase(LOC[S.dil])}${r.gun && r.saat ? `, ${L('{0} gün', r.gun)}` : ''}`;
+const DAGILIM = { 8: ['06:00', '14:00', '22:00'], 12: ['09:00', '21:00'], 24: ['09:00'], 48: ['09:00'], '': ['09:00'] };
+const planGorevAdi = r => (r.d ? `${r.d.ad} ${fAdet(r.adet, birimi(r.d))} ${L(birimi(r.d))} (${fS(planMg(r), 1)} mg), ${yolAd(r.d.yol)}` : r.metin) + (r.saat === '48' || r.saat === '' ? `, ${saatAd(r.saat).toLocaleLowerCase(LOC[S.dil])}` : '');
+function planYaz(zorla) {
+  const { f, x } = PLAN, e = f.elements, l = planSecili(); let tamam = true;
+  if (e.teshis && x && (!e.teshis.value.trim() || e.teshis.value === e.teshis.dataset.oto)) e.teshis.value = e.teshis.dataset.oto = x.ad;
+  if (e.kontrol && x?.kontrolGun && (!e.kontrol.value || e.kontrol.value === e.kontrol.dataset.oto)) e.kontrol.value = e.kontrol.dataset.oto = gunEkle(bugun(), x.kontrolGun);
+  if (e.recete) {
+    const ev = l.filter(r => !r.d || !klinikte(r.d)), kl = l.filter(r => r.d && klinikte(r.d)), no = a => a.map((r, i) => `${i + 1}) ${planSatirMetni(r)}`).join('\n');
+    tamam = otoYaz(e.recete, x ? [no(ev), x.oneri].filter(Boolean).join('\n') : '', zorla) & otoYaz(e.tedavi, x ? [x.uygulama, kl.map(planSatirMetni).join('\n')].filter(Boolean).join('\n') : '', zorla);
+  }
+  if (e.gorevler) {
+    if (x && !e.gorevler.dataset.oto) e.gorevler.value = e.gorevler.value.split('\n').filter(s => s.replace(/^\d{1,2}[:.]\d{2}\s+/, '') !== L('İlaç')).join('\n');
+    PLAN.gorev = new Map(l.map(r => [planGorevAdi(r), { oto: true, bas: bugun(), gun: r.saat ? r.gun : 1, ara: r.saat === '48' ? 2 : 0, ...(r.d?.stokId && al('Stoklar', r.d.stokId)?.birim === birimi(r.d) ? { stokId: r.d.stokId, adet: r.adet } : {}) }]));
+    tamam = otoYaz(e.gorevler, l.flatMap(r => DAGILIM[r.saat].map(s => `${s} ${planGorevAdi(r)}`)).sort().join('\n'), zorla);
+  }
+  const b = $('#planFark'); if (b) b.hidden = !!tamam;
+}
+A.planYaz = () => planYaz(true);
+GIRDI.hastalik = el => { const f = el.form, t = f.elements.teshis; if (t.value === t.dataset.oto) t.value = ''; planKur(f); };
+/* kayda girecek özet: hangi ilaç, ne kadar, kim onayladı */
+const planKayit = v => PLAN?.x ? { hastalikId: PLAN.x.id, plan: planSecili().map(r => ({ ad: r.d ? r.d.ad : r.metin, ...(r.d ? { dozId: r.d.id, adet: r.adet, birim: birimi(r.d), mg: planMg(r) } : {}), saat: r.saat, gun: r.gun })), ...(v.dozOnay ? { dozOnay: { kisi: S.kisi, saat: simdi().slice(11, 16), kilo: PLAN.kg } } : {}) } : {};
+const planEksik = v => planSecili().some(r => r.d) && !v.dozOnay;
+
+/* ==========================================================================
+   4c) OTOMATİK AŞI TAKVİMİ: tür ve yaşa göre bütün tarihler baştan yazılır
+   Aşı yapıldıkça plan ilerler; geç kalınırsa sonraki dozlar da aynı kadar kayar.
+   ========================================================================== */
+const PROTOKOL_EK = { 'Kuduz': { ilkHafta: 12, yavruDoz: 1, temel: true }, 'Köpek karma': { ilkHafta: 8, yavruDoz: 0, temel: true }, 'Kedi karma': { ilkHafta: 8, yavruDoz: 0, temel: true }, 'Lösemi': { ilkHafta: 8, yavruDoz: 2, temel: false }, 'Bronşin': { ilkHafta: 8, yavruDoz: 2, temel: false }, 'İç parazit': { ilkHafta: 3, yavruDoz: 0, temel: true }, 'Dış parazit': { ilkHafta: 8, yavruDoz: 0, temel: true } };
+const planSatirlari = (hid, asi) => db.AsiPlani.filter(p => p.hayvanId === hid && (!asi || p.asi === asi)).sort((a, b) => a.tarih < b.tarih ? -1 : a.tarih > b.tarih ? 1 : a.id - b.id);
+/* son: { protokolId: 'son yapıldığı tarih' }, secili: yalnızca bu protokoller */
+function asiPlanla(h, { son = {}, secili, bas = bugun() } = {}) {
+  const ileri = t => t < bas ? bas : t, hafta = t => h.dogum ? fark(t, h.dogum) / 7 : 999;
+  return db.AsiProtokolleri.filter(p => p.turler.includes(h.tur) && (secili ? secili.includes(p.id) : p.temel)).flatMap(p => {
+    const once = son[p.id], ilk = ileri(once ? sonrakiDoz(p, h, once).t : h.dogum ? gunEkle(h.dogum, (p.ilkHafta || 0) * 7) : bas), sr = (tarih, doz) => ({ asi: p.ad, tarih, doz });
+    if (p.parazit) return [sr(ilk, 0)];                                 // parazit düzenli tekrar eder: sıradaki yeter
+    if (once && hafta(ilk) >= (p.yavruHafta || 0)) return [sr(ilk, 0)];  // yetişkin tekrarı
+    const l = [ilk]; if (p.yavruGun) while (l.length < (p.yavruDoz || 8) && hafta(l.at(-1)) < p.yavruHafta) l.push(gunEkle(l.at(-1), p.yavruGun));
+    return [...l.map((t, i) => sr(t, once ? 0 : i + 1)), sr(gunEkle(l.at(-1), p.gun), 0)];
+  }).sort((a, b) => a.tarih < b.tarih ? -1 : a.tarih > b.tarih ? 1 : 0);
+}
+const planKoy = (h, l) => l.forEach(r => koy('AsiPlani', { hayvanId: h.id, ...r }));
+/* işlem içinde çağrılır: sıradaki satır düşer, kalanlar yeni tarihe göre kayar */
+function planIlerlet(h, asi, sonraki) {
+  const [ilk, ...kal] = planSatirlari(h.id, asi); if (!ilk) return null; const o = klon(ilk); sil('AsiPlani', ilk.id);
+  if (kal.length && sonraki) { const n = fark(sonraki, kal[0].tarih); if (n) kal.forEach(r => guncelle('AsiPlani', r.id, { tarih: gunEkle(r.tarih, n) })); } return o;
+}
+/* plan varsa sonraki doz, plandaki aralıktan gelir */
+const planAralik = (h, asi) => { const [a, b] = h ? planSatirlari(h.id, asi) : []; return a && b ? fark(b.tarih, a.tarih) : 0; };
+const dozEt = p => p?.doz ? ` <span class="soluk kucuk">${L('{0}. doz', p.doz)}</span>` : '';
+
+const planCizelge = h => { const l = planSatirlari(h.id), y = duzen('asi'), var_ = db.AsiProtokolleri.some(p => p.turler.includes(h.tur)); return !var_ ? '' : `<section class="kart" style="margin-bottom:16px"><header><h2>${L('Aşı takvimi')}</h2>${y ? `<span class="sag">${dg(l.length ? L('Takvimi yeniden kur') : L('Takvimi oluştur'), `asiPlanKur:${h.id}`, 'randevu', l.length ? 'k' : 'k ana')}</span>` : ''}</header>${l.length ? `<ol class="aplan">${l.map(p => { const n = fark(p.tarih); return `<li class="${n < 0 ? 'gec' : n <= 7 ? 'yak' : ''}"><time><b>${fT(p.tarih, { day: 'numeric', month: 'short' })}</b><span>${fT(p.tarih, { year: 'numeric' })}</span></time><div><b>${esc(L(p.asi))}</b>${dozEt(p) || (!parazit(p.asi) ? ` <span class="soluk kucuk">${L('tekrar')}</span>` : '')}<div class="kucuk soluk">${gunSoz(n)}</div></div>${y ? `<span>${planSatirlari(h.id, p.asi)[0].id === p.id ? dg(L('Yap'), `asiYeni:${h.id}:${db.AsiProtokolleri.find(x => x.ad === p.asi)?.id || ''}`, 'asi', 'k') : ''}<button class="ikb s" data-a="asiPlanTarih:${p.id}" aria-label="${L('Tarihi değiştir')}">${ik('kalem')}</button></span>` : ''}</li>`; }).join('')}</ol>` : `<p class="soluk">${L('Bu hasta için takvim oluşturulmamış. Tür ve yaşa göre bütün tarihleri tek dokunuşla yazabilirsiniz.')}</p>`}</section>`; };
+/* kurma penceresi: önceden yapılan aşı varsa tarihi yazılır, liste anında değişir */
+A.asiPlanKur = id => {
+  const h = al('Hayvanlar', id), pr = db.AsiProtokolleri.filter(p => p.turler.includes(h.tur)), son = p => db.Asilar.filter(a => a.hayvanId === h.id && a.asi === p.ad).map(a => a.tarih).sort().at(-1) || '', planda = new Set(planSatirlari(h.id).map(p => p.asi));
+  pencere(L('Aşı takvimi: {0}', esc(h.ad)), `<form class="form" data-f="asiPlan:${id}"><p class="a t soluk" style="font-weight:400">${h.dogum ? L('{0}, {1}. Daha önce yapılan aşı varsa tarihini yazın.', L(h.tur), yas(h.dogum)) : L('Doğum tarihi yok, yetişkin kabul edildi. Daha önce yapılan aşı varsa tarihini yazın.')}</p><div class="a t psec">${pr.map(p => `<div><label class="tik"><input type="checkbox" name="pr" value="${p.id}" data-i="asiPlanOn" ${(planda.size ? planda.has(p.ad) : p.temel) ? 'checked' : ''}><span>${esc(L(p.ad))}</span></label><label class="kucuk soluk"><span>${L('Son yapıldığı')}</span><input class="sade" type="date" name="son${p.id}" max="${bugun()}" value="${son(p)}" data-i="asiPlanOn"></label></div>`).join('')}</div><fieldset><legend>${L('Oluşacak takvim')}</legend><div id="asiOn"></div></fieldset>${alt(L('Takvimi kaydet'))}</form>`); GIRDI.asiPlanOn($('#pencere form').elements.pr[0] || $('#pencere form').elements.pr);
+};
+const asiPlanOku = (f, h) => { const secili = $$('[name=pr]:checked', f).map(x => +x.value), son = Object.fromEntries(secili.map(i => [i, f.elements['son' + i].value]).filter(x => x[1])); return asiPlanla(h, { secili, son }); };
+GIRDI.asiPlanOn = el => { const f = el.form, l = asiPlanOku(f, al('Hayvanlar', f.dataset.f.split(':')[1])); $('#asiOn').innerHTML = l.length ? `<div class="aon">${l.map(p => `<span><b class="rakam">${fT(p.tarih)}</b> ${esc(L(p.asi))}${dozEt(p)}</span>`).join('')}</div>` : `<p class="soluk">${L('Seçilen aşı yok')}</p>`; };
+F.asiPlan = (v, f, id) => { const h = al('Hayvanlar', id), l = asiPlanOku(f, h); if (islem('Güncelleme', 'AsiPlani', L('{0}: aşı takvimi, {1} tarih', h.ad, l.length), x => { x.kayitId = h.id; planSatirlari(h.id).forEach(p => sil('AsiPlani', p.id)); planKoy(h, l); })) { S.f.hsk = 'asi'; bildir(L('Aşı takvimi kaydedildi, {0} tarih', l.length)); kapatVeCiz(); } };
+A.asiPlanTarih = id => { const p = al('AsiPlani', id); pencere(`${esc(L(p.asi))}${dozEt(p)}`, `<form class="form" data-f="asiPlanTarih:${id}">${gir('Tarih', 'tarih', p.tarih, { type: 'date', required: true }, 't')}<div class="a t">${tik(L('Bu aşının sonraki dozları da aynı kadar kaysın'), 'kaydir', true)}</div>${alt(L('Kaydet'), dg(L('Takvimden çıkar'), `asiPlanSil:${id}`, 'cop', 'kotu'))}</form>`); };
+F.asiPlanTarih = (v, f, id) => { const p = al('AsiPlani', id), h = al('Hayvanlar', p.hayvanId), n = fark(v.tarih, p.tarih), sonra = v.kaydir ? planSatirlari(h.id, p.asi).filter(x => x.tarih > p.tarih) : []; if (!n) return kapatVeCiz(); if (islem('Güncelleme', 'AsiPlani', `${h.ad}: ${p.asi}, ${v.tarih}`, () => { sonra.forEach(x => guncelle('AsiPlani', x.id, { tarih: gunEkle(x.tarih, n) })); return guncelle('AsiPlani', p.id, { tarih: v.tarih }); })) kapatVeCiz(); };
+A.asiPlanSil = id => { const p = al('AsiPlani', id), h = al('Hayvanlar', p.hayvanId); if (islem('Silme', 'AsiPlani', `${h.ad}: ${p.asi}, ${p.tarih}`, () => { sil('AsiPlani', p.id); return { id: p.id }; })) kapatVeCiz(); };
+
+/* ==========================================================================
+   4d) SONUÇLAR, RADYOLOJİ, BELGELER: fotoğraf çek, dosya seç veya elle yaz
+   Telefonda doğrudan kamera uygulaması, bilgisayarda web kamerası açılır.
+   ========================================================================== */
+const BELGE_GRUP = { sonuc: ['Kan tahlili', 'Biyokimya', 'İdrar tahlili', 'Dışkı tahlili', 'Hızlı test', 'Sitoloji', 'Diğer sonuç'], radyo: ['Röntgen', 'Ultrason', 'Ekokardiyografi', 'Tomografi', 'MR'], belge: ['Onam formu', 'Diğer'] };
+const GRUP_AD = { sonuc: ['Sonuçlar', 'Sonuç ekle', 'Henüz tahlil sonucu yok'], radyo: ['Radyolojik görüntüler', 'Görüntü ekle', 'Henüz görüntü yok'], belge: ['Belgeler', 'Belge ekle', 'Onam formu veya belge eklenmemiş'] };
+const belgeGrup = tur => Object.keys(BELGE_GRUP).find(k => BELGE_GRUP[k].includes(tur)) || 'belge';
+const sayfalari = b => b.sayfalar || (b.veri ? [b.veri] : []), resimMi = v => v.startsWith('data:image');
+const sayi = s => parseFloat(String(s).replace(',', '.'));
+const degerDurum = r => { const n = sayi(r.deger); if (isNaN(n) || (r.alt === '' && r.ust === '')) return ''; return r.alt !== '' && n < sayi(r.alt) ? 'düşük' : r.ust !== '' && n > sayi(r.ust) ? 'yüksek' : 'normal'; };
+const durumRozet = r => { const d = degerDurum(r); return d ? et(L(d), d === 'normal' ? 'iyi' : 'kotu') : ''; };
+const belgeKart = b => { const s = sayfalari(b), dis = (b.degerler || []).filter(r => ['düşük', 'yüksek'].includes(degerDurum(r))).length; return `<button class="belge" data-a="belge:${b.id}"><div class="on">${s.length ? (resimMi(s[0]) ? `<img src="${esc(s[0])}" alt="">` : ik('belge')) : `<ul>${(b.degerler || []).slice(0, 4).map(r => `<li class="${['düşük', 'yüksek'].includes(degerDurum(r)) ? 'dis' : ''}"><span>${esc(r.ad)}</span><b>${esc(r.deger)}</b></li>`).join('')}</ul>`}${s.length > 1 ? `<i class="say">${L('{0} sayfa', s.length)}</i>` : ''}</div><div class="alt"><b>${esc(b.ad)}</b><div class="kucuk soluk">${b.ad === b.tur ? '' : esc(L(b.tur)) + ' · '}${fT(b.tarih)}</div>${dis ? et(L('{0} değer aralık dışı', dis), 'kotu') : ''}</div></button>`; };
+const belgeCiz = (h, g) => { const l = db.Belgeler.filter(b => b.hayvanId === h.id && belgeGrup(b.tur) === g).sort((a, b) => a.tarih < b.tarih ? 1 : a.tarih > b.tarih ? -1 : b.id - a.id); return `<section class="kart"><header><h2>${L(GRUP_AD[g][0])}</h2>${duzen('hasta') ? `<span class="sag">${dg(L(GRUP_AD[g][1]), `belgeYeni:${h.id}:${g}`, 'kamera', 'k ana')}</span>` : ''}</header>${l.length ? `<div class="belgeler">${l.map(belgeKart).join('')}</div>` : bos(L(GRUP_AD[g][2]), 'Köpek', 1)}</section>`; };
+
+/* ---- ekleme penceresi ---- */
+let SAYFA = [], akim = null;
+const dokunmatik = () => matchMedia('(pointer:coarse)').matches;
+A.belgeYeni = (id, g) => {
+  g = BELGE_GRUP[g] ? g : 'belge'; SAYFA = [];
+  pencere(L(GRUP_AD[g][1]), `<form class="form" data-f="belge:${id}:${g}">${sec('Türü', 'tur', BELGE_GRUP[g][0], BELGE_GRUP[g], { 'data-i': 'belgeTur' }, 'cift')}${gir('Tarih', 'tarih', bugun(), { type: 'date', required: true, max: bugun() }, 'cift')}
+  <div class="a t"><div class="ekle3">${dokunmatik() ? `<label class="dg top">${ik('kamera')}${L('Fotoğraf çek')}<input class="gizli" type="file" accept="image/*" capture="environment" data-i="sayfaEkle"></label>` : dg(L('Fotoğraf çek'), 'kameraAc', 'kamera', 'top')}<label class="dg">${ik('yukle')}${L('Dosya seç')}<input class="gizli" type="file" accept="image/*,application/pdf" multiple data-i="sayfaEkle"></label>${g === 'sonuc' ? dg(L('Elle yaz'), 'degerAc', 'kalem') : ''}</div><div class="sayfalar" id="sayfalar"></div></div>
+  <fieldset id="degerler" hidden><legend>${L('Değerler')}</legend><div class="dbas"><span>${L('Test')}</span><span>${L('Değer')}</span><span>${L('Birim')}</span><span>${L('Alt sınır')}</span><span>${L('Üst sınır')}</span><i></i></div><div id="dsatir"></div><button type="button" class="dg k" data-a="degerEkle">${ik('arti')}${L('Satır ekle')}</button><p class="kucuk soluk" style="margin-top:8px">${L('Sınırları laboratuvarın kâğıdından yazın, aralık dışı değer kırmızı görünür.')}</p></fieldset>
+  ${gir('Başlık', 'ad', '', { maxlength: 60, placeholder: L('Boşsa türü yazılır') }, 't')}${yaz(g === 'radyo' ? 'Hekim yorumu' : 'Not', 'not')}${alt()}</form>`, g === 'sonuc');
+};
+const HAZIR = { 'Kan tahlili': ['Lökosit (WBC)|10³/µl', 'Eritrosit (RBC)|10⁶/µl', 'Hemoglobin (HGB)|g/dl', 'Hematokrit (HCT)|%', 'Trombosit (PLT)|10³/µl'], 'Biyokimya': ['ALT|U/l', 'ALP|U/l', 'Üre|mg/dl', 'Kreatinin|mg/dl', 'Glikoz|mg/dl', 'Total protein|g/dl'], 'İdrar tahlili': ['Dansite|', 'pH|', 'Protein|', 'Kan|'] };
+const degerSatir = (ad = '', birim = '') => `<div class="dsat"><input name="vAd" value="${esc(ad)}" aria-label="${L('Test')}"><input name="vDeger" inputmode="decimal" placeholder="${L('Değer')}" aria-label="${L('Değer')}"><input name="vBirim" value="${esc(birim)}" placeholder="${L('Birim')}" aria-label="${L('Birim')}"><input name="vAlt" inputmode="decimal" placeholder="${L('Alt')}" aria-label="${L('Alt sınır')}"><input name="vUst" inputmode="decimal" placeholder="${L('Üst')}" aria-label="${L('Üst sınır')}"><button type="button" class="ikb s" data-a="degerSil" aria-label="${L('Satırı kaldır')}">${ik('kapat')}</button></div>`;
+const degerDoldur = f => { $('#dsatir').innerHTML = (HAZIR[f.elements.tur.value] || ['|']).map(x => degerSatir(...x.split('|'))).join(''); };
+A.degerAc = (_, el) => { const f = el.closest('form'), k = $('#degerler'); k.hidden = !k.hidden; if (!k.hidden) { if (!$('#dsatir').children.length) degerDoldur(f); $('[name=vDeger]', k).focus(); } };
+A.degerEkle = () => $('#dsatir').insertAdjacentHTML('beforeend', degerSatir()); A.degerSil = (_, el) => el.closest('.dsat').remove();
+const degerOku = f => $('#degerler').hidden ? [] : $$('.dsat', f).map(s => Object.fromEntries([['ad', 'vAd'], ['deger', 'vDeger'], ['birim', 'vBirim'], ['alt', 'vAlt'], ['ust', 'vUst']].map(([k, n]) => [k, $(`[name=${n}]`, s).value.trim()]))).filter(r => r.ad && r.deger);
+GIRDI.belgeTur = el => { const k = $('#degerler'); if (!k.hidden && !$$('[name=vDeger]', k).some(x => x.value)) degerDoldur(el.form); };
+const dosyaOku = d => new Promise((ok, hata) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = hata; r.readAsDataURL(d); });
+GIRDI.sayfaEkle = async el => { for (const d of [...el.files]) { try { const im = d.type.startsWith('image/'); if (!im && d.type !== 'application/pdf') { bildir(L('Yalnızca resim veya PDF eklenebilir'), 'kotu'); continue; } if (!im && d.size > 8e6) { bildir(L('Dosya 8 MB’tan büyük'), 'kotu'); continue; } SAYFA.push(im ? await resimKucult(d, 1800, .82) : await dosyaOku(d)); } catch { bildir(L('Dosya okunamadı'), 'kotu'); } } el.value = ''; sayfaCiz(); };
+function sayfaCiz() { const k = $('#sayfalar'); if (k) k.innerHTML = SAYFA.map((v, i) => `<figure>${resimMi(v) ? `<img src="${esc(v)}" alt="${L('Sayfa {0}', i + 1)}">` : ik('belge')}<figcaption>${resimMi(v) ? `<button type="button" class="ikb s" data-a="sayfaDon:${i}" aria-label="${L('Döndür')}">${ik('don')}</button>` : '<span class="kucuk">PDF</span>'}<b>${i + 1}</b><button type="button" class="ikb s" data-a="sayfaSil:${i}" aria-label="${L('Sayfayı kaldır')}">${ik('cop')}</button></figcaption></figure>`).join(''); }
+A.sayfaSil = i => { SAYFA.splice(+i, 1); sayfaCiz(); };
+const resimAc = v => new Promise((ok, hata) => { const r = new Image(); r.onload = () => ok(r); r.onerror = hata; r.src = v; });
+A.sayfaDon = async i => { const r = await resimAc(SAYFA[i]), c = document.createElement('canvas'), x = c.getContext('2d'); c.width = r.naturalHeight; c.height = r.naturalWidth; x.translate(c.width, 0); x.rotate(Math.PI / 2); x.drawImage(r, 0, 0); SAYFA[i] = c.toDataURL('image/jpeg', .85); sayfaCiz(); };
+
+/* ---- bilgisayarda web kamerası ---- */
+A.kameraAc = async () => {
+  if (!navigator.mediaDevices?.getUserMedia) return bildir(L('Kamera burada açılamıyor. "Dosya seç" ile ekleyebilirsiniz.'), 'kotu');
+  let k = $('#kamera'); if (!k) { k = document.createElement('dialog'); k.id = 'kamera'; k.addEventListener('close', () => { akim?.getTracks().forEach(t => t.stop()); akim = null; k.innerHTML = ''; }); document.body.append(k); }
+  k.innerHTML = `<video autoplay playsinline muted></video><div class="kalt"><span id="kSayi">${L('Kağıdı kadraja sığdırın')}</span><button type="button" class="cek" data-a="kameraCek" aria-label="${L('Fotoğraf çek')}" disabled></button><button type="button" class="dg" data-a="kameraKapat">${L('Bitti')}</button></div>`; k.showModal();
+  try { const a = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: 'environment' }, width: { ideal: 1920 }, height: { ideal: 1080 } } }); if (!k.open) return a.getTracks().forEach(t => t.stop()); akim = a; const v = $('video', k); v.srcObject = a; await v.play(); $('.cek', k).disabled = false; }
+  catch (e) { k.close(); bildir(e?.name === 'NotAllowedError' ? L('Kamera izni verilmedi. Tarayıcıdan izin verin veya "Dosya seç" ile ekleyin.') : L('Kamera bulunamadı. "Dosya seç" ile ekleyebilirsiniz.'), 'kotu'); }
+};
+A.kameraCek = () => { const v = $('#kamera video'); if (!v?.videoWidth) return; const o = Math.min(1, 1800 / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement('canvas'); c.width = v.videoWidth * o; c.height = v.videoHeight * o; c.getContext('2d').drawImage(v, 0, 0, c.width, c.height); SAYFA.push(c.toDataURL('image/jpeg', .85)); sayfaCiz(); $('#kSayi').textContent = L('{0} sayfa çekildi', SAYFA.length); v.classList.remove('flas'); void v.offsetWidth; v.classList.add('flas'); };
+A.kameraKapat = () => $('#kamera').close();
+
+F.belge = (v, f, id, g) => {
+  if (!duzen('hasta')) return; const degerler = g === 'sonuc' ? degerOku(f) : [];
+  if (!SAYFA.length && !degerler.length) return bildir(g === 'sonuc' ? L('Fotoğraf çekin, dosya seçin veya değerleri elle yazın') : L('Fotoğraf çekin veya dosya seçin'), 'kotu');
+  if (islem('Ekleme', 'Belgeler', `${al('Hayvanlar', id).ad}: ${v.ad.trim() || v.tur}`, () => koy('Belgeler', { hayvanId: +id, ad: v.ad.trim() || v.tur, tur: v.tur, tarih: v.tarih, not: v.not, veri: SAYFA[0] || '', ...(SAYFA.length > 1 ? { sayfalar: [...SAYFA] } : {}), ...(degerler.length ? { degerler } : {}) }))) { SAYFA = []; S.f.hsk = g; bildir(g === 'sonuc' ? L('Sonuç eklendi') : g === 'radyo' ? L('Görüntü eklendi') : L('Belge eklendi')); kapatVeCiz(); }
+};
+const degerTablo = l => `<div class="kay" style="box-shadow:none;margin-bottom:12px"><table><thead><tr><th>${L('Test')}</th><th class="sagda">${L('Değer')}</th><th>${L('Sınırlar')}</th><th></th></tr></thead><tbody>${l.map(r => `<tr><td>${esc(r.ad)}</td><td class="sagda"><b class="rakam">${esc(r.deger)}</b> <span class="soluk">${esc(r.birim)}</span></td><td class="soluk rakam">${r.alt || r.ust ? `${esc(r.alt || '…')} – ${esc(r.ust || '…')}` : ''}</td><td class="sagda">${durumRozet(r)}</td></tr>`).join('')}</tbody></table></div>`;
+A.belge = id => {
+  const b = al('Belgeler', id), s = sayfalari(b), rs = s.filter(resimMi), pdf = s.filter(v => !resimMi(v)), ad = dosyaAdi(`${al('Hayvanlar', b.hayvanId)?.ad || ''} ${b.ad} ${b.tarih}`);
+  pencere(esc(b.ad), `<p class="soluk" style="margin-bottom:10px">${esc(L(b.tur))} · ${fT(b.tarih)}</p>${b.not ? `<p style="white-space:pre-line;margin-bottom:12px">${esc(b.not)}</p>` : ''}${b.degerler?.length ? `<div id="basilacak">${degerTablo(b.degerler)}</div>` : ''}${s.map((v, i) => resimMi(v) ? `<img class="bsayfa" src="${esc(v)}" alt="${esc(b.ad)} ${i + 1}">` : `<iframe class="bsayfa pdf" src="${esc(v)}" title="${esc(b.ad)}"></iframe>`).join('')}<div class="formalt">${duzen('hasta') ? dg(L('Sil'), `belgeSil:${id}`, 'cop', 'kotu') : ''}${b.degerler?.length ? dg(L('Yazdır'), 'yazdir', 'yazdir') : ''}${pdf.map(v => `<a class="dg" download="${ad}.pdf" href="${esc(v)}">${ik('belge')}${L('İndir')}</a>`).join('')}${rs.length ? dg(L('PDF olarak indir'), `belgePdf:${id}`, 'belge', 'ana') : ''}</div>`, true);
+};
+/* fotoğraflardan gerçek PDF: her fotoğraf bir A4 sayfa */
+function pdfYap(l) {
+  const kod = new TextEncoder(), p = [], yer = []; let n = 0; const ek = x => { const b = typeof x === 'string' ? kod.encode(x) : x; p.push(b); n += b.length; }, nesne = (i, ...ic) => { yer[i] = n; ek(`${i} 0 obj\n`); ic.forEach(ek); ek('\nendobj\n'); };
+  ek('%PDF-1.4\n'); nesne(1, '<</Type/Catalog/Pages 2 0 R>>'); nesne(2, `<</Type/Pages/Count ${l.length}/Kids[${l.map((_, i) => `${3 + i * 3} 0 R`).join(' ')}]>>`);
+  l.forEach(({ w, h, veri }, i) => {
+    const a = 3 + i * 3, [W, H] = w > h ? [842, 595] : [595, 842], o = Math.min((W - 36) / w, (H - 36) / h), c = `q ${(w * o).toFixed(2)} 0 0 ${(h * o).toFixed(2)} ${((W - w * o) / 2).toFixed(2)} ${((H - h * o) / 2).toFixed(2)} cm /I Do Q`;
+    nesne(a, `<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${W} ${H}]/Resources<</XObject<</I ${a + 1} 0 R>>>>/Contents ${a + 2} 0 R>>`);
+    nesne(a + 1, `<</Type/XObject/Subtype/Image/Width ${w}/Height ${h}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${veri.length}>>\nstream\n`, veri, '\nendstream'); nesne(a + 2, `<</Length ${c.length}>>\nstream\n${c}\nendstream`);
+  });
+  const x = n, say = 3 + l.length * 3; ek(`xref\n0 ${say}\n0000000000 65535 f \n${yer.slice(1).map(y => String(y).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<</Size ${say}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);
+  return new Blob(p, { type: 'application/pdf' });
+}
+A.belgePdf = async id => {
+  const b = al('Belgeler', id), l = [];
+  for (const v of sayfalari(b).filter(resimMi)) { const r = await resimAc(v), kat = v.startsWith('data:image/svg') ? Math.max(1, 1400 / r.naturalWidth) : 1, c = document.createElement('canvas'), x = c.getContext('2d'); c.width = Math.round(r.naturalWidth * kat); c.height = Math.round(r.naturalHeight * kat); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(r, 0, 0, c.width, c.height); l.push({ w: c.width, h: c.height, veri: Uint8Array.from(atob(c.toDataURL('image/jpeg', .88).split(',')[1]), s => s.charCodeAt(0)) }); }
+  const u = URL.createObjectURL(pdfYap(l)), a = document.createElement('a'); a.href = u; a.download = `${dosyaAdi(`${al('Hayvanlar', b.hayvanId).ad} ${b.ad} ${b.tarih}`)}.pdf`; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 8000);
+};
+A.belgeSil = id => { const b = al('Belgeler', id); sebepSor(L('Belgeyi sil'), b.ad, s => !!islem('Silme', 'Belgeler', b.ad, () => { sil('Belgeler', b.id); return { id: b.id }; }, { sebep: s }), L('Sil')); };
 
 /* ==========================================================================
    5) İŞLETME: sahipler, stok, kasa, bakım/paket, hatırlatma, personel, log, ayar
@@ -1668,6 +2115,7 @@ const doldur = (s, o) => L(s).split('\n').filter(x => o.takvim || !x.includes('{
 function mesajHazirla(tur, id) {
   const ay = db.Ayarlar, ort = { klinik: ay.klinik, tel: ay.tel };
   if (tur === 'asi') { const a = al('Asilar', id), h = al('Hayvanlar', a.hayvanId), s = sahibi(h); return { s, h, konu: 'Aşı hatırlatma', m: doldur(ay.sablonAsi, { ...ort, sahip: s.ad.split(' ')[0], hayvan: h.ad, islem: L(a.asi), tarih: fT(a.sonraki), takvim: tekLink(h, 'a', PROTOKOL_AD.indexOf(a.asi), a.sonraki) }) }; }
+  if (tur === 'plan') { const p = al('AsiPlani', id), h = al('Hayvanlar', p.hayvanId), s = sahibi(h); return { s, h, konu: 'Aşı hatırlatma', m: doldur(ay.sablonAsi, { ...ort, sahip: s.ad.split(' ')[0], hayvan: h.ad, islem: L(p.asi), tarih: fT(p.tarih), takvim: tekLink(h, 'a', PROTOKOL_AD.indexOf(p.asi), p.tarih) }) }; }
   if (tur === 'bakim') { const b = al('Bakimlar', id), h = al('Hayvanlar', b.hayvanId), s = sahibi(h); return { s, h, konu: 'Bakım hatırlatma', m: doldur(ay.sablonAsi, { ...ort, sahip: s.ad.split(' ')[0], hayvan: h.ad, islem: L(b.tur), tarih: fT(b.sonraki), takvim: tekLink(h, 'b', Object.keys(BAKIM_TUR).indexOf(b.tur), b.sonraki) }) }; }
   if (tur === 'randevu') { const r = al('Randevular', id), h = al('Hayvanlar', r.hayvanId), s = sahibi(h); return { s, h, konu: 'Randevu hatırlatma', m: doldur(ay.sablonRandevu, { ...ort, sahip: s.ad.split(' ')[0], hayvan: h.ad, islem: L(r.tur), tarih: fT(r.tarih), saat: r.saat, takvim: tekLink(h, 'r', RANDEVU_TUR.indexOf(r.tur), r.tarih, r.saat, r.sure) }) }; }
   const s = al('HastaSahipleri', id); return { s, h: null, konu: 'Borç hatırlatma', m: doldur(ay.sablonBorc, { ...ort, sahip: s.ad.split(' ')[0], tutar: fP(bakiye(s.id)) }) };
@@ -1676,7 +2124,7 @@ EKRAN.hatirlatmalar = () => {
   const g = +(S.f.hgun || 3), sk = S.f.hts || 'asi', y = duzen('hatirlatma'), r = db.Randevular.filter(x => x.durum === 'Bekliyor' && fark(x.tarih) >= 0 && fark(x.tarih) <= g).sort((a, b) => a.tarih + a.saat < b.tarih + b.saat ? -1 : 1), a = asiListesi().filter(x => x.kalan <= g), b = bakimListesi().filter(x => x.kalan <= g), bo = izin('kasa') ? borclular() : [];
   const bugunMu = (tur, id) => db.Hatirlatmalar.find(x => x.tur === tur && x.kayitId === id && x.tarih.startsWith(bugun()));
   const satir = (tur, id, neden) => { const m = mesajHazirla(tur, id), v = bugunMu(tur, id); return `<div class="kart" style="display:grid;gap:10px"><div class="hbas" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">${m.h ? kafa(m.h, 'k') : ''}<div style="flex:1"><b>${esc(m.s.ad)}</b>${m.h ? ` <span class="soluk">${esc(m.h.ad)}</span>` : ''}<div class="kucuk soluk rakam">${esc(m.s.tel)}</div></div>${neden}${v ? et(L('Bugün hazırlandı, {0}', v.tarih.slice(11, 16)), 'iyi', 'onay') : ''}</div><p class="mesajm">${mesajHtml(m.m)}</p><div class="hdug" style="display:flex;gap:8px;flex-wrap:wrap">${y ? mesajDugme(tur, id, m) : ''}</div></div>`; };
-  const l = { asi: a.map(x => satir('asi', x.id, `${et(L(x.asi))} ${kalanEt(x.kalan)}`)), randevu: r.map(x => satir('randevu', x.id, et(`${fT(x.tarih, { day: 'numeric', month: 'short' })} ${x.saat}`, 'uyar'))), bakim: b.map(x => satir('bakim', x.id, `${et(L(x.tur))} ${kalanEt(x.kalan)}`)), borc: bo.map(x => satir('borc', x.s.id, et(fP(x.b), 'kotu'))) };
+  const l = { asi: a.map(x => satir(x.plan ? 'plan' : 'asi', x.id, `${et(L(x.asi))} ${kalanEt(x.kalan)}`)), randevu: r.map(x => satir('randevu', x.id, et(`${fT(x.tarih, { day: 'numeric', month: 'short' })} ${x.saat}`, 'uyar'))), bakim: b.map(x => satir('bakim', x.id, `${et(L(x.tur))} ${kalanEt(x.kalan)}`)), borc: bo.map(x => satir('borc', x.s.id, et(fP(x.b), 'kotu'))) };
   return `<div class="baslik"><h1>${L('Hatırlatmalar')}</h1><div class="sag"><label style="display:flex;gap:8px;align-items:center"><span class="soluk">${L('Kaç gün önceden')}</span><select class="sade" style="width:auto" id="hgun" name="hgun" data-i="suz">${secenekler([1, 3, 7, 14].map(n => [n, L('{0} gün', n)]), g)}</select></label></div></div>${sekmeler('hts', [['asi', L('Aşı ve parazit'), a.length], ['randevu', L('Randevu'), r.length], ['bakim', L('Bakım'), b.length], ...(bo.length ? [['borc', L('Borç'), bo.length]] : [])], sk)}<p class="soluk kucuk" style="margin-bottom:12px">${L('Düğme, hazır metinle WhatsApp’ı veya e-posta programını açar. Göndermeyi siz onaylarsınız.')}${DEMO ? ' ' + L('Demoda alıcı boş gelir. Mesajı kendinize gönderip sahibin göreceği sayfayı telefonunuzda açabilirsiniz.') : ''}</p><div class="izgara">${(l[sk] || []).join('') || `<div class="kart">${bos(L('Bu aralıkta hatırlatılacak kayıt yok'), 'Kuş', 6)}</div>`}</div>`;
 };
 /* uzun bağlantı ekranda kısaltılır; giden mesajda tam hâli vardır */
@@ -1715,17 +2163,17 @@ const karneKok = () => db.Ayarlar.karneAdres || (/^https?:/.test(location.href) 
 EKRAN.ayarlar = () => {
   const a = db.Ayarlar, y = duzen('ayar'); return `<div class="baslik"><h1>${L('Ayarlar')}</h1></div><div class="izgara i2"><section class="kart"><h2 style="margin-bottom:12px">${L('Klinik bilgileri')}</h2><form class="form" data-f="ayar">${gir('Klinik adı', 'klinik', a.klinik, { required: true }, 't')}${gir('Telefon', 'tel', a.tel)}${gir('E-posta', 'eposta', a.eposta)}${gir('Adres', 'adres', a.adres, {}, 't')}${gir('QR karnenin açılacağı adres', 'karneAdres', a.karneAdres, { type: 'url', placeholder: karneKok() }, 't', L('Boşsa bu sayfanın adresi kullanılır'))}${gir('Yaklaşan aşı sınırı (gün)', 'yaklasanGun', a.yaklasanGun, { type: 'number', min: 1, max: 60 })}${gir('SKT uyarı sınırı (gün)', 'sktGun', a.sktGun, { type: 'number', min: 1, max: 365 })}${yaz('Aşı mesajı', 'sablonAsi', a.sablonAsi, { rows: 3 })}${yaz('Randevu mesajı', 'sablonRandevu', a.sablonRandevu, { rows: 3 })}${yaz('Borç mesajı', 'sablonBorc', a.sablonBorc, { rows: 3 })}<div class="formalt a t" style="flex-direction:row"><button class="dg ana" ${y ? '' : 'disabled'}>${L('Kaydet')}</button></div></form></section>
   <div class="izgara" style="align-content:start"><section class="kart"><header><h2>${L('Aşı aralıkları')}</h2></header><div class="kay" style="box-shadow:none"><table><thead><tr><th>${L('Uygulama')}</th><th class="sagda">${L('Yetişkin')}</th><th class="sagda">${L('Yavru')}</th><th></th></tr></thead><tbody>${db.AsiProtokolleri.map(p => `<tr><td><b>${esc(L(p.ad))}</b><div class="kucuk soluk">${p.turler.map(t => esc(L(t))).join(', ')}</div></td><td class="sagda rakam">${L('{0} gün', p.gun)}</td><td class="sagda rakam">${p.yavruGun ? L('{0} gün', p.yavruGun) : '–'}</td><td class="sagda"><button class="ikb s" data-a="protokol:${p.id}" aria-label="${L('Düzenle')}">${ik('kalem')}</button></td></tr>`).join('')}</tbody></table></div></section>
-  <section class="kart"><header><h2>${L('Doz listesi')}</h2><span class="sag">${dg(L('İlaç ekle'), 'dozYeni', 'arti', 'k')}</span></header><p class="kucuk soluk" style="margin-bottom:6px">${L('Başlangıç değerleridir. Klinik hekimi kendi ürünlerinin prospektüsüne göre onaylamalı.')}</p>${db.DozListesi.map(d => `<div class="satir"><div class="g"><b>${esc(d.ad)}</b><div class="kucuk soluk">${fS(d.kons)} mg/ml · ${L('Köpek')} ${d.kopek ? fS(d.kopek) : '–'} · ${L('Kedi')} ${d.kedi ? fS(d.kedi) : '–'} mg/kg</div></div><button class="ikb s" data-a="dozDuzenle:${d.id}" aria-label="${L('Düzenle')}">${ik('kalem')}</button></div>`).join('')}</section>
+  <section class="kart"><header><h2>${L('Doz listesi')}</h2><span class="sag">${dg(L('İlaç ekle'), 'dozYeni', 'arti', 'k')}</span></header><p class="kucuk soluk" style="margin-bottom:6px">${L('Başlangıç değerleridir. Klinik hekimi kendi ürünlerinin prospektüsüne göre onaylamalı.')}</p>${db.DozListesi.map(d => `<div class="satir"><div class="g"><b>${esc(d.ad)}</b><div class="kucuk soluk">${ilacAlt(d)}</div></div><button class="ikb s" data-a="dozDuzenle:${d.id}" aria-label="${L('Düzenle')}">${ik('kalem')}</button></div>`).join('')}</section>
   <section class="kart"><h2>${L('Yedek ve demo verisi')}</h2><p class="soluk" style="margin:6px 0 12px">${S.kalici === false ? L('Bu tarayıcı kalıcı kayda izin vermiyor, sayfa kapanınca veriler silinir.') : L('Veriler yalnızca bu tarayıcıda durur. Başka cihaza taşımak için yedek alın.')}</p><div style="display:flex;gap:8px;flex-wrap:wrap">${dg(L('Yedek indir'), 'yedek', 'belge')}<label class="dg">${ik('yukle')}${L('Yedekten yükle')}<input class="gizli" type="file" accept="application/json,.json" data-i="yedekYukle"></label>${dg(L('Demo verisine dön'), 'sifirla', 'geri', 'kotu')}</div></section></div></div>`;
 };
 F.ayar = v => { if (!duzen('ayar')) return; if (islem('Güncelleme', 'Ayarlar', L('Klinik ayarları'), () => { Object.assign(db.Ayarlar, v, { yaklasanGun: +v.yaklasanGun, sktGun: +v.sktGun }); })) { bildir(L('Ayarlar kaydedildi')); kabuk(); } };
-A.protokol = id => { const p = al('AsiProtokolleri', id); pencere(esc(L(p.ad)), `<form class="form" data-f="protokol:${id}">${gir('Yetişkinde aralık (gün)', 'gun', p.gun, { type: 'number', min: 1, required: true })}${gir('Yavruda tekrar aralığı (gün)', 'yavruGun', p.yavruGun || '', { type: 'number', min: 0 })}${gir('Yavru sayılan yaş sınırı (hafta)', 'yavruHafta', p.yavruHafta || '', { type: 'number', min: 0 })}${gir('Ücret (₺)', 'ucret', p.ucret, { type: 'number', min: 0 })}${sec('Varsayılan ürün', 'stokId', p.stokId || '', stokSec(['Aşı', 'Antiparaziter']), {}, 't')}${alt()}</form>`); };
-F.protokol = (v, f, id) => { if (!duzen('ayar')) return; if (islem('Güncelleme', 'AsiProtokolleri', al('AsiProtokolleri', id).ad, () => guncelle('AsiProtokolleri', +id, { gun: +v.gun, yavruGun: +v.yavruGun, yavruHafta: +v.yavruHafta, ucret: +v.ucret, stokId: +v.stokId || null }))) kapatVeCiz(); };
-const dozFormu = (d = {}) => pencere(d.id ? esc(d.ad) : L('İlaç ekle'), `<form class="form" data-f="doz:${d.id || ''}">${gir('Etken madde', 'ad', d.ad, { required: true })}${gir('Konsantrasyon (mg/ml)', 'kons', d.kons || '', { type: 'number', min: '0.01', step: '0.01', required: true })}${gir('Köpek (mg/kg)', 'kopek', d.kopek || '', { type: 'number', min: 0, step: '0.001' }, 'u')}${gir('Kedi (mg/kg)', 'kedi', d.kedi || '', { type: 'number', min: 0, step: '0.001' }, 'u')}${gir('Uygulama yolu', 'yol', d.yol || 'SC', { required: true }, 'u')}${gir('Not', 'not', d.not || '', {}, 't')}${alt()}</form>`);
+A.protokol = id => { const p = al('AsiProtokolleri', id); pencere(esc(L(p.ad)), `<form class="form" data-f="protokol:${id}">${gir('Yetişkinde aralık (gün)', 'gun', p.gun, { type: 'number', min: 1, required: true })}${gir('Yavruda tekrar aralığı (gün)', 'yavruGun', p.yavruGun || '', { type: 'number', min: 0 })}${gir('Yavru sayılan yaş sınırı (hafta)', 'yavruHafta', p.yavruHafta || '', { type: 'number', min: 0 })}${gir('İlk uygulama yaşı (hafta)', 'ilkHafta', p.ilkHafta || '', { type: 'number', min: 0 })}${gir('Yavruda kaç doz (boşsa yaşa göre)', 'yavruDoz', p.yavruDoz || '', { type: 'number', min: 0, max: 8 })}${gir('Ücret (₺)', 'ucret', p.ucret, { type: 'number', min: 0 })}<div class="a t">${tik(L('Yeni hastanın takvimine kendiliğinden girsin'), 'temel', p.temel)}</div>${sec('Varsayılan ürün', 'stokId', p.stokId || '', stokSec(['Aşı', 'Antiparaziter']), {}, 't')}${alt()}</form>`); };
+F.protokol = (v, f, id) => { if (!duzen('ayar')) return; if (islem('Güncelleme', 'AsiProtokolleri', al('AsiProtokolleri', id).ad, () => guncelle('AsiProtokolleri', +id, { gun: +v.gun, yavruGun: +v.yavruGun, yavruHafta: +v.yavruHafta, ucret: +v.ucret, stokId: +v.stokId || null, ilkHafta: +v.ilkHafta || 0, yavruDoz: +v.yavruDoz || 0, temel: !!v.temel }))) kapatVeCiz(); };
+const dozFormu = (d = {}) => pencere(d.id ? esc(d.ad) : L('İlaç ekle'), `<form class="form" data-f="doz:${d.id || ''}">${gir('Etken madde', 'ad', d.ad, { required: true })}${gir('Alerji grubu', 'grup', d.grup || '', { placeholder: L('Ör. penisilin') })}${gir('Kedi (mg/kg)', 'kedi', d.kedi || '', { type: 'number', min: 0, step: '0.001' }, 'cift')}${gir('Köpek (mg/kg)', 'kopek', d.kopek || '', { type: 'number', min: 0, step: '0.001' }, 'cift')}${gir('Bir birimde kaç mg', 'kons', d.kons || '', { type: 'number', min: '0.01', step: '0.01', required: true }, 'u cift')}${sec('Birim', 'birim', birimi(d), BIRIMLER, {}, 'u cift')}${sec('Uygulama yolu', 'yol', d.yol || 'PO', [...Object.entries(YOL).map(([k, v]) => [k, L(v)]), ...(d.yol && !YOL[d.yol] ? [d.yol] : [])], {}, 'u')}${gir('Bir seferde en çok (mg)', 'azami', d.azami || '', { type: 'number', min: 0, step: '0.01' })}${sec('Stoktaki ürün', 'stokId', d.stokId || '', [['', L('Yok')], ...stokSec(['İlaç', 'Antiparaziter']).slice(1)])}${gir('Not', 'not', d.not || '', {}, 't')}${alt()}</form>`);
 A.dozYeni = () => dozFormu(); A.dozDuzenle = id => dozFormu(al('DozListesi', id));
-F.doz = (v, f, id) => { if (!duzen('ayar')) return; const k = { ...v, kons: +v.kons, kopek: +v.kopek || 0, kedi: +v.kedi || 0 }; if (id ? islem('Güncelleme', 'DozListesi', v.ad, () => guncelle('DozListesi', +id, k)) : islem('Ekleme', 'DozListesi', v.ad, () => koy('DozListesi', k))) kapatVeCiz(); };
+F.doz = (v, f, id) => { if (!duzen('ayar') && !duzen('muayene')) return; if (!(+v.kedi > 0) && !(+v.kopek > 0)) return bildir(L('En az bir hayvan için doz yazın'), 'kotu'); const k = { ...v, kons: +v.kons, kopek: +v.kopek || 0, kedi: +v.kedi || 0, azami: +v.azami || 0, stokId: +v.stokId || null }; if (id ? islem('Güncelleme', 'DozListesi', v.ad, () => guncelle('DozListesi', +id, k)) : islem('Ekleme', 'DozListesi', v.ad, () => koy('DozListesi', k))) kapatVeCiz(); };
 A.yedek = () => { const u = URL.createObjectURL(new Blob([JSON.stringify(db)], { type: 'application/json' })), a = document.createElement('a'); a.href = u; a.download = `veteriner-yedek-${bugun()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 4000); };
-GIRDI.yedekYukle = async el => { try { const d = JSON.parse(await el.files[0].text()); if (d.surum !== 1 || !TABLOLAR.every(t => Array.isArray(d[t])) || !d.Yetkiler || !d.Ayarlar) throw 0; db = guncelleSurum(d); S.kisi = db.Personel.find(p => p.rol === 'Yönetici')?.id || null; tercihYaz(); await Depo.yaz(db); bildir(L('Yedek yüklendi')); kabuk(); } catch { bildir(L('Bu dosya geçerli bir yedek değil'), 'kotu'); } };
+GIRDI.yedekYukle = async el => { try { const d = JSON.parse(await el.files[0].text()); if (d.surum !== 1 || !TABLOLAR.every(t => Array.isArray(d[t]) || YENI_TABLO.includes(t) && d[t] === undefined) || !d.Yetkiler || !d.Ayarlar) throw 0; db = guncelleSurum(d); S.kisi = db.Personel.find(p => p.rol === 'Yönetici')?.id || null; tercihYaz(); await Depo.yaz(db); bildir(L('Yedek yüklendi')); kabuk(); } catch { bildir(L('Bu dosya geçerli bir yedek değil'), 'kotu'); } };
 A.sifirla = () => sebepSor(L('Demo verisine dön'), L('Girdiğiniz bütün kayıtlar silinir ve örnek veriler yeniden yüklenir. Bu işlem geri alınamaz.'), () => { const k = S.kisi; demoKur(); S.kisi = al('Personel', k) ? k : 1; Depo.yaz(db); bildir(L('Demo verisi yüklendi')); }, L('Sıfırla'));
 
 /* ==========================================================================
@@ -1833,8 +2281,9 @@ function demoKur() {
   ek(200, '09:00', 1, () => islem('Ekleme', 'Personel', 'İlk kurulum', () => {
     personel.forEach(([ad, rol, h, renk], i) => koy('Personel', { ad, rol, hekim: !!h, renk, tel: `0500 000 10 0${i + 1}`, aktif: true }));
     stok.forEach(([ad, kategori, birim, alis, satis, kritik], i) => koy('Stoklar', { ad, barkod: String(2000000001000 + i * 17), kategori, birim, alis, satis, kritik }));
-    protokol.forEach(([ad, turler, gun, yavruGun, yavruHafta, stokId, ucret, parazit]) => koy('AsiProtokolleri', { ad, turler, gun, yavruGun, yavruHafta, stokId, ucret, parazit: !!parazit }));
-    doz.forEach(([ad, kons, kopek, kedi, yol, not]) => koy('DozListesi', { ad, kons, kopek, kedi, yol, not }));
+    protokol.forEach(([ad, turler, gun, yavruGun, yavruHafta, stokId, ucret, parazit]) => koy('AsiProtokolleri', { ad, turler, gun, yavruGun, yavruHafta, stokId, ucret, parazit: !!parazit, ...PROTOKOL_EK[ad] }));
+    doz.forEach(([ad, kons, kopek, kedi, yol, not]) => koy('DozListesi', { ad, kons, kopek, kedi, yol, not, birim: 'ml', azami: 0, grup: ILAC_EK[ad]?.grup || '', stokId: db.Stoklar.find(s => s.ad === ILAC_EK[ad]?.stok)?.id || null }));
+    tedaviBaslangic(db, koy);
     [['Yatan hasta', 'Y', 4], ['Pansiyon', 'P', 8], ['İzolasyon', 'İ', 2]].forEach(([bolum, h, n]) => { for (let i = 1; i <= n; i++) koy('Kafesler', { ad: h + i, bolum }); });
   }));
   const kabul = (g, id, lotNo, skt, adet) => ek(g, '09:30', 5, () => islem('Ekleme', 'StokLotlari', `${stok[id - 1][0]}: ${lotNo}, +${adet}`, () => lotGir(id, lotNo, skt, adet)));
@@ -1842,7 +2291,7 @@ function demoKur() {
   kabul(150, 8, 'MR-118', G(-9), 6); kabul(120, 12, 'GD-044', G(18), 4); kabul(90, 3, 'KK-207', G(31), 5); kabul(60, 9, 'ML-310', G(26), 10); kabul(20, 16, 'KM-552', G(240), 8);
 
   sahipler.forEach((ad, i) => ek(198 - i * 2, '10:15', 4, () => islem('Ekleme', 'HastaSahipleri', ad, () => koy('HastaSahipleri', { kayit: G(-198 + i * 2), ad, tc: '0' + String(1000000000 + i * 7919371).slice(0, 10), tel: `0500 000 20 ${pad(i + 1)}`, eposta: `${ad.split(' ')[0].toLocaleLowerCase('tr').replace(/[^a-z]/g, c => ({ ş: 's', ı: 'i', ç: 'c', ö: 'o', ü: 'u', ğ: 'g' }[c] || ''))}@ornek.test`, adres: `Örnek Mah. ${i + 3}. Sok. No: ${i * 2 + 1}`, mesajIzni: i !== 7 }))));
-  pet.forEach(([ad, s, tur, irk, cins, yasG, renk, desen, kisir, alerji, kronik], i) => ek(i === 14 ? 24 : 176 - i, '11:00', 4, () => islem('Ekleme', 'Hayvanlar', ad, () => koy('Hayvanlar', { durum: 'Normal', durumNot: '', kayit: G(i === 14 ? -24 : -176 + i), ad, sahipId: s, tur, irk, cins, dogum: G(-yasG), chip: ['Kedi', 'Köpek'].includes(tur) && i !== 14 ? '9000000' + String(12345678 + i * 104729).slice(0, 8) : '', pasaport: i === 2 ? 'TR-0004821' : i === 10 ? 'TR-0005177' : '', kisir: !!kisir, alerji, kronik, renk, desen, foto: '' }))));
+  pet.forEach(([ad, s, tur, irk, cins, yasG, renk, desen, kisir, alerji, kronik], i) => ek(i === 14 ? 24 : 176 - i, '11:00', 4, () => islem('Ekleme', 'Hayvanlar', ad, () => { const h = koy('Hayvanlar', { durum: 'Normal', durumNot: '', kayit: G(i === 14 ? -24 : -176 + i), ad, sahipId: s, tur, irk, cins, dogum: G(-yasG), chip: ['Kedi', 'Köpek'].includes(tur) && i !== 14 ? '9000000' + String(12345678 + i * 104729).slice(0, 8) : '', pasaport: i === 2 ? 'TR-0004821' : i === 10 ? 'TR-0005177' : '', kisir: !!kisir, alerji, kronik, renk, desen, foto: '' }); if (i === 14) planKoy(h, asiPlanla(h, { bas: G(-24) })); return h; })));
   const H = ad => db.Hayvanlar.find(h => h.ad === ad).id, yontem = () => sec1(['Nakit', 'Kart', 'Kart', 'Kart', 'Havale']);
 
   /* muayeneler */
@@ -1869,7 +2318,7 @@ function demoKur() {
   muayene(0, 95, 3, 'Gofret', 'Kaşıntı', 12.1, 38.6, 6, 'Alerjik dermatit', 'Yıkama ve damla', [[7, 1]]);
 
   /* aşılar: kaç gün önce yapıldı */
-  const asi = (g, ad, pid, disarida) => ek(Math.min(g, 155), '13:15', g % 2 ? 2 : 3, () => { const h = al('Hayvanlar', H(ad)), p = al('AsiProtokolleri', pid), t = G(-g), s = sonrakiDoz(p, h, t).t, dis = disarida || g > 155; islem('Ekleme', 'Asilar', `${ad}: ${p.ad}`, () => { const a = koy('Asilar', { hayvanId: h.id, asi: p.ad, tarih: t, sonraki: s, hekimId: S.kisi, stokId: dis ? null : p.stokId, lot: '' }); if (!dis) { stokDus(p.stokId, 1, 'Aşı', a.id); guncelle('Asilar', a.id, { lot: al('StokLotlari', db.StokHareketleri.at(-1).lotId).lotNo }); ucretlendir(h, p.ucret, rs() < .85 ? p.ucret : 0, yontem(), 'Aşı', 'Aşı', a.id, `${ad}: ${p.ad}`); } return a; }); });
+  const asi = (g, ad, pid, disarida) => ek(Math.min(g, 155), '13:15', g % 2 ? 2 : 3, () => { const h = al('Hayvanlar', H(ad)), p = al('AsiProtokolleri', pid), t = G(-g), s = sonrakiDoz(p, h, t).t, dis = disarida || g > 155; islem('Ekleme', 'Asilar', `${ad}: ${p.ad}`, () => { const a = koy('Asilar', { hayvanId: h.id, asi: p.ad, tarih: t, sonraki: s, hekimId: S.kisi, stokId: dis ? null : p.stokId, lot: '' }), sr = planIlerlet(h, p.ad, s); if (sr) guncelle('Asilar', a.id, { planSatir: sr }); if (!dis) { stokDus(p.stokId, 1, 'Aşı', a.id); guncelle('Asilar', a.id, { lot: al('StokLotlari', db.StokHareketleri.at(-1).lotId).lotNo }); ucretlendir(h, p.ucret, rs() < .85 ? p.ucret : 0, yontem(), 'Aşı', 'Aşı', a.id, `${ad}: ${p.ad}`); } return a; }); });
   [['Pamuk', 1, 363], ['Pamuk', 3, 150], ['Pamuk', 6, 84], ['Pamuk', 7, 26], ['Duman', 1, 120], ['Duman', 3, 120], ['Duman', 6, 60], ['Karamel', 1, 361], ['Karamel', 2, 155], ['Karamel', 6, 97], ['Karamel', 7, 28], ['Zeytin', 1, 147], ['Zeytin', 3, 359], ['Zeytin', 7, 38], ['Paşa', 1, 372], ['Paşa', 2, 142], ['Paşa', 6, 40], ['Paşa', 7, 24], ['Fındık', 6, 94], ['Fındık', 7, 20], ['Tarçın', 1, 88], ['Tarçın', 3, 88], ['Tarçın', 7, 25], ['Rocky', 1, 119], ['Rocky', 2, 364], ['Rocky', 5, 119], ['Rocky', 7, 35], ['Mia', 1, 128], ['Mia', 2, 128], ['Mia', 6, 86], ['Mia', 7, 23], ['Gofret', 1, 76], ['Gofret', 2, 76], ['Gofret', 7, 10], ['Safran', 3, 17], ['Safran', 6, 24], ['Kontes', 1, 200], ['Kontes', 2, 63], ['Kontes', 7, 29], ['Şila', 1, 160]].forEach(([ad, p, g]) => asi(g, ad, p));
 
   /* bakım, satış, gider */
@@ -1889,12 +2338,13 @@ function demoKur() {
   /* ameliyat, kafes, belge */
   ek(52, '08:40', 2, () => islem('Ekleme', 'Ameliyatlar', 'Gofret: Kısırlaştırma', () => { const a = koy('Ameliyatlar', { hayvanId: H('Gofret'), hekimId: 2, tarih: an(52, '10:00'), ad: 'Kısırlaştırma', kilo: 12.2, aclik: 10, risk: 'I', riskNot: '', once: [0, 1, 2, 3, 4, 5, 6], uyanma: [0, 1, 2], kalemler: [[11, 8], [14, 1], [15, 1], [9, .5]].map(([stokId, adet]) => ({ stokId, adet, fiyat: al('Stoklar', stokId).satis })), ucret: 4500, durum: 'Tamamlandı', baslama: an(52, '10:05'), bitis: an(52, '10:50'), onay: { kisi: 2, saat: '11:35' } }); a.kalemler.forEach(k => stokDus(k.stokId, k.adet, 'Ameliyat', a.id)); const t = 4500 + kalemTutar(a.kalemler); ucretlendir(al('Hayvanlar', a.hayvanId), t, t, 'Kart', 'Ameliyat', 'Ameliyat', a.id, 'Gofret: Kısırlaştırma'); return a; }));
   ek(1, '16:30', 3, () => islem('Ekleme', 'Ameliyatlar', 'Kontes: Diş taşı temizliği', () => koy('Ameliyatlar', { hayvanId: H('Kontes'), hekimId: 3, tarih: `${bugun()}T15:30:00`, ad: 'Diş taşı temizliği', kilo: 6.8, aclik: 9, risk: 'III', riskNot: 'Kalp üfürümü var, yavaş indüksiyon', once: [0, 1, 3], uyanma: [], kalemler: [[11, 4], [14, 1], [15, 1]].map(([stokId, adet]) => ({ stokId, adet, fiyat: al('Stoklar', stokId).satis })), ucret: 3200, durum: 'Hazırlık', baslama: '', bitis: '', onay: null })));
-  const yatis = (g, ad, kafes, tip, plan, gunluk, gorev, tik_, not = '') => ek(g, '18:10', 4, () => islem('Ekleme', 'Yatislar', `${ad}, ${al('Kafesler', kafes).ad}`, () => koy('Yatislar', { hayvanId: H(ad), kafesId: kafes, tip, giris: G(-g), plan: G(plan), cikis: null, gunluk, gorevler: gorev.map(([saat, a, stokId, adet], i) => ({ id: i + 1, saat, ad: a, ...(stokId ? { stokId, adet } : {}) })), tikler: Object.fromEntries(Array.from({ length: tik_ }, (_, i) => [`${bugun()}|${i + 1}`, { kisi: 4, saat: gorev[i][0] }])), not })));
-  yatis(3, 'Duman', 1, 'Yatan hasta', 1, 700, [['08:00', 'Böbrek diyeti mama'], ['09:00', 'Serum', 14, 1], ['14:00', 'İdrar miktarı kontrolü'], ['20:00', 'Böbrek diyeti mama']], 1, 'Sıvı tedavisi sürüyor');
-  yatis(1, 'Rocky', 3, 'Yatan hasta', 0, 700, [['08:30', 'Mama'], ['10:00', 'Pansuman'], ['19:00', 'Mama']], 2); yatis(4, 'Mia', 5, 'Pansiyon', 3, 450, [['08:00', 'Mama'], ['12:00', 'Yürüyüş'], ['19:00', 'Mama']], 2, 'Oyuncağı yanında'); yatis(6, 'Fındık', 8, 'Pansiyon', 2, 350, [['09:00', 'Saman ve yeşillik'], ['18:00', 'Pelet yem']], 1); yatis(2, 'Karamel', 10, 'Pansiyon', 5, 450, [['08:00', 'Tavuksuz diyet mama'], ['13:00', 'Yürüyüş'], ['19:00', 'Tavuksuz diyet mama']], 3, 'Tavuk proteini alerjisi, ödül maması verilmez');
+  const yatis = (g, ad, kafes, tip, plan, gunluk, gorev, tik_, not = '', teshis = '') => ek(g, '18:10', 4, () => islem('Ekleme', 'Yatislar', `${ad}, ${al('Kafesler', kafes).ad}`, () => koy('Yatislar', { hayvanId: H(ad), kafesId: kafes, tip, giris: G(-g), plan: G(plan), cikis: null, gunluk, gorevler: gorev.map(([saat, a, stokId, adet], i) => ({ id: i + 1, saat, ad: a, ...(stokId ? { stokId, adet } : {}) })), tikler: Object.fromEntries(Array.from({ length: tik_ }, (_, i) => [`${bugun()}|${i + 1}`, { kisi: 4, saat: gorev[i][0] }])), not, ...(tip === 'Pansiyon' ? {} : { teshis, kilo: sonOlcum(H(ad), 'kilo')?.kilo || null, hastalikId: db.Hastaliklar.find(x => x.ad === teshis)?.id || null }) })));
+  yatis(3, 'Duman', 1, 'Yatan hasta', 1, 700, [['08:00', 'Böbrek diyeti mama'], ['09:00', 'Serum', 14, 1], ['14:00', 'İdrar miktarı kontrolü'], ['20:00', 'Böbrek diyeti mama']], 1, 'Sıvı tedavisi sürüyor', 'Kronik böbrek hastalığı');
+  yatis(1, 'Rocky', 3, 'Yatan hasta', 0, 700, [['08:30', 'Mama'], ['10:00', 'Pansuman'], ['19:00', 'Mama']], 2, '', 'Yumuşak doku yaralanması'); yatis(4, 'Mia', 5, 'Pansiyon', 3, 450, [['08:00', 'Mama'], ['12:00', 'Yürüyüş'], ['19:00', 'Mama']], 2, 'Oyuncağı yanında'); yatis(6, 'Fındık', 8, 'Pansiyon', 2, 350, [['09:00', 'Saman ve yeşillik'], ['18:00', 'Pelet yem']], 1); yatis(2, 'Karamel', 10, 'Pansiyon', 5, 450, [['08:00', 'Tavuksuz diyet mama'], ['13:00', 'Yürüyüş'], ['19:00', 'Tavuksuz diyet mama']], 3, 'Tavuk proteini alerjisi, ödül maması verilmez');
   const svg = s => 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(s))), rontgen = svg(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360"><defs><radialGradient id="a"><stop offset="0" stop-color="#6d7f86"/><stop offset="1" stop-color="#0c1214"/></radialGradient></defs><rect width="480" height="360" fill="#070b0c"/><ellipse cx="240" cy="180" rx="220" ry="160" fill="url(#a)" opacity=".55"/><g fill="none" stroke="#dfe9ec" stroke-linecap="round" opacity=".88"><path d="M240 20v120" stroke-width="22" stroke-dasharray="16 7"/><path d="M240 140c-60-14-96 20-92 66M240 140c60-14 96 20 92 66" stroke-width="18"/><circle cx="150" cy="214" r="17" stroke-width="13"/><circle cx="330" cy="214" r="17" stroke-width="13"/><path d="M146 232l-14 96M334 232l14 96" stroke-width="22"/><path d="M196 176c20 34 68 34 88 0" stroke-width="12"/></g><text x="20" y="340" fill="#dfe9ec" font-family="sans-serif" font-size="16">R · örnek görüntü</text></svg>`);
   const tahlil = svg(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360"><rect width="480" height="360" fill="#fff"/><rect width="480" height="54" fill="#0d5550"/><text x="20" y="35" fill="#fff" font-family="sans-serif" font-size="20" font-weight="bold">Kan tahlili · Duman (örnek)</text><g font-family="sans-serif" font-size="17" fill="#10302e">${[['Kreatinin', '2,9 mg/dl', 1], ['Üre', '78 mg/dl', 1], ['Fosfor', '6,1 mg/dl', 1], ['ALT', '41 U/l', 0], ['Glikoz', '104 mg/dl', 0], ['Hematokrit', '% 34', 0]].map((r, i) => `<text x="24" y="${96 + i * 42}">${r[0]}</text><text x="250" y="${96 + i * 42}" ${r[2] ? 'fill="#b3203a" font-weight="bold"' : ''}>${r[1]}</text><text x="400" y="${96 + i * 42}" fill="${r[2] ? '#b3203a' : '#0b6e49'}">${r[2] ? 'yüksek' : 'normal'}</text><path d="M20 ${110 + i * 42}h440" stroke="#cfdfd9"/>`).join('')}</g></svg>`);
   [[142, 'Paşa', 'Kalça röntgeni', 'Röntgen', rontgen], [82, 'Duman', 'Biyokimya paneli', 'Kan tahlili', tahlil], [17, 'Rocky', 'Sağ ön pati grafisi', 'Röntgen', rontgen]].forEach(([g, ad, b, tur, veri]) => ek(g, '17:05', 2, () => islem('Ekleme', 'Belgeler', `${ad}: ${b}`, () => koy('Belgeler', { hayvanId: H(ad), ad: b, tur, tarih: G(-g), not: '', veri }))));
+  ek(6, '16:20', 2, () => islem('Ekleme', 'Belgeler', 'Duman: Biyokimya kontrolü', () => koy('Belgeler', { hayvanId: H('Duman'), ad: 'Biyokimya kontrolü', tur: 'Biyokimya', tarih: G(-6), not: 'Örnek sonuç. Kreatinin geriliyor, 9 gün sonra tekrar.', veri: '', degerler: [['Kreatinin', '2,6', 'mg/dl', '0,8', '2,4'], ['Fosfor', '5,2', 'mg/dl', '3,1', '7,5'], ['ALT', '41', 'U/l', '12', '130'], ['Glikoz', '104', 'mg/dl', '74', '159'], ['Total protein', '7,4', 'g/dl', '5,7', '8,9']].map(([ad, deger, birim, alt, ust]) => ({ ad, deger, birim, alt, ust })) })));
 
   /* randevular */
   [[0, '09:30', 'Gofret', 3, 30, 'Muayene', 'Tamamlandı'], [0, '10:30', 'Safran', 2, 30, 'Aşı', 'Geldi'], [0, '10:30', 'Paşa', 3, 45, 'Aşı', 'Geldi'], [0, '11:00', 'Limon', 1, 30, 'Kontrol', 'Geldi'], [0, '13:30', 'Zeytin', 2, 30, 'Aşı', 'Bekliyor'], [0, '14:30', 'Tospik', 1, 30, 'Kontrol', 'Bekliyor'], [0, '15:30', 'Kontes', 3, 90, 'Ameliyat', 'Bekliyor'], [0, '16:30', 'Tarçın', 2, 30, 'Kontrol', 'Bekliyor'], [1, '10:00', 'Rocky', 2, 30, 'Kontrol', 'Bekliyor'], [1, '11:30', 'Pamuk', 3, 30, 'Aşı', 'Bekliyor'], [2, '14:00', 'Mavi', 1, 30, 'Muayene', 'Bekliyor'], [3, '15:00', 'Karamel', 3, 30, 'Aşı', 'Bekliyor'], [9, '10:30', 'Duman', 2, 45, 'Kontrol', 'Bekliyor']].forEach(([g, saat, ad, hk, sure, tur, durum], i) => ek(2, `1${i % 8}:1${i % 6}`, 4, () => islem('Ekleme', 'Randevular', `${ad}, ${G(g)} ${saat}`, () => koy('Randevular', { hayvanId: H(ad), hekimId: hk, tarih: G(g), saat, sure, tur, durum, not: '' }))));
